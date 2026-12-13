@@ -4882,7 +4882,7 @@
     "mcp.courtyard_betting_pot_status_single_player.2": "The betting pot currently holds %1$s %2$s. This will get paid out to %3$s if they win the next minigame!",
     "mcp.port_town_cutscene_bew_single_player": "%1$sWhen visiting %4$s's ship, %4$s can forge 10 %2$s for you for free or forge 6-12 %3$s for the cost of 40 %2$s. Landing on the %7$s space by %4$s will block visitors from his ship for two turns but can be bypassed using %5$s/%6$s.",
     "mcp.port_town_cutscene_lighthouse_single_player": "%1$sWhen passing the lighthouse, you can fire an explosive at a random location on the board. The explosive steals %2$s from nearby NPCs. The closer the explosion is to the character being hit, the more %2$s will be stolen.",
-    "lost_city_cutscene_bew_single_player": "%1$sWhen visiting Bew, Bew can forge 5-10 %2$s for you (for free) or forge 6-12 %3$s for the cost of double the current %4$s price.",
+    "mcp.lost_city_cutscene_bew_single_player": "%1$sWhen visiting Bew, Bew can forge 5-10 %2$s for you (for free) or forge 6-12 %3$s for the cost of double the current %4$s price.",
     "mcp.bew_single_player_description": "%1$sWhen visiting Bew, Bew can forge 5-10 %2$s for you (for free) or forge 6-12 %3$s for the cost of 50 %2$s.",
     "mcp.rhythmic_room_chair_event_single_player_description": "%1$sLanding on the magenta space on the chair will launch the lander to the start of the board.",
     "mcp.hole_in_the_wall_single_player_objective": "Survive %1$s seconds: %2$s %3$s",
