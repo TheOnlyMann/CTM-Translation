@@ -95,5 +95,32 @@
 
   
   "mcp.JoinSpectator2": "Join",
-  "mcp.JoinSpectator3": "Spectator"
+  "mcp.JoinSpectator3": "Spectator",
+
+
+
+    "mcp.aa_random_item.1": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.2": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.3": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.4": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.5": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.6": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.7": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.8": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.9": "%1$s has received a %2$s from the extra luck event!", 
+    "mcp.aa_random_item.10": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.11": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.12": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.13": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.14": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.15": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.16": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.17": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.18": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.19": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.20": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.21": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.22": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.23": "%1$s has received a %2$s from the extra luck event!",
+    "mcp.aa_random_item.24": "%1$s has received a %2$s from the extra luck event!"
 }
