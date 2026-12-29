@@ -1,4 +1,7 @@
 {
+    "mcp.SignSettings2": "(설정 리셋)",
+    "mcp.JoinSpectator2": "관전",
+    "mcp.JoinSpectator3": "참여",
     "mcp.chance_time_tick.1": "코인",
     "mcp.chance_time_tick.2": "교환",
     "mcp.chance_time_tick.3": "코인 교환",
@@ -45,7 +48,9 @@
     "mcp.chance_time_tick.38": "주기",
     "mcp.chance_time_tick.39": "무작위 아이템 주기",
     "mcp.chance_time_tick.40": "무작위 아이템 주기",
-
+    "mcp.StarTransactions": "스타 거래\n\n",
+    "mcp.SignFullCreditsTellraw10": "영어",
+    "mcp.StatsStarTransactions": "스타 거래",
     "mcp.chance_time_tick_warp_event_line_2": "무작위 위치로",
     "mcp.chance_time_tick_warp_event_line_3": "이동",
     "mcp.WarpToARandomSpot": "무작위 위치로 이동",
@@ -73,7 +78,6 @@
     "mcp.chance_time_tick_duplicate_random_item_line_2": "무작위 아이템",
     "mcp.chance_time_tick_duplicate_random_item_line_3": "복제",
     "mcp.DuplicateRandomItem": "무작위 아이템 복제",
-
     "mcp.FORGE_10_COINS.1": "10 코인 제련",
     "mcp.FORGE_10_COINS.2": "",
     "mcp.FORGE_6-12_STAR_SHARDS.1": "6-12 스타 조각",
@@ -81,18 +85,10 @@
     "mcp.FORGE_6-12_STAR_SHARDS.3": "",
     "mcp.FORGE_5-10_COINS.1": "5-10 코인 제련",
     "mcp.FORGE_5-10_COINS.2": "",
-
     "mcp.AddCoinsToPlot.1": "무작위 부지에",
     "mcp.AddCoinsToPlot.2": "5-10 코인",
     "mcp.AddCoinsToPlot.3": "추가",
     "mcp.AddCoinsToPlot2.1": "무작위 부지에",
     "mcp.AddCoinsToPlot2.2": "15-20 코인",
-    "mcp.AddCoinsToPlot2.3": "추가",
-
-    "mcp.SignFullCreditsTellraw10": "영어",
-    "mcp.SignSettings2": "(설정 리셋)",
-
-  
-  "mcp.JoinSpectator2": "관전",
-  "mcp.JoinSpectator3": "참여"
+    "mcp.AddCoinsToPlot2.3": "추가"
 }

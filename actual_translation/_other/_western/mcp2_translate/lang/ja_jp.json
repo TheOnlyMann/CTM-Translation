@@ -1027,7 +1027,7 @@
   "mcp.Savanna": "サバンナ",
   "mcp.Desert": "砂漠",
   "mcp.Mesa2": "メサ",
-  "mcp.Savanna2": "サバンナ",
+  "mcp.Savanna": "サバンナ",
   "mcp.Desert2": "砂漠",
   "mcp.TeleportSign1": "ビーコンの上に立ち、",
   "mcp.TeleportSign2": "上のいずれかの地域を",
@@ -3285,7 +3285,7 @@
   "mcp.dusty_dunes_toggle_daytime.4.1": "Zター販売所> ",
   "mcp.dusty_dunes_toggle_daytime.4": "%1$sブハハハハハ！ この砂漠とそこに住むすべての者に呪いをかける！", // 1: mcp.dusty_dunes_toggle_daytime.4.1
   "mcp.dusty_dunes_toggle_daytime.5.1": "スター販売人> ",
-  "mcp.dusty_dunes_toggle_daytime.5": "%1$s暑さを乗り越えてこのオアシスに辿り着くことができたら、これを売ってあげるよ: %2$s1つを20%3$s!", // 1: mcp.dusty_dunes_toggle_daytime.5.1, 2: mcp.Star, 3: mcp.Coins
+  "mcp.dusty_dunes_toggle_daytime.5": "%1$s暑さを乗り越えてこのオアシスに辿り着くことができたら、これを売ってあげるよ: %2$s1つを%4$s%3$s!", // 1: mcp.dusty_dunes_toggle_daytime.5.1, 2: mcp.Star, 3: mcp.Coins
   "mcp.dusty_dunes_toggle_daytime.6.1": "Zター販売所> ",
   "mcp.dusty_dunes_toggle_daytime.6": "%1$sもし私に近づいたら、私は君に%2$sあげよう。それはすぐに君の%3$sを1つ破壊するだろう！", // 1: mcp.dusty_dunes_toggle_daytime.6.1, 2: mcp.Ztar, 3: mcp.Star
   "mcp.dusty_dunes_warp.1": "ダブルワープはできません。",
@@ -6999,7 +6999,7 @@
   "mcp.settings_readout.38.1": "エクスプローラースター: ",
   "mcp.settings_readout.39.1": "レッドスター: ",
   "mcp.settings_readout.40.1": "レッドスター: ",
-  "mcp.BoardSpecificStar_": "ボード固有のスター: %1$s",
+  "mcp.BoardSpecificStar_": "ボード固有のスター: ",
   "mcp.set_duel_10_coins_sign.1": "10",
   "mcp.set_duel_20_coins_sign.1": "20",
   "mcp.set_duel_40_coins_sign.1": "40",
@@ -9253,26 +9253,26 @@
   "mcp.CoinsWonFromMinigames":"ミニゲーム(乱闘/2対2/1対3)で獲得したコイン\n\n",
   "mcp.NetBattleCoins":"バトルミニゲームで獲得した純コイン\n\n",
   "mcp.CoinMinigameCoins":"コインミニゲームで獲得したコイン\n\n",
-  "mcp.MinigamesWon":"ミニゲームで勝った回数\n\n",
-  "mcp.HighestCoinCount":"最高コイン数\n\n",
-  "mcp.EventsTriggered":"発動させたイベント\n\n",
-  "mcp.SpacesMoved":"動いたマス数\n\n",
-  "mcp.CoinsStolen":"盗まれたコイン\n\n",
-  "mcp.TicketsBought":"買ったチケット\n\n",
-  "mcp.ItemsUsed":"使ったアイテム\n\n",
-  "mcp.CoinsSpentInShops":"ショップで費やしたコイン\n\n",
-  "mcp.PelletsCollected":"集めたエサ\n\n",
-  "mcp.StarTransactions":"取引したコイン\n\n",
-  "mcp.CoinsSacrificed":"捧げたコイン\n\n",
-  "mcp.WarpsUsed":"使ったワープ\n\n",
-  "mcp.LuckSpacesLandedOn":"止まった幸運マス\n\n",
-  "mcp.LowestPlot":"区画への投資額が最も少ないコイン\n\n",
-  "mcp.MinigamesInitiated":"始めたミニゲーム\n\n",
-  "mcp.SpellsCast":"唱えた呪文\n\n",
-  "mcp.PresentsDelivered":"届けたプレゼント\n\n",
-  "mcp.TempleStagesCompleted":"クリアした寺院のステージ\n\n",
-  "mcp.QuadrantSwitches":"切り替えた区画\n\n",
-  "mcp.UniqueSpacesVisited":"訪れたユニークマス\n\n",
+  "mcp.MinigamesWon":"ミニゲームで勝った回数",
+  "mcp.HighestCoinCount":"最高コイン数",
+  "mcp.EventsTriggered":"発動させたイベント",
+  "mcp.SpacesMoved":"動いたマス数",
+  "mcp.CoinsStolen":"盗まれたコイン",
+  "mcp.TicketsBought":"買ったチケット",
+  "mcp.ItemsUsed":"使ったアイテム",
+  "mcp.CoinsSpentInShops":"ショップで費やしたコイン",
+  "mcp.PelletsCollected":"集めたエサ",
+  "mcp.StarTransactions":"取引したコイン",
+  "mcp.CoinsSacrificed":"捧げたコイン",
+  "mcp.WarpsUsed":"使ったワープ",
+  "mcp.LuckSpacesLandedOn":"止まった幸運マス",
+  "mcp.LowestPlot":"区画への投資額が最も少ないコイン",
+  "mcp.MinigamesInitiated":"始めたミニゲーム",
+  "mcp.SpellsCast":"唱えた呪文",
+  "mcp.PresentsDelivered":"届けたプレゼント",
+  "mcp.TempleStagesCompleted":"クリアした寺院のステージ",
+  "mcp.QuadrantSwitches":"切り替えた区画",
+  "mcp.UniqueSpacesVisited":"訪れたユニークマス",
   "mcp.DuelsInitiated":"始めた決闘\n\n",
   "mcp.DuelsWon":"決闘で勝った回数\n\n",
   "mcp.DuelsLost":"決闘で負けた回数\n\n",
@@ -9282,7 +9282,7 @@
   "mcp.1v3s_Won_as_3":"%1$s対%2$ssで%2$sで勝った回数\n\n",
   "mcp.1v3s_Lost":"%1$sv%2$sで負けた回数\n\n",
   "mcp.BlueSpacesLandedOn":"踏んだ青マス\n\n",
-  "mcp.RedSpacesLandedOn":"踏んだ赤マス\n\n",
+  "mcp.RedSpacesLandedOn":"踏んだ赤マス",
   "mcp.YellowSpacesLandedOn":"踏んだ黄色マス\n\n",
   "mcp.GreenSpacesLandedOn":"踏んだ緑マス\n\n",
   "mcp.OrangeSpacesLandedOn":"踏んだ橙マス\n\n",
@@ -9520,7 +9520,7 @@
   "mcp.PotShooter": "ポットシューター",// item
   "mcp.Fozzy": "Fozzy",
   "mcp.CrazyCarnivalOpenChallenge": "%1$s%2$sチャレンジが始まった！",
-  "mcp.CrazyCarnivalOpenStarChallenge": "%1$sは、次に近づいてきて購入できるプレイヤーに、%2$sを20%3$sで売ります。さらに10%3$sを追加で支払うことで、%4$sチャレンジに勝つチャンスを与え、追加で%2$sを報酬として与えます。",
+  "mcp.CrazyCarnivalOpenStarChallenge": "%1$sは、次に近づいてきて購入できるプレイヤーに、%2$sを%5$s%3$sで売ります。さらに10%3$sを追加で支払うことで、%4$sチャレンジに勝つチャンスを与え、追加で%2$sを報酬として与えます。",
   "mcp.CrazyCarnivalOpenCoinChallenge": "%1$sチャレンジはただでプレイでき、クリアすると%2$sから10%3$sの報酬がもらえます。",
   "mcp.BuckLuck": "バックラック",
   "mcp.TheBuckLuck": "§fザ・§rバックラック",
@@ -9548,7 +9548,7 @@
   "mcp.theCreeperReaper": "§fザ・§rクリーパーリーパー",
   "mcp.CreeperSmacker": "クリーパースマッカー",//item
   "mcp.Gus": "ガス",
-  "mcp.CrazyCarnivalApproachStarChallenge": "%1$s> こんにちは、%2$s。私は%3$sを20%4$sで販売しており、さらに特別オファーも含まれています。", // 1: entity, 2: player, 3: mcp.Star, 4: mcp.Coins
+  "mcp.CrazyCarnivalApproachStarChallenge": "%1$s> こんにちは、%2$s。私は%3$sを%5$s%4$sで販売しており、さらに特別オファーも含まれています。", // 1: entity, 2: player, 3: mcp.Star, 4: mcp.Coins
   "mcp.CrazyCarnivalApproachCoinChallenge": "%1$s> こんにちは、%2$s。あなたにオファーがあります！ ぜひお話を聞かせてください。", // 1: entity, 2: player
   "mcp.StartChallengeItem": "チャレンジ開始(%1$sまたは%2$s)", // 1: keybind, 2: keybind
   "mcp.crazy_carnival_challenge_dialogue_tick.1": "%1$s> %2$s、%4$sのチャレンジをクリアできれば、追加で%3$sを差し上げます。挑戦するには10%5$sかかります。このオファーを受け入れますか？", // 1: entity, 2: player, 3: mcp.Star, 4: challenge name, 5: mcp.Coins
@@ -10306,7 +10306,7 @@
   "mcp.KeyDAvailability": "%1$s 鍵 D: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
   "mcp.KeyEAvailability": "%1$s 鍵 E: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
   "mcp.KeyFAvailability": "%1$s 鍵 F: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
-  "mcp.pass_colored_spot.36": "%1$sおい、そこの旅人！ %2$sを20%3$sでどうだ？",
+  "mcp.pass_colored_spot.36": "%1$sおい、そこの旅人！ %2$sを%4$s%3$sでどうだ？",
   "mcp.GamblingPost": "ギャンブルポスト",
   "mcp.MagentaSpacesBoardCutscene": "\n赤紫マス>",
   "mcp.magenta": "赤紫",
@@ -10326,7 +10326,7 @@
   "mcp.courtyard_gambling_post_short_on_coins": "ミニゲームに賭けるためのコインが足りません。",
   "mcp.betting_select1": "選択されたミニゲーム: %1$s", // 1: minigame name
   "mcp.Fletch": "Fletch",
-  "mcp.courtyard_skill_shot_approach": "%1$s> 私の挑戦をクリアする腕前はあるかな？ 5%2$sで、弓と矢を2本貸してあげよう。その2本の矢で空中に浮かぶ的を射抜くことができたら、報酬として20%2$sをあげよう！", // 1: mcp.Fletch, 2: mcp.Coins
+  "mcp.courtyard_skill_shot_approach": "%1$s> 私の挑戦をクリアする腕前はあるかな？ 5%2$sで、弓と矢を2本貸してあげよう。その2本の矢で空中に浮かぶ的を射抜くことができたら、報酬として15%2$sをあげよう！", // 1: mcp.Fletch, 2: mcp.Coins
   "mcp.courtyard_betting_pot_status": "現在の賭けの壺には%1$s%2$sが入っています。これは次のミニゲームの勝者に与えられます！", // 1: score, 2: mcp.Coins
   "mcp.format_hours_and_minutes": "%1$s時間 %2$s分",
   "mcp.ravager_rodeo_team_mode_rules.1": "%1$sと%2$sはそれぞれラヴェジャーに乗っています。%1$sの目標は%4$sを先にステージから突き落とすことであり、%3$sの目標は%2$sを先にステージから突き落とすことです。",
@@ -10427,7 +10427,7 @@
   "mcp.LostCityBuildCredit": "建築者: %1$s",
   "mcp.CandylandBuildCredit": "建築者: %1$s, %2$s",
   "mcp.PacMazeBuildCredit": "建築者: %1$s, %2$s",
-  "mcp.ZenGardenBuildCredit": "建築者: %1$s",
+  "mcp.ZenGardenBuildCredit": "建築者: %1$s, %2$s, %3$s, %4$s",
   "mcp.MooshroomGrottoBuildCredit": "建築者: %1$s",
   "mcp.PipeCanyonBuildCredit": "建築者: %1$s",
   "mcp.RhythmicRoomBuildCredit": "建築者: %1$s, %2$s, %3$s",
@@ -10649,7 +10649,7 @@
   "mcp.WarpPipeDescription": "Choose between three random places on the board to warp to.",
   "mcp.recover_item_attempt_warp_pipe": "%1$s received their %2$s back using %3$s armor!",
   "mcp.SuperWarpPipe": "§f§k§lM§rSuper Warp Pipe§f§k§lM§r",
-  "mcp.SuperWarpPipeUse": "%1$s used a %2$s and found %3$s inside the pipe!", // 1: player, 2: mcp.SuperWarpPipe, 3: a [item name]
+  "mcp.SuperWarpPipeUse": "%1$s used a %2$s!", // 1: player, 2: mcp.SuperWarpPipe, 3: a [item name]
   "mcp.SuperWarpPipeDescription": "Choose between three random places on the board to warp to and receive a random item worth less than 15 coins.",
   "mcp.recover_item_attempt_super_warp_pipe": "%1$s received their %2$s back using %3$s armor!",
   "mcp.CoinForger": "Coin Forger",
@@ -10668,6 +10668,12 @@
   "mcp.StarForgerDeluxe": "§f§k§lM§rStar Forger Deluxe§f§k§lM§r",
   "mcp.StarForgerDeluxeUse": "%1$s forged %2$s %3$s with a %4$s!", // 1: player, 2: score, 3: mcp.StarShards, 4: mcp.StarForgerDeluxe
   "mcp.StarForgerDeluxeDescription": "Instantly receive a random amount of star shards between 10 and 20. Every 5 star shards that you have get automatically converted into a star.",
+  "mcp.ComboCardTextDisplay": "Combo Card",
+  "mcp.DoubleComboCardTextDisplay": "Double Combo Card",
+  "mcp.WarpPipeTextDisplay": "Warp Pipe",
+  "mcp.SuperWarpPipeTextDisplay": "Super Warp Pipe",
+  "mcp.StarForgerTextDisplay": "Star Forger",
+  "mcp.StarForgerDeluxeTextDisplay": "Star Forger Deluxe",
   "mcp.recover_item_attempt_star_forger_deluxe": "%1$s received their %2$s back using %3$s armor!",
   "mcp.too_many_items_discard": "%1$s discarded %2$s", // 1: item
   "mcp.give_random_item.73": "%1$s gave %2$s a %3$s!", // 1: player, 2: player, 3: mcp.ComboCard
@@ -10693,8 +10699,8 @@
   "mcp.OneTimeTester": "One Time Tester",
   "mcp.RepeatTester": "Repeat Tester",
   "mcp.FrequentTester": "Frequent Tester",
-  "mcp.PickpocketerSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper on the board. Each entity can only be stolen from once per turn.",
-  "mcp.PocketPlundererSingleplayerDescription": "Steals 8 coins from every villager, mannequin, and shopkeeper on the board. Each entity can only be stolen from once per turn.",
+  "mcp.PickpocketerSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper that you pass on the board (maximum of two per turn). Expires after three turns.",
+  "mcp.PocketPlundererSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper that you pass on the board (maximum of two per turn). Expires after three turns.",
   "mcp.AttemptsLeft":"Attempts Left: %1$s",
   "mcp.fire_trap_single_player_damage.1": "+1 %1$s", // 1: mcp.Coin
   "mcp.fire_trap_single_player_damage.2": "+%1$s %2$s", // 1: score, 2: mcp.Coins
@@ -10705,9 +10711,9 @@
   "mcp.GhoulModeSingleplayerLushCraterDescription": "Makes you immune to dropping Coins in mud, adds 3 to your next roll, and restores trap durability of activated traps (once per Ice/Freeze Trap).",
   "mcp.AnvilTrapSingleplayerDescription": "Landing on this trap gives you 10 coins. This trap does not expire.",
   "mcp.AnvilDeathTrapSingleplayerDescription": "Landing on this trap gives you coins equal to half of your current coin count (minimum of 10). This trap does not expire.",
-  "mcp.FireTrapSingleplayerDescription": "Crossing this trap gives you 1 coin for every spot that you pass for the remainder of your turn. Expires after 3 uses.",
-  "mcp.InfernoTrapSingleplayerDescription": "Crossing this trap gives you 2 coins for every spot that you pass for the remainder of your turn. Expires after 3 uses.",
-  "mcp.IceTrapSingleplayerDescription": "Crossing a space with this trap on it adds your current roll by half instead of taking away a space. Expires after 3 uses.",
+  "mcp.FireTrapSingleplayerDescription": "Crossing this trap gives you 1 coin for every spot that you pass for the remainder of your turn. Expires after 2 uses.",
+  "mcp.InfernoTrapSingleplayerDescription": "Crossing this trap gives you 2 coins for every spot that you pass for the remainder of your turn. Expires after 2 uses.",
+  "mcp.IceTrapSingleplayerDescription": "Crossing a space with this trap on it adds your current roll by half instead of taking away a space. Expires after 2 uses.",
   "mcp.FreezeTrapSingleplayerDescription": "Crossing a space with this trap on it doubles your current roll instead of taking away a space. Expires after 2 uses.",
   "mcp.ZapTrapSingleplayerDescription": "Crossing this space gives you 2 coins for every spot passed for the remainder of your turn. Expires after 1 use.",
   "mcp.LightningTrapSingleplayerDescription": "Crossing this space gives you 3 coins for every spot passed for the remainder of your turn. Expires after 1 use.",
@@ -10784,7 +10790,7 @@
   "mcp.DuplicateRandomItem": "DUPLICATE RANDOM ITEM",
   "mcp.gain_20_coins": "%1$s gained %2$s %3$s!", // 1: player, 2: score, 3: mcp.Coins
   "mcp.lose_coins": "%1$s lost %2$s %3$s!", // 1: player, 2: score, 3: mcp.Coins
-  "mcp.double_your_coins": "%1$s doubled their %2$s! (%3$s → %4%s)", // 1: player, 2: mcp.Coins, 3: score, 4: score
+  "mcp.double_your_coins": "%1$s doubled their %2$s! (%3$s → %4$s)", // 1: player, 2: mcp.Coins, 3: score, 4: score
   "mcp.gain_1_star": "%1$s gained 1 %2$s!", // 1: player, 2: mcp.Star
   "mcp.lose_1_star": "%1$s lost 1 %2$s!", // 1: player, 2: mcp.Star
   "mcp.lose_no_star": "%1$s had no %2$s to lose!", // 1: player, 2: mcp.Stars
@@ -10840,7 +10846,7 @@
   "mcp.rainbow_run_single_player_quickplay_rule": "Survive as long as you can!",
   "mcp.speed_builders_single_player_rule": "You must copy 4 builds in under %1$s%2$s%3$s to beat this minigame.",
   "mcp.port_priority_single_player_rule": "You must find all 3 items in under %1$s%2$s%3$s to beat this minigame.",
-  "mcp.trident_tumblers_single_player_rule": "You must make it to the top platform in under %1$s to beat this minigame.",
+  "mcp.trident_tumblers_single_player_rule": "You must make it to the top platform in under %1$s seconds to beat this minigame.",
   "mcp.ring_in_the_ring_single_player_rule.1": "Your score starts at 0 and goes up by 1 each time you ring the bell.",
   "mcp.ring_in_the_ring_single_player_rule.2.1": "Your score will go down automatically by 1 every 4 ticks (5 every second).",
   "mcp.ring_in_the_ring_single_player_rule.2.2": "Your score will go down automatically by 1 every 3 ticks (a little under 7 every second).",
@@ -10864,5 +10870,124 @@
   "mcp.hungry_hungry_humans_single_player_rule.1": "Animals will spawn on the center island.",
   "mcp.hungry_hungry_humans_single_player_rule.2": "Capture as many animals as you can.",
   "mcp.start_game_sign_archipelago": "%1$s Archipelago mode is exclusively a single player gamemode and requires exactly one player to be playing.", // 1: mcp.note_
-  "mcp.MCP2ArchipelagoMode": "§9§lM§c§lC§a§lP§e§l2 §2§lArchipelago Mode"
+  "mcp.MCP2ArchipelagoMode": "§9§lM§c§lC§a§lP§e§l2 §2§lArchipelago Mode",
+  "mcp.progressive_item_limit": "Maximum items increased to %1$s.", // 1: score
+  "mcp.progressive_item_unlock": "New item pair unlocked: %1$s/%2$s", // 1: item name
+  "mcp.progressive_starting_item": "New starting item: %1$s", // 1: item name
+  "mcp.battle_minigames_locked": "Battle minigames are locked.",
+  "mcp.wager_minigames_locked": "Wager minigames are locked.",
+  "mcp.LittleTravelerDescription": "Travel 100 spaces across all games",
+  "mcp.MediumTravelerDescription": "Travel 200 spaces across all games",
+  "mcp.BigTravelerDescription": "Travel 300 spaces across all games",
+  "mcp.SuperTravelerDescription": "Travel 400 spaces across all games",
+  "mcp.LittleShopperDescription": "Spend 50 coins across all games",
+  "mcp.MediumShopperDescription": "Spend 100 coins across all games",
+  "mcp.BigShopperDescription": "Spend 150 coins across all games",
+  "mcp.SuperShopperDescription": "Spend 200 coins across all games",
+  "mcp.LittleGadgeteerDescription": "Use 10 items accross all games",
+  "mcp.MediumGadgeteerDescription": "Use 20 items accross all games",
+  "mcp.BigGadgeteerDescription": "Use 30 items accross all games",
+  "mcp.SuperGadgeteerDescription": "Use 40 items accross all games",
+  "mcp.LittleLooterDescription": "Collect 100 coins across all games",
+  "mcp.MediumLooterDescription": "Collect 200 coins across all games",
+  "mcp.BigLooterDescription": "Collect 300 coins across all games",
+  "mcp.SuperLooterDescription": "Collect 400 coins across all games",
+  "mcp.LittleTraveler": "Little Traveler",
+  "mcp.MediumTraveler": "Medium Traveler",
+  "mcp.BigTraveler": "Big Traveler",
+  "mcp.SuperTraveler": "Super Travel",
+  "mcp.LittleShopper": "Little Shopper",
+  "mcp.MediumShopper": "Medium Shopper",
+  "mcp.BigShopper": "Big Shopper",
+  "mcp.SuperShopper": "Super Shopper",
+  "mcp.LittleGadgeteer": "Little Gadgeteer",
+  "mcp.MediumGadgeteer": "Medium Gadgeteer",
+  "mcp.BigGadgeteer": "Big Gadgeteer",
+  "mcp.SuperGadgeteer": "Super Gadgeteer",
+  "mcp.LittleLooter": "Little Looter",
+  "mcp.MediumLooter": "Medium Looter",
+  "mcp.BigLooter": "Big Looter",
+  "mcp.SuperLooter": "Super Looter",
+  "mcp2ap.LongTermTasksAdvancementRootTitle": "Archipelago - Long Term Tasks",
+  "mcp2ap.LongTermTasksAdvancementRootDescription": "Checks for completing board tasks that stretch over multiple games",
+  "mcp.ExactoBalanceArchipelago": "Have exactly 35 coins",
+  "mcp.MagentaSpaceLanderArchipelago": "Land on 3 magenta spaces in one game",
+  "mcp.WageringWarrior": "Wagering Warrior",
+  "mcp.WageringWarriorDescription": "Trigger 3 wager minigames or battle minigames in a single game",
+  "mcp.WomboCombo": "Wombo Combo",
+  "mcp.WomboComboDescription": "Use a Combo Card or Double Combo Card",
+  "mcp.UnfortuneCookie": "Unfortune Cookie",
+  "mcp.UnfortuneCookieDescription": "Lose something in Chance Time",
+  "mcp.tic_tac_toe_task.87": "%1$s completed %2$s",
+  "mcp.tic_tac_toe_task.88": "%1$s completed %2$s",
+  "mcp.tic_tac_toe_task.89": "%1$s completed %2$s",
+  "mcp.fi_alter_reward_item_star_forger": "%1$s won a %2$s!", // 1: mcp.StarForger
+  "mcp.fi_alter_reward_item_star_forger_deluxe": "%1$s won a %2$s!", // 1: mcp.StarForgerDeluxe
+  "mcp.fi_alter_reward_item_warp_pipe": "%1$s won a %2$s!", // 1: mcp.WarpPipe
+  "mcp.fi_alter_reward_item_super_warp_pipe": "%1$s won a %2$s!", // 1: mcp.SuperWarpPipe
+  // rewrite mcp.start_game_sign.10 to say that the game requires at least one player to be playing and delete this line when done
+  // rewrite mcp.tic_tac_toe_task.65.2.hover to include Star Forger and Star Forger Deluxe
+  "mcp.TrueBlue": "True Blue",
+  "mcp.InTheRed": "In The Red",
+  "mcp.HelloYellow": "Hello Yellow",
+  "mcp.BlackTrack": "Black Track",
+  "mcp.GreenMachine": "Green Machine",
+  "mcp.OrangeYouGlad": "Orange You Glad?",
+  "mcp.Aquamania": "Aquamania",
+  "mcp.MagentaAgenda": "Magenta Agenda",
+  "mcp.GrayDay": "Gray Day",
+  "mcp.ADateWithFate": "A Date With Fate",
+  "mcp.TrueBlueDescription": "Land on 30 blue spaces across all games",
+  "mcp.InTheRedDescription": "Land on 10 red spaces across all games",
+  "mcp.HelloYellowDescription": "Land on 5 yellow spaces across all games",
+  "mcp.BlackTrackDescription": "Land on 3 black spaces across all games",
+  "mcp.GreenMachineDescription": "Land on 5 green spaces across all games",
+  "mcp.OrangeYouGladDescription": "Land on 5 orange spaces across all games",
+  "mcp.AquamaniaDescription": "Land on 5 wager minigame spaces across all games",
+  "mcp.MagentaAgendaDescription": "Land on 5 magenta spaces across all games",
+  "mcp.GrayDayDescription": "Land on 2 battle minigame spaces across all games",
+  "mcp.ADateWithFateDescription": "Land on 2 chance time spaces across all games",
+  "mcp.Requirement_":"Requirement: %1$s %2$s",
+  "mcp.GhostModeDustyDunesDescription": "Lets you bypass the Ztar Seller, makes you immune to traps, and adds 3 to your next roll.",
+  "mcp.GhostModeSingleplayerDustyDunesDescription": "Lets you bypass the Ztar Seller, adds 3 to your next roll, and allows you to activate traps without using up their durability (once per Ice/Freeze Trap).",
+  "mcp.GhoulModeDustyDunesDescription": "Lets you bypass the Ztar Seller, converts any opponents' traps that you cross to yours, and adds 3 to your next roll.",
+  "mcp.GhoulModeSingleplayerDustyDunesDescription": "Lets you bypass the Ztar Seller, adds 3 to your next roll, and restores trap durability of activated traps (once per Ice/Freeze Trap).",
+  "mcp.Darrin": "Darrin",
+  "mcp.CourtyardApproachSlotMachine": "%1$s> Welcome to the secret casino! We have a slot machine. You can pay 5 %2$s to play and can win more %2$s by matching three in a row across the middle. Different items will reward different amounts of %2$s.", // 1: mcp.Darrin, 2: 
+  "mcp.BewTrap": "Bew Trap",
+  "mcp.StickyGlueTrap": "Sticky Glue Trap",
+  "mcp.ZtarTrap": "Ztar Trap",
+  "mcp.ItemTrap": "Item Trap",
+  "mcp.BewTrapSubtitle": "-10 %1$s",
+  "mcp.StickyGlueTrapSubtitle": "Lose your next turn",
+  "mcp.ZtarTrapSubtitle": "-1 %1$s",
+  "mcp.ItemTrapSubtitle": "You lost your %1$s",
+  "mcp.SpiritShieldProtectBewTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.SpiritShield, 3: mcp.BewTrap
+  "mcp.SpiritShieldProtectStickyGlueTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.SpiritShield, 3: mcp.StickyGlueTrap
+  "mcp.SpiritShieldProtectZtarTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.SpiritShield, 3: mcp.ZtarTrap
+  "mcp.SpiritShieldProtectItemTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.SpiritShield, 3: mcp.ItemTrap
+  "mcp.ThornedSpiritShieldProtectBewTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.ThornedSpiritShield, 3: mcp.BewTrap
+  "mcp.ThornedSpiritShieldProtectStickyGlueTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.ThornedSpiritShield, 3: mcp.StickyGlueTrap
+  "mcp.ThornedSpiritShieldProtectZtarTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.ThornedSpiritShield, 3: mcp.ZtarTrap
+  "mcp.ThornedSpiritShieldProtectItemTrap": "%1$s's %2$s blocked the %3$s.", // 1: player, 2: mcp.ThornedSpiritShield, 3: mcp.ItemTrap
+  "mcp.ThornedSpiritShieldBewTrapReward": "%1$s received 10 %2$s from the %3$s.", // 1: player, 2: mcp.Coins, 3: mcp.BewTrap
+  "mcp.ThornedSpiritShieldStickyGlueTrapReward": "%1$s received an extra turn from the %2$s.", // 1: player, 2: mcp.StickyGlueTrap
+  "mcp.ThornedSpiritShieldZtarTrapReward": "%1$s received a %2$s from the %3$s.", // 1: player, 2: mcp.Star, 3: mcp.ZtarTrap
+  "mcp.ThornedSpiritShieldItemTrapReward": "%1$s duplicated their %2$s from the %3$s.", // 1: player, 2: item, 3: mcp.ItemTrap
+  "mcp.lose_random_item.6": "%1$s lost their %2$s from the %3$s.", // 1: player, 2: item name, 3: mcp.ItemTrap
+  "mcp.SkipFreeForAllMinigamesUpdate": "Free For All minigame preference updated: %1$s",
+  "mcp.PlayFreeForAllMinigames": "You will now play the Free For All minigames",
+  "mcp.SkipFreeForAllMinigames": "You will now skip the Free For All minigames",
+  "mcp.tips_message_free_for_all_minigames": "%1$s Type %2$s to toggle your preference of playing a Free For All minigame at the end of each turn.",
+  "mcp.ArchipelagoStarGoal": "Goal: %1$s%2$s%3$s", // 1: score, 2: icon, 3: check/empty
+  "mcp2ap.ProgressiveEquipment": "New unlock: %1$s", // 1: mcp.TierNumberEquipment
+  "mcp.TierNumberEquipment": "Tier %1$s Equipment", // 1: score
+  "mcp2ap.ProgressiveEquipmentSpawn": "New equipment spawn rate: %1$s", // 1: mcp.Extra or mcp.Double
+  "mcp.Extra": "Extra",
+  "mcp.Double": "Double",
+  "mcp.pig_pushers_end_single_player": "%1$s could not push their pig into the barn.",
+  "mcp.mouse_trap_rules_single_player.1": "Trap the mouse in a 1x1 space in under %1$s seconds.", // 1: score
+  "mcp.mouse_trap_rules_single_player.2": "The mouse will move straight ahead and will change directions each time it runs into a wall.",
+  "mcp.mouse_trap_rules_single_player.3": "Throw eggs to set a block on the ground where it lands.",
+  "mcp.mouse_trap_rules_single_player.4": "You will receive an egg 1.5 seconds after one is thrown."
 }

@@ -124,7 +124,7 @@
   "mcp.biome": "land rum",
   "mcp.Fly_": "Soar!",
   "mcp.Tip_": "Ol' Sea Advice>",
-  "mcp.Jump_": "Jump!",
+  "mcp.Jump_": "Leap!",
   "mcp.Capture_": "Capture",
   "mcp.Witch_": "Witch>",
   "mcp.Mooshroom_": "Mooshroom>",
@@ -1520,7 +1520,7 @@
   "mcp.arcane_atoll_cutscene.5": "%1$sEntering thar %2$s hut gives ye thar option t' choose one o' three random spells t' cast fer free.", // 1: mcp.arcane_atoll_cutscene.5.1, 2: mcp.arcane_atoll_cutscene.5.2
   "mcp.arcane_atoll_cutscene.6.1": "\nMagenta Landmarks> ",
   "mcp.arcane_atoll_cutscene.6": "%1$sLanding on a magenta landmark will cast a random spell.", // 1: mcp.arcane_atoll_cutscene.6.1
-  "mcp.arcane_atoll_cutscene.7.1": "\nSpell Caster Spiker> ",
+  "mcp.arcane_atoll_cutscene.7.1": "\nHex Master Spiker> ",
   "mcp.arcane_atoll_cutscene.7.2": "Map Made Shinin' Spiker",
   "mcp.arcane_atoll_cutscene.7.3": "Arcane Wizard's",
   "mcp.arcane_atoll_cutscene.7.4": "magenta landmarks",
@@ -1543,7 +1543,7 @@
   "mcp.arcane_atoll_description.1.3": "Challenges> ",
   "mcp.arcane_atoll_description.1.4": "Phantom Keepers> ",
   "mcp.arcane_atoll_description.1.5": "Map Made Shinin' Spiker> ",
-  "mcp.arcane_atoll_description.1": "%1$sThis board has magical spells that can make gameplay chaotic. Spells be unleashed by passing thar Wizard Hut where ye can choose one o' three spells or by landing on a %2$s where a random event spell will occur. Spells can do all sorts o' things t' impact gameplay such as changing thar price o' shop trinkets, spawning trinkets on thar board, increasing swashbuckler rolls n' much more.\n\n%3$sThere be three reckonin's on thar board that ye can attempt t' earn doubloons.%4$sPass by them n' they will send thar mystical phantom t' carry ye over thar lagoon fer a cost o' 7 doubloons, but thar phantom can only be on one side o' thar lagoon at a time.\n\n%5$sThe bonus shinin' spiker fer this board be thar Spell Caster Shinin' Spiker n' be awarded t' thar swashbuckler that casts thar mosts spells either through thar wizard hut or magenta landmarks.", // 1: mcp.arcane_atoll_description.1.1, 2: mcp.arcane_atoll_description.1.2, 3: mcp.arcane_atoll_description.1.3, 4: mcp.arcane_atoll_description.1.4, 5: mcp.arcane_atoll_description.1.5
+  "mcp.arcane_atoll_description.1": "%1$sThis board has magical spells that can make gameplay chaotic. Spells be unleashed by passing thar Wizard Hut where ye can choose one o' three spells or by landing on a %2$s where a random event spell will occur. Spells can do all sorts o' things t' impact gameplay such as changing thar price o' shop trinkets, spawning trinkets on thar board, increasing swashbuckler rolls n' much more.\n\n%3$sThere be three reckonin's on thar board that ye can attempt t' earn doubloons.%4$sPass by them n' they will send thar mystical phantom t' carry ye over thar lagoon fer a cost o' 7 doubloons, but thar phantom can only be on one side o' thar lagoon at a time.\n\n%5$sThe bonus shinin' spiker fer this board be thar Hex Master Shinin' Spiker n' be awarded t' thar swashbuckler that casts thar mosts spells either through thar wizard hut or magenta landmarks.", // 1: mcp.arcane_atoll_description.1.1, 2: mcp.arcane_atoll_description.1.2, 3: mcp.arcane_atoll_description.1.3, 4: mcp.arcane_atoll_description.1.4, 5: mcp.arcane_atoll_description.1.5
   "mcp.MissingPlayerActionBarAlert": "All swashbucklers must be online t' continue",
   "mcp.award_adventurer_star.2.1": "Tomb Raider Shinin' Spiker",
   "mcp.award_adventurer_star.2": "The %1$s be awarded t' thar swashbuckler that completed thar most temple stages", // 1: mcp.award_adventurer_star.2.1
@@ -2038,10 +2038,10 @@
   "mcp.award_runner_star.15.1": "Aqua Tribe",
   "mcp.award_runner_star.15.2": " wit'",
   "mcp.award_runner_star.15": "%1$s%2$s %3$s landmarks traveled!", // 1: mcp.award_runner_star.15.1, 2: mcp.award_runner_star.15.2, 3: score
-  "mcp.award_sc_star.2.1": "Spell Caster Shinin' Spiker",
+  "mcp.award_sc_star.2.1": "Hex Master Shinin' Spiker",
   "mcp.award_sc_star.2": "The %1$s be awarded t' thar swashbuckler that casts thar most spells.", // 1: mcp.award_sc_star.2.1
   "mcp.award_sc_star.3": "The swashbuckler who cast thar most spells be...",
-  "mcp.award_sc_star.4.1": "Spell Caster Shinin' Spiker",
+  "mcp.award_sc_star.4.1": "Hex Master Shinin' Spiker",
   "mcp.award_sc_star.4": "The %1$s be awarded t' thar tribe that casts thar most spells.", // 1: mcp.award_sc_star.4.1
   "mcp.award_sc_star.5": "The tribe that cast thar most spells be...",
   "mcp.award_sc_star.6.1": " wit'",
@@ -3279,7 +3279,7 @@
   "mcp.dusty_dunes_toggle_daytime.4.1": "Dark Spiker Hawker> ",
   "mcp.dusty_dunes_toggle_daytime.4": "%1$sBwahahahahaha! I put a curse on this desert n' all who inhabit it!", // 1: mcp.dusty_dunes_toggle_daytime.4.1
   "mcp.dusty_dunes_toggle_daytime.5.1": "Shinin' Spiker Hawker> ",
-  "mcp.dusty_dunes_toggle_daytime.5": "%1$sIf ye can beat thar heat n' make it t' this oasis, I will trade ye a %2$s fer 20 %3$s!", // 1: mcp.dusty_dunes_toggle_daytime.5.1, 2: mcp.Star, 3: mcp.Coins
+  "mcp.dusty_dunes_toggle_daytime.5": "%1$sIf ye can beat thar heat n' make it t' this oasis, I will trade ye a %2$s fer %4$s %3$s!", // 1: mcp.dusty_dunes_toggle_daytime.5.1, 2: mcp.Star, 3: mcp.Coins
   "mcp.dusty_dunes_toggle_daytime.6.1": "Dark Spiker Hawker> ",
   "mcp.dusty_dunes_toggle_daytime.6": "%1$sIf ye approach me, I will give ye a %2$s, which will immediately destroy a single %3$s o' yers!", // 1: mcp.dusty_dunes_toggle_daytime.6.1, 2: mcp.Ztar, 3: mcp.Star
   "mcp.dusty_dunes_warp.1": "You cannot double warp.",
@@ -3518,7 +3518,7 @@
   "mcp.equipment_description.6.4": "3 Helm Runs",
   "mcp.equipment_description.6.5": "2 Helm Runs",
   "mcp.equipment_description.6.9": "Full Set Bonus: ",
-  "mcp.equipment_description.6": "%1$sChoose to warp (throw body shell) to a random landmark at the start of yer helm run.%2$s%3$s%4$s1 Body Shell: %5$s%6$s2 Body Shells: %7$s%8$s3 Body Shells: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s Can recall yer warp (throw body shell again)", // 1: mcp.equipment_description.6.1, 2: "\n", 3: mcp.equipment_description.6.2, 4: "\n", 5: mcp.equipment_description.6.3, 6: "\n", 7: mcp.equipment_description.6.4, 8: "\n", 9: mcp.equipment_description.6.5, 10: "\n", 11: mcp.EnderNote, 12: mcp.Upgrades, 13: ": ", 14: mcp.ender_upgrade, 15: "\n", 16: mcp.equipment_description.6.9
+  "mcp.equipment_description.6": "%1$sChoose to warp (throw body shell) to a random landmark at the start of yer helm run.%2$s%3$s%4$s1 Body Shell: %5$s%6$s2 Body Shells: %7$s%8$s3 Body Shells: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s Can recall yer warp (throw body shell again). Earns you 5 coins for teleporting in any way on the board.", // 1: mcp.equipment_description.6.1, 2: "\n", 3: mcp.equipment_description.6.2, 4: "\n", 5: mcp.equipment_description.6.3, 6: "\n", 7: mcp.equipment_description.6.4, 8: "\n", 9: mcp.equipment_description.6.5, 10: "\n", 11: mcp.EnderNote, 12: mcp.Upgrades, 13: ": ", 14: mcp.ender_upgrade, 15: "\n", 16: mcp.equipment_description.6.9
   "mcp.equipment_setting.1": "Regular",
   "mcp.equipment_setting.2": "Extra",
   "mcp.equipment_setting.3": "Double",
@@ -3640,6 +3640,7 @@
   "mcp.fi_alter_reward_item.40": "%1$s won a %2$s!", // 1: player, 2: mcp.TripleStarDiscountVoucher
   "mcp.fi_alter_reward_item.41": "%1$s won a %2$s!", // 1: player, 2: mcp.Star
   "mcp.fi_alter_reward_item.42": "%1$s won a %2$s!", // 1: player, 2: mcp.StarCounterfeiter
+  "mcp.fi_altar_reward_item.43": "%1$s won two %2$s!", 
   "mcp.fi_alter_sacrifice.1": "%1$s sacrificed %2$s%3$s", // 1: player, 2: score, 3: "\uE005"
   "mcp.fi_alter_sacrifice.2": "Coins sacrificed (before enchantment): %1$s", // 1: score
   "mcp.fi_alter_sacrifice.3": "Coins sacrificed (before enchantment): %1$s", // 1: score
@@ -4077,13 +4078,14 @@
   "mcp.ghast_blast_start.1": "Blast!",
   "mcp.ghast_blast_tick.1": "%1$s has been sent to Davy Jones' Locker!", // 1: player
   "mcp.ghost_hunt.1": "%1$s will play as thar ghosts n' %2$s will play as thar hunter.", // 1: player, 2: player
+  "mcp.ghost_hunt.singleplayer": "%1$s will play as thar hunter n' must plunder thar three souls that be hauntin' thar village.", // 1: player, 2: player
   "mcp.ghost_hunt_rules.1": "%1$s be invisible n' emit faint white particles but can still see each other.", // 1: player
   "mcp.ghost_hunt_rules.2": "The ghosts' goal be t' haunt thar villagers by hitting them until they get converted. Villagers turn into zombies when converted.",
   "mcp.ghost_hunt_rules.3": "The hunter has a sword wit' a short cooldown, but be able t' hit villagers on accident.",
   "mcp.ghost_hunt_rules.4": "%1$s must defend thar village by sending all thar ghosts off thar plank before all thar villagers get haunted.", // 1: player
   "mcp.ghost_hunt_start.1": "Hunt!",
   "mcp.ghost_hunt_tick.1": "Game ending...",
-  "mcp.ghost_hunt_tick.2": "The sun be now rising. Ghost will now die from thar sun.",
+  "mcp.ghost_hunt_tick.2": "The sun be now rising. Souls will now die from thar sun.",
   "mcp.ghost_mode.1": "%1$s has unleashed %2$s!", // 1: player, 2: mcp.GhostMode
   "mcp.ghost_mode.2": "Tip> Ye can crouch over thar covered manhole t' go through it.",
   "mcp.ghost_mode_description.1.3": "10 Doubloons",
@@ -4347,9 +4349,12 @@
   "mcp.greenlight.1": "GREEN FLARE",
   "mcp.greenlight.2": "GREEN FLARE",
   "mcp.greenlight.3": " ",
-  "mcp.ground_mark.1": "You must jump from thar helicopter n' land as close t' thar black banner as possible.",
+  "mcp.ground_mark.1": "You must jump from thar helicopter n' land as close t' thar black flag as possible.",
   "mcp.ground_mark_end.2": "%1$s landed closer t' thar mark!", // 1: player
-  "mcp.ground_mark_rules.1": "The swashbuckler that lands closest t' thar banner wins!.",
+  "mcp.ground_mark_end.3": "%1$s landed within thar range o' thar flag!", // 1: player
+  "mcp.ground_mark_end.4": "%1$s did not land within thar range o' thar flag!", // 1: player
+  "mcp.ground_mark_rules.1": "The swashbuckler that lands closest t' thar flag wins!.",
+  "mcp.ground_mark_rules.2": "Ye must land within 0.%1$s paces o' thar flag t' conquer thar scallywag!",
   "mcp.gt_aquaa.1": "%1$s has chosen!", // 1: player
   "mcp.gt_aquab.1": "%1$s has chosen!", // 1: player
   "mcp.gt_aquac.1": "%1$s has chosen!", // 1: player
@@ -6055,7 +6060,7 @@
   "mcp.port_town_cutscene.8.2": " yellow ",
   "mcp.port_town_cutscene.8.3": " Shinin' Spiker ",
   "mcp.port_town_cutscene.8": "%1$sAll%2$sspaces have a small chance t' send ye t' thar start o' thar lucky path. Reaching thar end o' thar Lucky Path will reward ye wit' a free%3$sand return ye back t' yer previous location.", // 1: mcp.port_town_cutscene.8.1, 2: mcp.port_town_cutscene.8.2, 3: mcp.port_town_cutscene.8.3
-  "mcp.port_town_cutscene.9.1": "\nCoin Stealer Shinin' Spiker> ",
+  "mcp.port_town_cutscene.9.1": "\nDoubloon Plunderer Shinin' Spiker> ",
   "mcp.port_town_cutscene.9.2": "Map Made Shinin' Spiker",
   "mcp.port_town_cutscene.9.5": "Bonus Shinin' Spiker",
   "mcp.port_town_cutscene.9": "%1$sThe %2$s fer this board be awarded t' thar swashbuckler that steals thar most %3$s. Any %4$s stolen through Bew, thar Lighthouse Cannon, or any trinket that transfers Doubloons from one swashbuckler t' another will count towards this %5$s.", // 1: mcp.port_town_cutscene.9.1, 2: mcp.port_town_cutscene.9.2, 3: mcp.Coins, 4: mcp.Coins, 5: mcp.port_town_cutscene.9.5
@@ -6116,8 +6121,8 @@
   "mcp.pp_cutscene.11": "%1$sAll%2$sspaces have a small chance t' send ye t' thar start o' thar lucky path. Reaching thar end o' thar Lucky Path will reward ye wit' a free%3$sand return ye back t' yer previous location.", // 1: mcp.pp_cutscene.11.1, 2: mcp.pp_cutscene.11.2, 3: mcp.pp_cutscene.11.3
   "mcp.pp_cutscene.12": "%1$s <NEXT>", // 1: mcp.previous
   "mcp.pp_cutscene.13": "%1$s <BON VOYAGE>", // 1: mcp.previous
-  "mcp.pp_deliver_end.1": "%1$s delivered %2$s%3$s.", // 1: player, 2: score, 3: mcp.Present
-  "mcp.pp_deliver_end.2": "%1$s delivered %2$s%3$s.", // 1: player, 2: score, 3: mcp.Presents
+  "mcp.pp_deliver_end.1": "%1$s delivered %2$s %3$s.", // 1: player, 2: score, 3: mcp.Present
+  "mcp.pp_deliver_end.2": "%1$s delivered %2$s %3$s.", // 1: player, 2: score, 3: mcp.Presents
   "mcp.pp_deliver_tick.1.1": "Timmy>",
   "mcp.pp_deliver_tick.1": "%1$s Ahoy. If ye have any presents t' deliver, come this way", // 1: mcp.pp_deliver_tick.1.1
   "mcp.pp_deliver_tick.2.1": "Santa>",
@@ -6995,7 +7000,8 @@
   "mcp.settings_readout.38.1": "Wayfinder Shinin' Spiker: ",
   "mcp.settings_readout.39.1": "Scarlet Shinin' Spiker: ",
   "mcp.settings_readout.40.1": "Scarlet Shinin' Spiker: ",
-  "mcp.BoardSpecificStar_": "Map Made Shinin' Spiker: %1$s", // 1: entity
+  "mcp.settings_readout.41.1": "Map Made Shinin' Spiker: %1$s",
+  "mcp.BoardSpecificStar_": "Map Made Shinin' Spiker: ", // 1: entity
   "mcp.set_duel_10_coins_sign.1": "10",
   "mcp.set_duel_20_coins_sign.1": "20",
   "mcp.set_duel_40_coins_sign.1": "40",
@@ -7040,6 +7046,7 @@
   "mcp.sheep_scramble_rules.1": "You will have 10 seconds t' view thar entire herd.",
   "mcp.sheep_scramble_rules.2": "When thar time be up, ye must guess thar number o' sheep in thar herd by triggering an objective in thar chat.",
   "mcp.sheep_scramble_rules.3": "Whoever guesses closest t' thar actual number o' sheep wins!",
+  "mcp.sheep_scramble_rules.singleplayer": "Ye must guess the number o' sheep within %1$s t' win thar scallywag.",
   "mcp.sheep_scramble_start.1": "Guesstimate!",
   "mcp.sheep_scramble_tick.1": "type: '/trigger SheepGuess set [Guess]' t' input yer guess",
   "mcp.sheep_scramble_tick.2": "Guess Inputted: %1$s", // 1: score
@@ -7240,7 +7247,7 @@
   "mcp.ssnexttask2.1": "Steve says punch another swashbuckler",
   "mcp.ssnexttask2.2": "Punch another swashbuckler",
   "mcp.ssnexttask2.3": "Punch another swashbuckler",
-  "mcp.ssnexttask2.4": "Steve says crouch",
+  "mcp.ssnexttask2.4": "Steve says creep",
   "mcp.ssnexttask2.5": "Steve says put on diamond Peg-legs",
   "mcp.ssnexttask2.6": "Steve says put on golden Peg-legs",
   "mcp.ssnexttask2.7": "Steve says put on leather Peg-legs",
@@ -7250,7 +7257,7 @@
   "mcp.ssnexttask2.11": "Steve says put on diamond Peg-legs",
   "mcp.ssnexttask2.12": "Steve says put on golden Peg-legs",
   "mcp.ssnexttask2.13": "Steve says put on leather Peg-legs",
-  "mcp.ssnexttask2.14": "Steve says jump",
+  "mcp.ssnexttask2.14": "Steve says leap",
   "mcp.ssnexttask2.15": "Steve says graze at thar ceiling",
   "mcp.ssnexttask2.16": "Graze at thar ceiling",
   "mcp.ssnexttask2.17": "Graze at thar ceiling",
@@ -8376,6 +8383,7 @@
   "mcp.tic_tac_toe_task.13.2.hover": "Traverse 5+ additional landmarks using thar Fleety Body Shell",
   "mcp.tic_tac_toe_task.13": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task13
   "mcp.tic_tac_toe_task.14.2.hover": "Plunder 15+ doubloons from other swashbucklers",
+  "mcp.tic_tac_toe_task.14.2.sp.hover": "Plunder 15+ doubloons from non-swashbuckler sailors",
   "mcp.tic_tac_toe_task.14": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task14
   "mcp.tic_tac_toe_task.15.2.hover": "Fork for 5 unique trinkets from thar huts",
   "mcp.tic_tac_toe_task.15": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task15
@@ -8402,10 +8410,12 @@
   "mcp.tic_tac_toe_task.26.2.hover": "Claim victory in a %1$sv%2$s scallywag as the tribe o' %1$s",
   "mcp.tic_tac_toe_task.26": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task26
   "mcp.tic_tac_toe_task.27.2.hover": "Unleash a Swashbuckler Swappin' o' Swashbuckler Swap'n Grab t' swap landmarks with an enemy",
+  "mcp.tic_tac_toe_task.27.2.hover": "Unleash a Pipe o' Warpin' or get yer landmark moved through chance time",
   "mcp.tic_tac_toe_task.27": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task27
   "mcp.tic_tac_toe_task.28.2.hover": "Toss an 8 using a Jolly Hex Cube (ignoring toss lifts)",
   "mcp.tic_tac_toe_task.28": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task28
   "mcp.tic_tac_toe_task.29.2.hover": "Strip o' plunder another swashbuckler's turn",
+  "mcp.tic_tac_toe_task.29.2.sp.hover": "Unleash a Combo Card",
   "mcp.tic_tac_toe_task.29": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task29
   "mcp.tic_tac_toe_task.30.2.hover": "Unleash a Cursed Cube/Dual Spirited Cube on yerself",
   "mcp.tic_tac_toe_task.30": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task30
@@ -8414,10 +8424,12 @@
   "mcp.tic_tac_toe_task.32.2.hover": "Unleash a Dov'r Chip o' a Scurvy Dov'r Chip",
   "mcp.tic_tac_toe_task.32": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task32
   "mcp.tic_tac_toe_task.33.2.hover": "Have an enemy land directly on one o' yer snares",
+  "mcp.tic_tac_toe_task.33.2.sp.hover": "Land directly on one o' yer snares",
   "mcp.tic_tac_toe_task.33": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task33
   "mcp.tic_tac_toe_task.34.2.hover": "Burn thru one o' yer snares with multiple uses",
   "mcp.tic_tac_toe_task.34": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task34
   "mcp.tic_tac_toe_task.35.2.hover": "Avoid o' convert an enemy's snare usin' Spooky Mode o' Haunter Mode",
+  "mcp.tic_tac_toe_task.35.2.sp.hover": "Avoid o' convert a snare usin' Spooky Mode o' Haunter Mode",
   "mcp.tic_tac_toe_task.35": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task35
   "mcp.tic_tac_toe_task.36.2.hover": "For fer a shinin' spiker from a Single-Use Shinin' Spiker Hawker",
   "mcp.tic_tac_toe_task.36": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task36
@@ -8440,34 +8452,48 @@
   "mcp.tic_tac_toe_task.45.2.hover": "Collect 10+ doubloons from the doubloon robbin' reckonin' in a single run",
   "mcp.tic_tac_toe_task.45": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task45
   "mcp.tic_tac_toe_task.46.2.hover": "Complete two round trips in a single helm run",
+  "mcp.tic_tac_toe_task.46.2.sp.hover": "Complete two round trips in a single helm run (Floatin' Archipelago)",
   "mcp.tic_tac_toe_task.46": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task46
   "mcp.tic_tac_toe_task.47.2.hover": "Enter n' Exit Bew's portal without plunderin' from anyone",
+  "mcp.tic_tac_toe_task.47.2.sp.hover": "Enter n' Exit Bew's portal without forgin' any doubloons or shinin' spikers (Docking Port)",
   "mcp.tic_tac_toe_task.47": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task47
   "mcp.tic_tac_toe_task.48.2.hover": "Defeat thar Great Sea Lurker",
+  "mcp.tic_tac_toe_task.48.2.sp.hover": "Defeat thar Great Sea Lurker (Atlantis)",
   "mcp.tic_tac_toe_task.48": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task48
   "mcp.tic_tac_toe_task.49.2.hover": "Make ice cream melt by landing on thar magenta landmark below thar ice cream cone",
+  "mcp.tic_tac_toe_task.49.2.sp.hover": "Make ice cream melt by landing on thar magenta landmark below thar ice cream cone (Candytopia)",
   "mcp.tic_tac_toe_task.49": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task49
   "mcp.tic_tac_toe_task.50.2.hover": "Warp t' a random warp",
+  "mcp.tic_tac_toe_task.50.2.sp.hover": "Warp t' a random warp (Pac Back Halls)",
   "mcp.tic_tac_toe_task.50": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task50
   "mcp.tic_tac_toe_task.51.2.hover": "Unleash and lose doubloons or a shinin' spiker from the shuffle storm",
+  "mcp.tic_tac_toe_task.51.2.sp.hover": "Unleash and lose doubloons or a shinin' spiker from the shuffle storm (Stillwell Glade)",
   "mcp.tic_tac_toe_task.51": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task51
   "mcp.tic_tac_toe_task.52.2.hover": "Poison thar Potion Brewer",
+  "mcp.tic_tac_toe_task.52.2.sp.hover": "Poison thar Potion Brewer (Shroom Cavern)",
   "mcp.tic_tac_toe_task.52": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task52
   "mcp.tic_tac_toe_task.53.2.hover": "Have a deckhand pet warp through thar magenta pipe",
+  "mcp.tic_tac_toe_task.53.2.sp.hover": "Have a deckhand pet warp through thar magenta pipe (Warpwind Ravine)",
   "mcp.tic_tac_toe_task.53": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task53
   "mcp.tic_tac_toe_task.54.2.hover": "Launch into the air 3+ times from landing on magenta landmarks",
+  "mcp.tic_tac_toe_task.54.2.sp.hover": "Launch into the air 3+ times from landing on magenta landmarks (Hornpipe Storage)",
   "mcp.tic_tac_toe_task.54": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task54
   "mcp.tic_tac_toe_task.55.2.hover": "Give an trinket t' Pablo in exchange fer more doubloons fer investin'",
+  "mcp.tic_tac_toe_task.55.2.sp.hover": "Give an trinket t' Pablo in exchange fer more doubloons fer investin' (Suburban Court)",
   "mcp.tic_tac_toe_task.55": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task55
   "mcp.tic_tac_toe_task.56.2.hover": "Get a piece o' grub plundered from ye",
   "mcp.tic_tac_toe_task.56": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task56
   "mcp.tic_tac_toe_task.57.2.hover": "Sail on thar flyin' devil twice",
+  "mcp.tic_tac_toe_task.57.2.sp.hover": "Sail on thar flyin' devil twice (Hexed Circlet)",
   "mcp.tic_tac_toe_task.57": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task57
   "mcp.tic_tac_toe_task.58.2.hover": "Deliver 10+ presents in a single sail",
+  "mcp.tic_tac_toe_task.58.2.sp.hover": "Deliver 10+ presents in a single sail (Jolly Polar Fest)",
   "mcp.tic_tac_toe_task.58": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task58
   "mcp.tic_tac_toe_task.59.2.hover": "Be plundered o' a shinin' spiker from thar Dark Spiker Hawker",
+  "mcp.tic_tac_toe_task.59.2.sp.hover": "Be plundered o' a shinin' spiker from thar Dark Spiker Hawker (Dreary Desert)",
   "mcp.tic_tac_toe_task.59": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task59
   "mcp.tic_tac_toe_task.60.2.hover": "Get judged by Freyr twice",
+  "mcp.tic_tac_toe_task.60.2.sp.hover": "Get judged by Freyr twice (Suit Stockade)",
   "mcp.tic_tac_toe_task.60": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task60
   "mcp.tic_tac_toe_task.61.2.hover": "Break a Mystic Targe o' a Prickly Mystic Targe",
   "mcp.tic_tac_toe_task.61": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task61
@@ -8477,7 +8503,7 @@
   "mcp.tic_tac_toe_task.63": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task63
   "mcp.tic_tac_toe_task.64.2.hover": "Fly over 30+ landmarks usin' thar Sweet Boomstick/Grainy Boomstick",
   "mcp.tic_tac_toe_task.64": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task64
-  "mcp.tic_tac_toe_task.65.2.hover": "Toss a Shinin' Spiker Robbin' o' a Shinin' Spiker Plunder'n'Dupe overboard",
+  "mcp.tic_tac_toe_task.65.2.hover": "Toss a Shinin' Spiker Robbin', Shinin' Spiker Plunder'n'Dupe overboard, Shinin' Spiker Forger, o' a Gilded Shinin' Spiker Forger overboard",
   "mcp.tic_tac_toe_task.65": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task65
   "mcp.tic_tac_toe_task.66.2.hover": "Have 3 o' thar same trinket in yet bag (galleon'd no matter fer this)",
   "mcp.tic_tac_toe_task.66": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task6
@@ -8486,38 +8512,52 @@
   "mcp.tic_tac_toe_task.68.2.hover": "Have a net increase o' 30+ Doubloons in a single helm run without trigger'n a scallywag",
   "mcp.tic_tac_toe_task.68": "%1$s completed %2$s", // 1: player, 2: mcp.ttt_task6
   "mcp.tic_tac_toe_task.69.2.hover": "Switch thar traffic lights twice in one helm run",
+  "mcp.tic_tac_toe_task.69.2.sp.hover": "Switch thar traffic lights twice in one helm run (Scuttle Square)",
   "mcp.tic_tac_toe_task.69": "%1$s completed %2$s",
-  "mcp.tic_tac_toe_task.70.2.hover": "Complete any Expedition",
+  "mcp.tic_tac_toe_task.70.2.hover": "Complete any expedition",
+  "mcp.tic_tac_toe_task.70.2.sp.hover": "Complete any expedition (Floatin' Archipelago)",
   "mcp.tic_tac_toe_task.70": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.71.2.hover": "Strike two swashbucklers at once with thar cannon",
+  "mcp.tic_tac_toe_task.71.2.sp.hover": "Strike two landlubbers at once with thar cannon (Docking Port)",
   "mcp.tic_tac_toe_task.71": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.72.2.hover": "Pay Bew a visit twice",
   "mcp.tic_tac_toe_task.72": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.73.2.hover": "Fork for five shinin' spikers at once",
+  "mcp.tic_tac_toe_task.73.2.sp.hover": "Fork for five shinin' spikers at once (Stillwell Glade)",
   "mcp.tic_tac_toe_task.73": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.74.2.hover": "Complete every reckonin' on thar map",
+  "mcp.tic_tac_toe_task.74.2.sp.hover": "Complete every reckonin' on thar map (Shroom Cavern)",
   "mcp.tic_tac_toe_task.74": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.75.2.hover": "Invest coins into Parcel 5",
+  "mcp.tic_tac_toe_task.75.2.sp.hover": "Invest coins into Parcel 5 (Suburban Court)",
   "mcp.tic_tac_toe_task.75": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.76.2.hover": "Unleash two hexes in one helm run",
+  "mcp.tic_tac_toe_task.76.2.sp.hover": "Unleash two hexes in one helm run (Hexed Circlet)",
   "mcp.tic_tac_toe_task.76": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.77.2.hover": "Scourage 5+ presents from thar Grinch's hideout reckonin'",
+  "mcp.tic_tac_toe_task.77.2.sp.hover": "Scourage 5+ presents from thar Grinch's hideout reckonin' (Jolly Polar Fest)",
   "mcp.tic_tac_toe_task.77": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.78.2.hover": "Complete a temple dungeon without gettin' banged up",
+  "mcp.tic_tac_toe_task.78.2.sp.hover": "Complete a temple dungeon without gettin' banged up (Dreary Desert)",
   "mcp.tic_tac_toe_task.78": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.79.2.hover": "Sacrifice 5+ foul karma at once in thar soul room",
+  "mcp.tic_tac_toe_task.79.2.sp.hover": "Sacrifice 5+ foul karma at once in thar soul room (Suit Stockade)",
   "mcp.tic_tac_toe_task.79": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.80.2.hover": "Complete any reckonin' twice",
+  "mcp.tic_tac_toe_task.80.2.sp.hover": "Complete any reckonin' twice (Whirligig Revelrous)",
   "mcp.tic_tac_toe_task.80": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.81.2.hover": "Plant yer feet on every unique single-hued landmark",
   "mcp.tic_tac_toe_task.81": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.82.2.hover": "Win a minigame that was gambled on",
   "mcp.tic_tac_toe_task.82": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.83.2.hover": "Pay for %1$s tolls",
+  "mcp.tic_tac_toe_task.83.2.sp.hover": "Pay for %1$s tolls (Yard o' Keeps)",
   "mcp.tic_tac_toe_task.83": "%1$s completed %2$s",
-  "mcp.tic_tac_toe_task.84.2.hover": "Cradle any [new] relic fer five helm runs in a row",
+  "mcp.tic_tac_toe_task.84.2.hover": "Cradle any [new] relic fer five full helm runs in a row",
+  "mcp.tic_tac_toe_task.84.2.sp.hover": "Cradle any [new] relic fer five full helm runs in a row (Pit o' Greenery)",
   "mcp.tic_tac_toe_task.84": "%1$s completed %2$s",
   "mcp.tic_tac_toe_task.85.2.hover": "Teleport from thar same teleporter position two times",
+  "mcp.tic_tac_toe_task.85.2.sp.hover": "Teleport from thar same teleporter position two times (Pit o' Greenery)",
   "mcp.tic_tac_toe_task.85": "%1$s completed %2$s",
   "mcp.tic_tac_toe_complete": "%1$s has scribbled thru thar tic-tac-toe card. Swashbucklers have %2$s helm runs after this time at helm terminates t' scribble thru their map n' scourage thar spoils.", // 1: player, 2: number
   "mcp.tic_tac_toe_complete": "%1$s has scribbled thru thar tic-tac-toe card.", // 1: player, 2: number
@@ -8698,7 +8738,7 @@
   "mcp.updatebonusstarstell.5": "%1$s has thar Top Decker Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.6": "%1$s has thar Ticket Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.7": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: player
-  "mcp.updatebonusstarstell.8": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: player
+  "mcp.updatebonusstarstell.8": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.9": "%1$s has thar Trinket Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.10": "%1$s has thar Haggler Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.11": "%1$s has thar Pellet Shinin' Spiker!", // 1: player
@@ -8708,7 +8748,7 @@
   "mcp.updatebonusstarstell.15": "%1$s has thar Fortune Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.16": "%1$s has thar Diversification Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.17": "%1$s has thar Instigator Shinin' Spiker!", // 1: player
-  "mcp.updatebonusstarstell.18": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: player
+  "mcp.updatebonusstarstell.18": "%1$s has thar Hex Master Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.19": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.20": "%1$s has thar Tomb Raider Shinin' Spiker!", // 1: player
   "mcp.updatebonusstarstell.21": "%1$s has thar Majestic Shinin' Spiker!", // 1: player
@@ -8721,7 +8761,7 @@
   "mcp.updatebonusstarstell.28": "%1$s has thar Top Decker Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.29": "%1$s has thar Ticket Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.30": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.Nobody
-  "mcp.updatebonusstarstell.31": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.Nobody
+  "mcp.updatebonusstarstell.31": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.32": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.33": "%1$s has thar Haggler Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.34.2.hover": "This star is awarded to the player that collects the most pellets",
@@ -8733,7 +8773,7 @@
   "mcp.updatebonusstarstell.39": "%1$s has thar Diversification Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.40.2.hover": "This star is awarded to the player that initiates the most duels, micro duels, and battle minigames",
   "mcp.updatebonusstarstell.40": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.Nobody
-  "mcp.updatebonusstarstell.41": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.Nobody
+  "mcp.updatebonusstarstell.41": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.42": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.43": "%1$s has thar Tomb Raider Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell.44": "%1$s has thar Majestic Shinin' Spiker!", // 1: mcp.Nobody
@@ -8754,7 +8794,7 @@
   "mcp.updatebonusstarstell_doubles.7.1": "Aqua Tribe",
   "mcp.updatebonusstarstell_doubles.7": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.7.1
   "mcp.updatebonusstarstell_doubles.8.1": "Aqua Tribe",
-  "mcp.updatebonusstarstell_doubles.8": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.8.1
+  "mcp.updatebonusstarstell_doubles.8": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.8.1
   "mcp.updatebonusstarstell_doubles.9.1": "Aqua Tribe",
   "mcp.updatebonusstarstell_doubles.9": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.9.1
   "mcp.updatebonusstarstell_doubles.10.1": "Aqua Tribe",
@@ -8774,7 +8814,7 @@
   "mcp.updatebonusstarstell_doubles.17.1": "Aqua Tribe",
   "mcp.updatebonusstarstell_doubles.17": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.17.1
   "mcp.updatebonusstarstell_doubles.18.1": "Aqua Tribe",
-  "mcp.updatebonusstarstell_doubles.18": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.18.1
+  "mcp.updatebonusstarstell_doubles.18": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.18.1
   "mcp.updatebonusstarstell_doubles.19.1": "Aqua Tribe",
   "mcp.updatebonusstarstell_doubles.19": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.19.1
   "mcp.updatebonusstarstell_doubles.20.1": "Aqua Tribe",
@@ -8800,7 +8840,7 @@
   "mcp.updatebonusstarstell_doubles.30.1": "Gold Tribe",
   "mcp.updatebonusstarstell_doubles.30": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.30.1
   "mcp.updatebonusstarstell_doubles.31.1": "Gold Tribe",
-  "mcp.updatebonusstarstell_doubles.31": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.31.1
+  "mcp.updatebonusstarstell_doubles.31": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.31.1
   "mcp.updatebonusstarstell_doubles.32.1": "Gold Tribe",
   "mcp.updatebonusstarstell_doubles.32": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.32.1
   "mcp.updatebonusstarstell_doubles.33.1": "Gold Tribe",
@@ -8821,7 +8861,7 @@
   "mcp.updatebonusstarstell_doubles.40.1": "Gold Tribe",
   "mcp.updatebonusstarstell_doubles.40": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.40.1
   "mcp.updatebonusstarstell_doubles.41.1": "Gold Tribe",
-  "mcp.updatebonusstarstell_doubles.41": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.41.1
+  "mcp.updatebonusstarstell_doubles.41": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.41.1
   "mcp.updatebonusstarstell_doubles.42.1": "Gold Tribe",
   "mcp.updatebonusstarstell_doubles.42": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.42.1
   "mcp.updatebonusstarstell_doubles.43.1": "Gold Tribe",
@@ -8847,7 +8887,7 @@
   "mcp.updatebonusstarstell_doubles.53.1": "Teal Tribe",
   "mcp.updatebonusstarstell_doubles.53": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.53.1
   "mcp.updatebonusstarstell_doubles.54.1": "Teal Tribe",
-  "mcp.updatebonusstarstell_doubles.54": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.54.1
+  "mcp.updatebonusstarstell_doubles.54": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.54.1
   "mcp.updatebonusstarstell_doubles.55.1": "Teal Tribe",
   "mcp.updatebonusstarstell_doubles.55": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.55.1
   "mcp.updatebonusstarstell_doubles.56.1": "Teal Tribe",
@@ -8868,7 +8908,7 @@
   "mcp.updatebonusstarstell_doubles.63.1": "Teal Tribe",
   "mcp.updatebonusstarstell_doubles.63": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.63.1
   "mcp.updatebonusstarstell_doubles.64.1": "Teal Tribe",
-  "mcp.updatebonusstarstell_doubles.64": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.64.1
+  "mcp.updatebonusstarstell_doubles.64": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.64.1
   "mcp.updatebonusstarstell_doubles.65.1": "Teal Tribe",
   "mcp.updatebonusstarstell_doubles.65": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.65.1
   "mcp.updatebonusstarstell_doubles.66.1": "Teal Tribe",
@@ -8894,7 +8934,7 @@
   "mcp.updatebonusstarstell_doubles.76.1": "Purple Tribe",
   "mcp.updatebonusstarstell_doubles.76": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.76.1
   "mcp.updatebonusstarstell_doubles.77.1": "Purple Tribe",
-  "mcp.updatebonusstarstell_doubles.77": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.77.1
+  "mcp.updatebonusstarstell_doubles.77": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.77.1
   "mcp.updatebonusstarstell_doubles.78.1": "Purple Tribe",
   "mcp.updatebonusstarstell_doubles.78": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.78.1
   "mcp.updatebonusstarstell_doubles.79.1": "Purple Tribe",
@@ -8915,7 +8955,7 @@
   "mcp.updatebonusstarstell_doubles.86.1": "Purple Tribe",
   "mcp.updatebonusstarstell_doubles.86": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.86.1
   "mcp.updatebonusstarstell_doubles.87.1": "Purple Tribe",
-  "mcp.updatebonusstarstell_doubles.87": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.87.1
+  "mcp.updatebonusstarstell_doubles.87": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.87.1
   "mcp.updatebonusstarstell_doubles.88.1": "Purple Tribe",
   "mcp.updatebonusstarstell_doubles.88": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.88.1
   "mcp.updatebonusstarstell_doubles.89.1": "Purple Tribe",
@@ -8941,7 +8981,7 @@
   "mcp.updatebonusstarstell_doubles.99.1": "Tan Tribe",
   "mcp.updatebonusstarstell_doubles.99": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.99.1
   "mcp.updatebonusstarstell_doubles.100.1": "Tan Tribe",
-  "mcp.updatebonusstarstell_doubles.100": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.100.1
+  "mcp.updatebonusstarstell_doubles.100": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.100.1
   "mcp.updatebonusstarstell_doubles.101.1": "Tan Tribe",
   "mcp.updatebonusstarstell_doubles.101": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.101.1
   "mcp.updatebonusstarstell_doubles.102.1": "Tan Tribe",
@@ -8962,7 +9002,7 @@
   "mcp.updatebonusstarstell_doubles.109.1": "Tan Tribe",
   "mcp.updatebonusstarstell_doubles.109": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.109.1
   "mcp.updatebonusstarstell_doubles.110.1": "Tan Tribe",
-  "mcp.updatebonusstarstell_doubles.110": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.110.1
+  "mcp.updatebonusstarstell_doubles.110": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.110.1
   "mcp.updatebonusstarstell_doubles.111.1": "Tan Tribe",
   "mcp.updatebonusstarstell_doubles.111": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.111.1
   "mcp.updatebonusstarstell_doubles.112.1": "Tan Tribe",
@@ -8988,7 +9028,7 @@
   "mcp.updatebonusstarstell_doubles.122.1": "Pink Tribe",
   "mcp.updatebonusstarstell_doubles.122": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.122.1
   "mcp.updatebonusstarstell_doubles.123.1": "Pink Tribe",
-  "mcp.updatebonusstarstell_doubles.123": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.123.1
+  "mcp.updatebonusstarstell_doubles.123": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.123.1
   "mcp.updatebonusstarstell_doubles.124.1": "Pink Tribe",
   "mcp.updatebonusstarstell_doubles.124": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.124.1
   "mcp.updatebonusstarstell_doubles.125.1": "Pink Tribe",
@@ -9009,7 +9049,7 @@
   "mcp.updatebonusstarstell_doubles.132.1": "Pink Tribe",
   "mcp.updatebonusstarstell_doubles.132": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.132.1
   "mcp.updatebonusstarstell_doubles.133.1": "Pink Tribe",
-  "mcp.updatebonusstarstell_doubles.133": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.133.1
+  "mcp.updatebonusstarstell_doubles.133": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.133.1
   "mcp.updatebonusstarstell_doubles.134.1": "Pink Tribe",
   "mcp.updatebonusstarstell_doubles.134": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.updatebonusstarstell_doubles.134.1
   "mcp.updatebonusstarstell_doubles.135.1": "Pink Tribe",
@@ -9027,7 +9067,7 @@
   "mcp.updatebonusstarstell_doubles.143": "%1$s has thar Top Decker Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.144": "%1$s has thar Ticket Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.145": "%1$s has thar Trip Sailor Shinin' Spiker!", // 1: mcp.Nobody
-  "mcp.updatebonusstarstell_doubles.146": "%1$s has thar Coin Stealer Shinin' Spiker!", // 1: mcp.Nobody
+  "mcp.updatebonusstarstell_doubles.146": "%1$s has thar Doubloon Plunderer Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.147": "%1$s has thar Trinket Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.148": "%1$s has thar Haggler Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.149": "%1$s has thar Pellet Shinin' Spiker!", // 1: mcp.Nobody
@@ -9037,7 +9077,7 @@
   "mcp.updatebonusstarstell_doubles.153": "%1$s has thar Fortune Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.154": "%1$s has thar Diversification Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.155": "%1$s has thar Instigator Shinin' Spiker!", // 1: mcp.Nobody
-  "mcp.updatebonusstarstell_doubles.156": "%1$s has thar Spell Caster Shinin' Spiker!", // 1: mcp.Nobody
+  "mcp.updatebonusstarstell_doubles.156": "%1$s has thar Hex Master Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.157": "%1$s has thar Santa's Helper Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.158": "%1$s has thar Tomb Raider Shinin' Spiker!", // 1: mcp.Nobody
   "mcp.updatebonusstarstell_doubles.159": "%1$s has thar Majestic Shinin' Spiker!", // 1: mcp.Nobody
@@ -9246,29 +9286,29 @@
   "mcp.GlobalCoinStats":"Sea-Spanning Doubloon Logs\n",
   "mcp.Setup":"Ship Setup\n\n",
   "mcp.LeftoverCoins":"Doubloons Left in Pocket\n\n",
-  "mcp.CoinsWonFromMinigames":"Doubloons Scouraged From Scallywags (Free For All/2v2/1v3)\n\n",
+  "mcp.CoinsWonFromMinigames":"Doubloons Scouraged From Scallywags (Free For All/2v2/1v3)",
   "mcp.NetBattleCoins":"Net Doubloons Scouraged From Bloodlust Scallywags\n\n",
   "mcp.CoinMinigameCoins":"Doubloons Scouraged From Doubloon Scallywags\n\n",
-  "mcp.MinigamesWon":"Scallywags Won\n\n",
-  "mcp.HighestCoinCount":"Highest Doubloon Count\n\n",
-  "mcp.EventsTriggered":"Storms Festered\n\n",
-  "mcp.SpacesMoved":"Landmarks Traversed\n\n",
-  "mcp.CoinsStolen":"Doubloons Plundered\n\n",
-  "mcp.TicketsBought":"Tickets Forked\n\n",
-  "mcp.ItemsUsed":"Trinkets Unleashed\n\n",
-  "mcp.CoinsSpentInShops":"Doubloons Forked In Shops\n\n",
-  "mcp.PelletsCollected":"Pellets Scouraged\n\n",
-  "mcp.StarTransactions":"Shinin' Spiker Transactions\n\n",
-  "mcp.CoinsSacrificed":"Doubloons Sacrificed\n\n",
-  "mcp.WarpsUsed":"Warps Used\n\n",
-  "mcp.LuckSpacesLandedOn":"Fortune Landmarks Landed On\n\n",
-  "mcp.LowestPlot":"Lowest Doubloons Invested In A Parcel\n\n",
-  "mcp.MinigamesInitiated":"Scallywags Instigated\n\n",
-  "mcp.SpellsCast":"Hexes Cast\n\n",
-  "mcp.PresentsDelivered":"Presents Delivered\n\n",
-  "mcp.TempleStagesCompleted":"Temple Stages Completed\n\n",
-  "mcp.QuadrantSwitches":"Quadrant Switches\n\n",
-  "mcp.UniqueSpacesVisited":"Unique Landmarks Set Afoot\n\n",
+  "mcp.MinigamesWon":"Scallywags Won",
+  "mcp.HighestCoinCount":"Highest Doubloon Count",
+  "mcp.EventsTriggered":"Storms Festered",
+  "mcp.SpacesMoved":"Landmarks Traversed",
+  "mcp.CoinsStolen":"Doubloons Plundered",
+  "mcp.TicketsBought":"Tickets Forked",
+  "mcp.ItemsUsed":"Trinkets Unleashed",
+  "mcp.CoinsSpentInShops":"Doubloons Forked In Shops",
+  "mcp.PelletsCollected":"Pellets Scouraged",
+  "mcp.StarTransactions":"Shinin' Spiker Transactions",
+  "mcp.CoinsSacrificed":"Doubloons Sacrificed",
+  "mcp.WarpsUsed":"Warps Used",
+  "mcp.LuckSpacesLandedOn":"Fortune Landmarks Landed On",
+  "mcp.LowestPlot":"Lowest Doubloons Invested In A Parcel",
+  "mcp.MinigamesInitiated":"Scallywags Instigated",
+  "mcp.SpellsCast":"Hexes Cast",
+  "mcp.PresentsDelivered":"Presents Delivered",
+  "mcp.TempleStagesCompleted":"Temple Stages Completed",
+  "mcp.QuadrantSwitches":"Quadrant Switches",
+  "mcp.UniqueSpacesVisited":"Unique Landmarks Set Afoot",
   "mcp.DuelsInitiated":"Dust-Ups Instigated\n\n",
   "mcp.DuelsWon":"Dust-Ups Won\n\n",
   "mcp.DuelsLost":"Dust-Ups Lost\n\n",
@@ -9278,7 +9318,7 @@
   "mcp.1v3s_Won_as_3":"%1$sv%2$ss Won as %2$s\n\n",
   "mcp.1v3s_Lost":"%1$sv%2$ss Lost\n\n",
   "mcp.BlueSpacesLandedOn":"Blue Landmarks Landed On\n\n",
-  "mcp.RedSpacesLandedOn":"Scarlet Landmarks Landed On\n\n",
+  "mcp.RedSpacesLandedOn":"Scarlet Landmarks Landed On",
   "mcp.YellowSpacesLandedOn":"Yellow Landmarks Landed On\n\n",
   "mcp.GreenSpacesLandedOn":"Green Landmarks Landed On\n\n",
   "mcp.OrangeSpacesLandedOn":"Orange Landmarks Landed On\n\n",
@@ -9530,7 +9570,7 @@
   "mcp.thePotShot": "§fthar §rPot Shot o' Peril",
   "mcp.Fozzy": "Fozzy",
   "mcp.CrazyCarnivalOpenChallenge": "%1$s%2$s reckonin' be open fer all ye swahbucklers!",
-  "mcp.CrazyCarnivalOpenStarChallenge": "%1$s be hawkin’ a %2$s fer 20 %3$s to the next scallywag who wanders up with treasures to spare. He’ll then offer ye a shot at conquerin’ %4$s reckonin' fer 10 more %3$s, and if ye prevail, ye’ll be walkin’ away with an extra %2$s.",
+  "mcp.CrazyCarnivalOpenStarChallenge": "%1$s be hawkin’ a %2$s fer %5$s %3$s to the next scallywag who wanders up with treasures to spare. He’ll then offer ye a shot at conquerin’ %4$s reckonin' fer 10 more %3$s, and if ye prevail, ye’ll be walkin’ away with an extra %2$s.",
   "mcp.CrazyCarnivalOpenCoinChallenge": "%1$s reckonin' be free fer any soul to try, and %2$s will fork over 15 %3$s if ye manage to best it.",
   "mcp.BuckLuck": "Buck o’ Luck",
   "mcp.TheBuckLuck": "§fThar §rBuck o’ Luck",
@@ -9552,7 +9592,7 @@
   "mcp.TheRavagerRattler": "§fThar §rArrvager Aggro",
   "mcp.theRavagerRattler": "§fthar §rArrvager Aggro",
   "mcp.Rango": "Rango",
-  "mcp.CrazyCarnivalApproachStarChallenge": "%1$s> Ahoy %2$s! I be hawkin’ a %3$s fer 20 %4$s, and I’ve even thrown in a special boon fer good measure.",
+  "mcp.CrazyCarnivalApproachStarChallenge": "%1$s> Ahoy %2$s! I be hawkin’ a %3$s fer %5$s %4$s, and I’ve even thrown in a special boon fer good measure.",
   "mcp.CrazyCarnivalApproachCoinChallenge": "%1$s> Ahoy %2$s! I got an offer for ye. Come talk to me to find out.", // 1: entity, 2: player
   "mcp.StartChallengeItem": "Start Reckonin’ (%1$s or %2$s)", // 1: keybind, 2: keybind
   "mcp.crazy_carnival_challenge_dialogue_tick.1": "%1$s> %2$s, I’ll be handin’ ye an extra %3$s if ye can conquer the %4$s reckonin'. But it’ll cost ye 10 %5$s to take a crack at it. Do ye accept this bid, matey?", // 1: entity, 2: player, 3: mcp.Star, 4: challenge name, 5: mcp.Coins
@@ -9627,7 +9667,7 @@
   "mcp.DiscordJoinMessage": "Click %1$s to join our Discord server.", // 1: mcp.HERE
   "mcp.KoFiTipTextDisplay": "Click on the icon to support the creation of this map by tipping us on Ko-Fi!",
   "mcp.KoFiTipMessage": "Click %1$s to support this map and its contributers.",  // 1: mcp.HERE
-  "mcp.start_game_sign.10": "%1$s Minecraft Party 2 requires at least two players to be playing for a board game to start.", // 1: mcp.start_game_sign.3.1
+  "mcp.start_game_sign.10": "%1$s Minecraft Party 2 requires at least one player to be playing for a board game to start.", // 1: mcp.start_game_sign.3.1
   "mcp.guide_book.turn_mode.page_1.1": "\n\n\n\nMinecraft Party Guide\n  -",
   "mcp.guide_book.turn_mode.page_1.2": " Turns Edition-\n\n(numbers in",
   "mcp.guide_book.turn_mode.page_1.3": " red ",
@@ -9870,7 +9910,7 @@
   "mcp.SharpSnowball":"Pointy Ball o' Snow",
   "mcp.Courtyard1": "Yard o' Keeps",
   "mcp.Courtyard2": "",
-  "mcp.CoinsGambled":"Doubloons Gambled\n\n",
+  "mcp.CoinsGambled":"Doubloons Gambled",
   "mcp.TicTacToeMode":"Tic-Tac-Toe Mode",
   "mcp.TicTacToeMode2":"",
   "mcp.SignTTTLineReq1":"Lines fer",
@@ -9909,7 +9949,7 @@
   "mcp.KeyDAvailability": "%1$s Key D: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
   "mcp.KeyEAvailability": "%1$s Key E: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
   "mcp.KeyFAvailability": "%1$s Key F: %2$s", // 1: key icon, 2: mcp.Available/mcp.Sold
-  "mcp.pass_colored_spot.36": "%1$sAye, ya bloody wanderer! Ye be tempted by a %2$s fer 20 %3$s?",
+  "mcp.pass_colored_spot.36": "%1$sAye, ya bloody wanderer! Ye be tempted by a %2$s fer %4$s %3$s?",
   "mcp.GamblingPost": "Wagerin’ Post",
   "mcp.MagentaSpacesBoardCutscene": "\nMagenta Spaces>",
   "mcp.magenta": "magenta",
@@ -9929,7 +9969,7 @@
   "mcp.courtyard_gambling_post_short_on_coins": "Ye ain’t got enough coin to be wagerin’ on a scallywag, ye penniless bilge rat.",
   "mcp.betting_select1": "The scallywag ye be choosin’ is: %1$s",
   "mcp.Fletch": "Fletch",
-  "mcp.courtyard_skill_shot_approach": "%1$s> Think ye’ve got the grit to conquer me challenge? For 5 %2$s I’ll hand ye a bow and two arrows. If ye can strike that floatin’ target with both shots, I’ll shower ye with 20 %2$s!",
+  "mcp.courtyard_skill_shot_approach": "%1$s> Think ye’ve got the grit to conquer me challenge? For 5 %2$s I’ll hand ye a bow and two arrows. If ye can strike that floatin’ target with both shots, I’ll shower ye with 15 %2$s!",
   "mcp.courtyard_betting_pot_status": "The wagerin’ pot be holdin’ %1$s %2$s at the moment. All this booty goes to the victor of the next scallywag!",
   "mcp.format_hours_and_minutes": "%1$sh %2$sm",
   "mcp.ravager_rodeo_team_mode_rules.1": "%1$s and %2$s be ridin’ an arrvager each. %1$s be tryin’ to toss %4$s out o’ the arena first, while %3$s be aim’n to send %2$s flyin’ overboard.",
@@ -10033,7 +10073,7 @@
   "mcp.LostCityBuildCredit": "Built by %1$s",
   "mcp.CandylandBuildCredit": "Built by %1$s and %2$s",
   "mcp.PacMazeBuildCredit": "Built by %1$s and %2$s",
-  "mcp.ZenGardenBuildCredit": "Built by %1$s, %2$s,  %3$s and %4$s",
+  "mcp.ZenGardenBuildCredit": "Built by %1$s, %2$s, %3$s and %4$s",
   "mcp.MooshroomGrottoBuildCredit": "Built by %1$s",
   "mcp.PipeCanyonBuildCredit": "Built by %1$s, %2$s and %3$s",
   "mcp.RhythmicRoomBuildCredit": "Built by %1$s, %2$s and %3$s",
@@ -10068,13 +10108,13 @@
   "mcp.lush_crater_approach_star_seller1": "%1$s Ahoy there! These creakin’ beasties been far too tame of late. So them %2$s be costin’ %3$s %4$s a pop, mark me words.",
   "mcp.lush_crater_approach_star_seller2": "%1$s Ahoy there! These creakin’ devils been runnin’ wild all over our wee village. So them %2$s be costin’ %3$s %4$s each, thanks to the chaos they bring.",
   "mcp.ResinClumpCountText" : "Treacle ooze Tally: %1$s%2$s",
-  "mcp.ResinClumpAccumulateText": "A fresh treacle ooze clump’ll be gatherin’ here at the start o’ %1$s’s next turn",
+  "mcp.ResinClumpAccumulateText": "A fresh treacle ooze clump’ll be gatherin’ here at the start o’ %1$s’s next helm run",
   "mcp.ResinClumps": "Piles o' treacle ooze",
   "mcp.LushCraterTreeStumpEvent": "%1$s hauled up %2$s %3$s from the ol’ tree stump!",
   "mcp.LushCraterMudEvent": "%1$s dug through the muck and unearthed %2$s %3$s!",
   "mcp.MudCoinsCountText": "%1$s %2$s lost to the filthy mud: %3$s%4$s",
   "mcp.LushCraterPassMud": "%1$s dropped %2$s %3$s straight into the murky mud.",
-  "mcp.DiceMagnet": "Dice Loader",
+  "mcp.DiceMagnet": "Bone Loader",
   "mcp.8LeafClover": "8-Lobed Lucky Leaf",
   "mcp.RareGem": "Precious Jewel",
   "mcp.CelestialCharm": "Amulet o’ Starry Seas",
@@ -10085,8 +10125,8 @@
   "mcp.8LeafCloverDescription": "Turns the curses o’ red and black spaces on their heads.",
   "mcp.RareGemDescription": "Return to the Village Captain to claim 50 Doubloons o’ shiny plunder.",
   "mcp.CelestialCharmDescription": "A 75% chance ye’ll snag a Shinin' Spiker Shard at the end o’ yer helm run.",
-  "mcp.MysticIdolDescription": "Boosts yer fancy item drop rate by 25%.",
-  "mcp.GoldPanDescription": "Gives ye three Doubloons at the start o’ each helm run.",
+  "mcp.MysticIdolDescription": "Boosts yer fancy trinket drop rate by 25%.",
+  "mcp.GoldPanDescription": "Gives ye three doubloons at the start o’ each helm run.",
   "mcp.HoboSackDescription": "Takes up one item slot but grants ye two more. A clever bit o’ carryin’, aye?",
   "mcp.too_many_items_tick.68" : "%1$s tossed %2$s",
   "mcp.too_many_items_tick.69" : "%1$s tossed %2$s",
@@ -10102,7 +10142,7 @@
   "mcp.give_random_item.70": "%1$s gave %2$s a %3$s!",
   "mcp.give_random_item.71": "%1$s gave %2$s a %3$s!",
   "mcp.give_random_item.72": "%1$s gave %2$s a %3$s!",
-  "mcp.RelicUseInfo": "This relic be always hummin’ with magic, never quittin’ till ye sell it or cast it overboard.",
+  "mcp.RelicUseInfo": "This relic be always hummin’ with hexes, never quittin’ till ye sell it or cast it overboard.",
   "mcp.ExtraTurn": "Extra Helm Run",
   "mcp.BlackSpaceExtraTurn": "%1$s has earned an %2$s!",
   "mcp.ExtraTurns": "Extra Helm Runs",
@@ -10124,7 +10164,7 @@
   "mcp.ApproachRelicShop": "%1$s> Welcome aboard, %2$s, to the most mystical shop on these seas! I peddle relics that grant ye fancy powers once ye possess ’em.",
   "mcp.ApproachRelicShopSellRelicTip": "%1$s> Ye can sell any relics ye carry for %2$s %3$s apiece—just drop the trinket to trade it.",
   "mcp.RelicShopCost": "Cost: %1$s%2$s",
-  "mcp.DiceMagnetSign1": "Dice Loader",
+  "mcp.DiceMagnetSign1": "Bone Loader",
   "mcp.DiceMagnetSign2": "",
   "mcp.8LeafCloverSign1": "8-Lobed",
   "mcp.8LeafCloverSign2": "Lucky Leaf",
@@ -10211,8 +10251,8 @@
   "mcp.LushCraterTreeStumpSpaceLandText": "Snag t' %1$s from thar tree stump", // 1: mcp.ResinClumps
   "mcp.lush_crater_log_run_end.1":"%1$s fell in the poisoned water and failed to retrieve the berries.", // 1: player
   "mcp.lush_crater_log_run_end.2":"%1$s beat the log run challenge and won %2$s.", // 1: player, 2: mcp.10_Coins
-  "mcp.LushCrater1": "Pit o' Greenery",
-  "mcp.LushCrater2": "",
+  "mcp.LushCrater1": "Pit o'",
+  "mcp.LushCrater2": "Greenery",
   "mcp.LushCraterStarCost": "  %1$s%2$s Cost: %3$s %4$s%5$s (%3$s%6$s)",
   "mcp.NEXT":"<NEXT>",
   "mcp._STARTGAME":"<BON VOYAGE>",
@@ -10246,19 +10286,19 @@
   "mcp.DoubleComboCardUse": "%1$s received two more helm runs!", // 1: player
   "mcp.DoubleComboCardDescription": "Grants ye two more helm runs.",
   "mcp.recover_item_attempt_double_combo_card": "%1$s received their %2$s back using %3$s body shells!",
-  "mcp.WarpPipe": "Warp Pipe",
+  "mcp.WarpPipe": "Pipe o' Warpin'",
   "mcp.WarpPipeUse": "%1$s used a %2$s, arrr!", 
   "mcp.WarpPipeDescription": "Pick from three random spots on the board to warp yerself to, savvy?",
   "mcp.recover_item_attempt_warp_pipe": "%1$s received their %2$s back using %3$s body shells!",
-  "mcp.SuperWarpPipe": "§f§k§lM§rSuper Warp Pipe§f§k§lM§r",
-  "mcp.SuperWarpPipeUse": "%1$s used a %2$s and found %3$s inside the blasted pipe!", 
+  "mcp.SuperWarpPipe": "§f§k§lM§rMighty Pipe o' Warpin'§f§k§lM§r",
+  "mcp.SuperWarpPipeUse": "%1$s used a %2$s!", 
   "mcp.SuperWarpPipeDescription": "Pick from three random spots on the board to warp to, and snag a random trinket worth less than 15 doubloons.",
   "mcp.recover_item_attempt_super_warp_pipe": "%1$s received their %2$s back using %3$s body shells!",
   "mcp.CoinForger": "Doubloon Forger",
   "mcp.CoinForgerUse": "%1$s forged %2$s %3$s with a %4$s, yarrr!", 
   "mcp.CoinForgerDescription": "Instantly haul in a random stash o’ doubloons between 6 and 12.",
   "mcp.recover_item_attempt_coin_forger": "%1$s received their %2$s back using %3$s body shells!",
-  "mcp.CoinForgerDeluxe": "§f§k§lM§rDoubloon Forger Deluxe§f§k§lM§r",
+  "mcp.CoinForgerDeluxe": "§f§k§lM§rGilded Doubloon Forger§f§k§lM§r",
   "mcp.CoinForgerDeluxeUse": "%1$s forged %2$s %3$s with a %4$s, yarrr!", 
   "mcp.CoinForgerDeluxeDescription": "Instantly haul in a random stash o’ doubloons between 10 and 20.",
   "mcp.recover_item_attempt_coin_forger_deluxe": "%1$s received their %2$s back using %3$s body shells!",
@@ -10267,9 +10307,15 @@
   "mcp.StarForgerUse": "%1$s forged %2$s %3$s with a %4$s, arrr!", 
   "mcp.StarForgerDescription": "Instantly haul in a random stash o’ shinin' spikers bits between 6 and 12. Every 5 shards ye gather be turned into a shinin' spiker.",
   "mcp.recover_item_attempt_star_forger": "%1$s received their %2$s back using %3$s body shells!",
-  "mcp.StarForgerDeluxe": "§f§k§lM§rShinin' Spiker Forger Deluxe§f§k§lM§r",
+  "mcp.StarForgerDeluxe": "§f§k§lM§rGilded Shinin' Spiker Forger§f§k§lM§r",
   "mcp.StarForgerDeluxeUse": "%1$s forged %2$s %3$s with a %4$s, arrr!", 
   "mcp.StarForgerDeluxeDescription": "Instantly haul in a random stash o’ shinin' spiker bits between 10 and 20. Every 5 shards ye gather be turned into a shinin' spiker.",
+  "mcp.ComboCardTextDisplay": "Combo Card",
+  "mcp.DoubleComboCardTextDisplay": "Double Combo Card",
+  "mcp.WarpPipeTextDisplay": "Pipe o' Warpin'",
+  "mcp.SuperWarpPipeTextDisplay": "Mighty Pipe o' Warpin'",
+  "mcp.StarForgerTextDisplay": "Shinin' Skiper Forger",
+  "mcp.StarForgerDeluxeTextDisplay": "Gilded Shinin' Spiker Forger",
   "mcp.recover_item_attempt_star_forger_deluxe": "%1$s received their %2$s back using %3$s body shells!",
   "mcp.too_many_items_discard": "%1$s tossed %2$s overboard!",
   "mcp.give_random_item.73": "%1$s gave %2$s a %3$s!",
@@ -10295,8 +10341,8 @@
   "mcp.OneTimeTester": "One Time Tester",
   "mcp.RepeatTester": "Repeat Tester",
   "mcp.FrequentTester": "Frequent Tester",
-  "mcp.PickpocketerSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper on the board. Each entity can only be stolen from once per turn.",
-  "mcp.PocketPlundererSingleplayerDescription": "Steals 8 coins from every villager, mannequin, and shopkeeper on the board. Each entity can only be stolen from once per turn.",
+  "mcp.PickpocketerSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper that you pass on the board (maximum of two per turn). Expires after three turns.",
+  "mcp.PocketPlundererSingleplayerDescription": "Steals 5 coins from every villager, mannequin, and shopkeeper that you pass on the board (maximum of two per turn). Expires after three turns.",
   "mcp.AttemptsLeft":"Attempts Left: %1$s",
   "mcp.fire_trap_single_player_damage.1": "+1 %1$s",
   "mcp.fire_trap_single_player_damage.2": "+%1$s %2$s",
@@ -10307,9 +10353,9 @@
   "mcp.GhoulModeSingleplayerLushCraterDescription": "Makes you immune to dropping Coins in mud, adds 3 to your next roll, and restores trap durability of activated traps (once per Ice/Freeze Trap).",
   "mcp.AnvilTrapSingleplayerDescription": "Landing on this trap gives you 10 coins. This trap does not expire.",
   "mcp.AnvilDeathTrapSingleplayerDescription": "Landing on this trap gives you coins equal to half of your current coin count (minimum of 10). This trap does not expire.",
-  "mcp.FireTrapSingleplayerDescription": "Crossing this trap gives you 1 coin for every spot that you pass for the remainder of your turn. Expires after 3 uses.",
-  "mcp.InfernoTrapSingleplayerDescription": "Crossing this trap gives you 2 coins for every spot that you pass for the remainder of your turn. Expires after 3 uses.",
-  "mcp.IceTrapSingleplayerDescription": "Crossing a space with this trap on it adds your current roll by half instead of taking away a space. Expires after 3 uses.",
+  "mcp.FireTrapSingleplayerDescription": "Crossing this trap gives you 1 coin for every spot that you pass for the remainder of your turn. Expires after 2 uses.",
+  "mcp.InfernoTrapSingleplayerDescription": "Crossing this trap gives you 2 coins for every spot that you pass for the remainder of your turn. Expires after 2 uses.",
+  "mcp.IceTrapSingleplayerDescription": "Crossing a space with this trap on it adds your current roll by half instead of taking away a space. Expires after 2 uses.",
   "mcp.FreezeTrapSingleplayerDescription": "Crossing a space with this trap on it doubles your current roll instead of taking away a space. Expires after 2 uses.",
   "mcp.ZapTrapSingleplayerDescription": "Crossing this space gives you 2 coins for every spot passed for the remainder of your turn. Expires after 1 use.",
   "mcp.LightningTrapSingleplayerDescription": "Crossing this space gives you 3 coins for every spot passed for the remainder of your turn. Expires after 1 use.",
@@ -10325,7 +10371,7 @@
   "mcp.CoinForgers": "Doubloon Forgers",
   "mcp.yellow_event_receive_coin_forger": "%1$s has received a %2$s!",
   "mcp.yellow_event_receive_multiple_coin_forgers": "%1$s has received %2$s %3$s!",
-  "mcp.CoinForgerDeluxes": "Coin Forger Deluxes",
+  "mcp.CoinForgerDeluxes": "Gilded Doubloon Forgers",
   "mcp.yellow_event_receive_coin_forger_deluxe": "%1$s has received a %2$s!",
   "mcp.yellow_event_receive_multiple_coin_forger_deluxes": "%1$s has received %2$s %3$s!",
   "mcp.buy_combo_card": "%1$s forked for %2$s!",
@@ -10386,7 +10432,7 @@
   "mcp.DuplicateRandomItem": "DUPLICATE RANDOM TRINKET",
   "mcp.gain_20_coins": "%1$s has snagged %2$s %3$s!", // 1: player, 2: score, 3: mcp.Coins
   "mcp.lose_coins": "%1$s has be sunk %2$s %3$s!", // 1: player, 2: score, 3: mcp.Coins
-  "mcp.double_your_coins": "%1$s doubl'd thar %2$s! (%3$s → %4%s)", // 1: player, 2: mcp.Coins, 3: score, 4: score
+  "mcp.double_your_coins": "%1$s doubl'd thar %2$s! (%3$s → %4$s)", // 1: player, 2: mcp.Coins, 3: score, 4: score
   "mcp.gain_1_star": "%1$s has snagged 1 %2$s!", // 1: player, 2: mcp.Star
   "mcp.lose_1_star": "%1$s has be sunk 1 %2$s!", // 1: player, 2: mcp.Star
   "mcp.lose_no_star": "%1$s had no %2$s to sink!", // 1: player, 2: mcp.Stars
@@ -10425,7 +10471,13 @@
   "lost_city_cutscene_bew_single_player": "%1$sWhen visitin' Bew, Bew can forge 5-10 %2$s fer you (fer free) o' forge 6-12 %3$s fer th' cost o' double th' current %4$s price.",
   "mcp.bew_single_player_description": "%1$sWhen visitin' Bew, Bew can forge 5-10 %2$s fer you (fer free) o' forge 6-12 %3$s fer th' cost o' 50 %2$s.",
   "mcp.rhythmic_room_chair_event_single_player_description": "%1$sDockin' on t' magenta landmark on th' stool'll shoot th' lander t' th' start of the map.",
-  "mcp.hole_in_the_wall_single_player_objective": "Survive %1$s seconds: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.color_chaos_single_player_objective": "Survive %1$s rounds: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.ccc_single_player_objective": "Press %1$s safe buttons: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.hole_in_the_wall_single_player_objective": "Survive %1$s tick o' thar clock: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.dragon_doom_single_player_objective": "Survive %1$s tick o' thar clock: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.dripstone_dance_single_player_objective": "Survive %1$s tick o' thar clock: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.obstacle_field_single_player_objective": "Survive %1$s rounds: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
+  "mcp.laser_evaders_single_player_objective": "Survive %1$s tick o' thar clock: %2$s %3$s", // 1: score, 2: score, 3: mcp.Coins
   "mcp.battle_minigame_single_player_2_objectives": "%1$s%2$s 2 objectives completed", // 1: player, 2: ":"
   "mcp.battle_minigame_single_player_1_objective": "%1$s%2$s 1 objective completed", // 1: player, 2: ":"
   "mcp.battle_minigame_single_player_0_objectives": "%1$s%2$s 0 objectives completed", // 1: player, 2: ":"
@@ -10445,9 +10497,9 @@
   "mcp.port_priority_single_player_rule": "Ye must find all 3 trinkets in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.dropper_single_player_rule": "Ye must finish thar dropper in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.cave_parkour_single_player_rule": "Ye must finish thar course in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.raft_racers_single_player_rule": "Ye must finish two laps in under %1$s%2$s%3$s to conquer this scallywag.",
+  "mcp.raft_racers_single_player_rule": "Ye must finish one lap in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.tedious_tasks_single_player_rule": "Ye must complete 7 tasks in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.horse_race_single_player_rule": "Ye must finish two laps in under %1$s%2$s%3$s to conquer this scallywag.",
+  "mcp.horse_race_single_player_rule": "Ye must finish one lap in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.rlgl_single_player_rule": "Ye must reach thar end in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.memory_lane_single_player_rule": "Ye must finish thar wall in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.pearl_hurl_single_player_rule": "Ye must finish thar course in under %1$s%2$s%3$s to conquer this scallywag.",
@@ -10459,37 +10511,299 @@
   "mcp.labyrinth_single_player_rule": "Ye must find two pieces of Ol' Bounty and return to your base in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.space_jumpers_single_player_rule": "Ye must finish thar course in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.eggcellence_single_player_rule": "Ye must match both walls in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.go_fish_single_player_rule": "Ye must catch a fish in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.pig_pushers_single_player_rule": "Ye must push thar bacon barrel to thar end in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.balance_beam_single_player_rule": "Ye must finish thar course in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.decryption_single_player_rule": "Ye must decrypt thar code in under %1$s%2$s%3$s to conquer this scallywag.",
   "mcp.mining_away_single_player_rule": "Ye must reach thar bottom in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.path_finder_single_player_rule": "Ye must complete thar path in under %1$s%2$s%3$s to conquer this scallywag.",
-  "mcp.trident_tumblers_single_player_rule": "Ye must reach thar top platform in under %1$s to conquer this scallywag.",
+  "mcp.path_finder_single_player_rule": "Ye must complete thar sail route in under %1$s%2$s%3$s to conquer this scallywag.",
+  "mcp.trident_tumblers_single_player_rule": "Ye must reach thar top platform in under %1$s seconds to conquer this scallywag.",
   "mcp.ring_in_the_ring_single_player_rule.1": "Yer score starts at 0 and rises by 1 each time ye ring the bell.",
   "mcp.ring_in_the_ring_single_player_rule.2.1": "Yer score will drop by 1 automatically every 4 ticks (5 each second).",
   "mcp.ring_in_the_ring_single_player_rule.2.2": "Yer score will drop by 1 automatically every 3 ticks (just under 7 each second).",
   "mcp.ring_in_the_ring_single_player_rule.2.3": "Yer score will drop by 1 automatically every 2.25 ticks (just under 9 each second).",
   "mcp.ring_in_the_ring_single_player_rule.3": "The minigame ends when the absolute value o' yer score reaches the endin' threshold, which starts at 20 and slowly shrinks as the minigame sails on.",
-  "mcp.ring_in_the_ring_single_player_rule.4": "If yer score be positive when th' minigame ends, ye'll conquer the minigame.",
+  "mcp.ring_in_the_ring_single_player_rule.4": "If yer score be positive when th' minigame ends, ye'll conquer the scallywag.",
   "mcp.ring_in_the_ring_single_player_win": "%1$s rang their way to glory, yarrr!",
   "mcp.ring_in_the_ring_single_player_loss": "%1$s couldn't ring the bell fast enough, matey!",
   "mcp.go_fish_single_player_rule": "Catch a fish in %1$s seconds t' conquer this minigame!", // 1: score
   "mcp.pig_pushers_single_player_rule": "Yer pig must get t' th' barn in %1$s seconds t' conquer this minigame!",
   "mcp.zen_garden_star_shuffle_single_player": "%1$s be wagerin' 1 shinin' spiker on growin' bamboo! If %1$s's bamboo can outgrow the other three, %1$s will pocket 2 %2$s. A second-place finish earns nothin'. A third- or fourth-place finish will cost %1$s 1 %3$s.",
   "mcp.zen_garden_coin_shuffle_single_player": "%1$s be wagerin' %2$s %3$s on growin' bamboo! If %1$s's bamboo can outgrow the other three, %1$s will pocket %4$s %3$s. A second-place finish earns nothin'. A third- or fourth-place finish will cost %1$s %2$s %3$s.",
-  "mcp.space_jumpers.5":"Each player will shoot blocks on the wall and jump along those blocks.", // <- still needs translation
-  "mcp.space_jumpers_rules.5":"Shots must hit the buttons on the end stone bricks to extend the block out.", // <- still needs translation
-  "mcp.space_jumpers_rules.6":"Players can swap between jumping and shooting by dropping their bow (when shooting) and dropping the empty slot (when jumping).",// <- still needs translation
+  "mcp.space_jumpers.5":"Each swashbuckler will shoot cubes on thar wall n' leap on em cubes.", 
+  "mcp.space_jumpers_rules.5":"Shots must strike thar triggers on end stone blocks t' extend thar cube out",
+  "mcp.space_jumpers_rules.6":"Swashbucklers can swap from leaping n' firin' by tossin' thar musket (when firin') n' tossing' thar empty slot (when leapin')",
+  "mcp.space_jumpers_rules.7":"Ye will fire at cubes on the wall n' leap along 'em.",
   "mcp.coin_minigame_goal_archipelago": "Ye need t' plunder %1$s %2$s to conquer the check fer this minigame.",
-  "mcp.single_player_item": "Lone voyage item",
+  "mcp.single_player_item": "Lone voyage trinket",
   "mcp.StarCostBossbar": "  §e1%1$s§f: %2$s%3$s",
   "mcp.LostCityStarCostBossbar": "  §e1%1$s§f: %2$s%3$s  §e2%1$s§f: %4$s%3$s  §e3%1$s§f: %5$s%3$s", // 1: mcp.Star, 2: score, 3: mcp.Coins, 4: score, 5: score
   "mcp.ZenGardenStarCostBossbar": "  §e1%1$s§f:%2$s%3$s  §e2%1$s§f:%4$s%3$s  §e3%1$s§f:%5$s%3$s  §e4%1$s§f:%6$s%3$s  §e5%1$s§f:%7$s%3$s",
   "mcp.FortSuitsStarCostBossbar": "  §e1%1$s§f: %2$s%3$s minus §65§r%3$s per %4$s/%5$s",
-  "mcp.coin_minigame_single_player_quickplay_rule": "Collect as many coins as you can.",
-  "mcp.hungry_hungry_humans_single_player_rule.1": "Animals will spawn on the center island.",
-  "mcp.hungry_hungry_humans_single_player_rule.2": "Capture as many animals as you can.",
+  "mcp.coin_minigame_single_player_quickplay_rule": "Collect as many doubloons as yer able.",
+  "mcp.hungry_hungry_humans_single_player_rule.1": "Beasties will spawn at mid island.",
+  "mcp.hungry_hungry_humans_single_player_rule.2": "Capture as many beasties as ye can.",
   "mcp.start_game_sign_archipelago": "%1$s Archipelago mode be a lone sailer voyage n' needs just a single matey t' be playin'.", // 1: mcp.note_
-  "mcp.MCP2ArchipelagoMode": "§9§lM§c§lC§a§lP§e§l2 §2§lArchipelago Mode"
+  "mcp.MCP2ArchipelagoMode": "§9§lM§c§lC§a§lP§e§l2 §2§lArchipelago Mode",
+  "mcp.hoopin_n_swoopin_single_player_rule.1":"Ye must soar thru %1$s rings t' conquer thar scallywag.",
+  "mcp.progressive_item_limit": "Maximum trinkets risen to %1$s.", // 1: score
+  "mcp.progressive_item_unlock": "New trinket duo unlocked: %1$s/%2$s", // 1: item name
+  "mcp.progressive_starting_item": "New starting trinket: %1$s", // 1: item name
+  "mcp.battle_minigames_locked": "Bloodlust scallywags be locked.",
+  "mcp.wager_minigames_locked": "Wager scallywags be locked.",
+  "mcp.LittleTravelerDescription": "Scurry across 100 landmarks through all voyages",
+  "mcp.MediumTravelerDescription": "Scurry across 200 landmarks through all voyages",
+  "mcp.BigTravelerDescription": "Scurry across 300 landmarks through all voyages",
+  "mcp.SuperTravelerDescription": "Scurry across 400 landmarks through all voyages",
+  "mcp.LittleShopperDescription": "Spend 50 doubloons across all voyages",
+  "mcp.MediumShopperDescription": "Spend 100 doubloons across all voyages",
+  "mcp.BigShopperDescription": "Spend 150 doubloons across all voyages",
+  "mcp.SuperShopperDescription": "Spend 200 doubloons across all voyages",
+  "mcp.LittleGadgeteerDescription": "Use 10 trinkets across all voyages",
+  "mcp.MediumGadgeteerDescription": "Use 20 trinkets across all voyages",
+  "mcp.BigGadgeteerDescription": "Use 30 trinkets across all voyages",
+  "mcp.SuperGadgeteerDescription": "Use 40 trinkets across all voyages",
+  "mcp.LittleLooterDescription": "Collect 100 doubloons across all voyages",
+  "mcp.MediumLooterDescription": "Collect 200 doubloons across all voyages",
+  "mcp.BigLooterDescription": "Collect 300 doubloons across all voyages",
+  "mcp.SuperLooterDescription": "Collect 400 doubloons across all voyages",
+  "mcp.LittleTraveler": "Tiny Sailor",
+  "mcp.MediumTraveler": "Seaworthy Sailor",
+  "mcp.BigTraveler": "Mighty Sailor",
+  "mcp.SuperTraveler": "Legendary Sailor",
+  "mcp.LittleShopper": "Little Forker",
+  "mcp.MediumShopper": "Seaworthy Forker",
+  "mcp.BigShopper": "Mighty Forker",
+  "mcp.SuperShopper": "Legendary Forker",
+  "mcp.LittleGadgeteer": "Little Tinkerer",
+  "mcp.MediumGadgeteer": "Seaworthy Tinkerer",
+  "mcp.BigGadgeteer": "Mighty Tinkerer",
+  "mcp.SuperGadgeteer": "Legendary Tinkerer",
+  "mcp.LittleLooter": "Little Plunderer",
+  "mcp.MediumLooter": "Seaworthy Plunderer",
+  "mcp.BigLooter": "Mighty Plunderer",
+  "mcp.SuperLooter": "Legendary Plunderer",
+  "mcp2ap.LongTermTasksAdvancementRootTitle": "Archipelago - Long Winded Sailor Work",
+  "mcp2ap.LongTermTasksAdvancementRootDescription": "Checks fer conquering map tasks that go fer multiple voyages",
+  "mcp.ExactoBalanceArchipelago": "Have exactly 35 doubloons",
+  "mcp.MagentaSpaceLanderArchipelago": "Land on 3 magenta landmarks in one voyage",
+  "mcp.WageringWarrior": "Wagerin' Warrior",
+  "mcp.WageringWarriorDescription": "Trigger 3 wager minigames or battle minigames in a single voyage",
+  "mcp.WomboCombo": "Wombo Combo",
+  "mcp.WomboComboDescription": "Use a Combo Card or Double Combo Card",
+  "mcp.UnfortuneCookie": "Unfortune Biscuit",
+  "mcp.UnfortuneCookieDescription": "Lose somethin' in Chance Time",
+  "mcp.tic_tac_toe_task.87": "%1$s completed %2$s, yarrr!",
+  "mcp.tic_tac_toe_task.88": "%1$s completed %2$s, yarrr!",
+  "mcp.tic_tac_toe_task.89": "%1$s completed %2$s, yarrr!",
+  "mcp.fi_alter_reward_item_star_forger": "%1$s won a %2$s, matey!",
+  "mcp.fi_alter_reward_item_star_forger_deluxe": "%1$s won a %2$s, matey!",
+  "mcp.fi_alter_reward_item_warp_pipe": "%1$s won a %2$s, matey!",
+  "mcp.fi_alter_reward_item_super_warp_pipe": "%1$s won a %2$s, matey!",
+  "mcp.singleplayer_award_star.1":"Thar %1$s be awarded t' %2$s fer scouragin' at least %3$s %4$s.",
+  "mcp.singleplayer_award_star.2":"%1$s scouraged...",
+  "mcp.TicketStar":"Ticket Shinin' Spiker",
+  "mcp.RacingStar":"Trip Sailor Shinin' Spiker",
+  "mcp.CoinThiefStar":"Doubloon Plunderer Shinin' Spiker",
+  "mcp.ItemStar":"Trinket Shinin' Spiker",
+  "mcp.ShoppingStar":"Haggler Shinin' Spiker",
+  "mcp.PelletStar":"Pellet Shinin' Spiker",
+  "mcp.TransactionStar":"Transaction Shinin' Spiker",
+  "mcp.SacrificialStar":"Sacrificial Shinin' Spiker",
+  "mcp.WarperStar":"Warper Shinin' Spiker",
+  "mcp.LuckStar":"Fortune Shinin' Spiker",
+  "mcp.DiversificationStar":"Diversification Shinin' Spiker",
+  "mcp.InitiatorStar":"Instigator Shinin' Spiker",
+  "mcp.SpellCasterStar":"Hex Master Shinin' Spiker",
+  "mcp.SantasHelperStar":"Santa's Helper Shinin' Spiker",
+  "mcp.TombRaiderStar":"Tomb Raider Shinin' Spiker",
+  "mcp.RoyalStar":"Majestic Shinin' Spiker",
+  "mcp.RedStar":"Scarlet Shinin' Spiker",
+  "mcp.ExplorerStar":"Adventurer Shinin' Spiker",
+  "mcp.GambleStar":"Wagerin' Shinin' Spiker",
+  "mcp.TrueBlue": "True Blue",
+  "mcp.InTheRed": "In The Scarlet",
+  "mcp.HelloYellow": "Ahoy, Yellow!",
+  "mcp.BlackTrack": "Black Track",
+  "mcp.GreenMachine": "Green Machine",
+  "mcp.OrangeYouGlad": "Orange Ye Glad?",
+  "mcp.Aquamania": "Sea Fever",
+  "mcp.MagentaAgenda": "Magenta Manifest",
+  "mcp.GrayDay": "Foggy Day",
+  "mcp.ADateWithFate": "A Rendezvous With Fate",
+  "mcp.TrueBlueDescription": "Land on 30 blue spaces across all games",
+  "mcp.InTheRedDescription": "Land on 10 red spaces across all games",
+  "mcp.HelloYellowDescription": "Land on 5 yellow spaces across all games",
+  "mcp.BlackTrackDescription": "Land on 3 black spaces across all games",
+  "mcp.GreenMachineDescription": "Land on 5 green spaces across all games",
+  "mcp.OrangeYouGladDescription": "Land on 5 orange spaces across all games",
+  "mcp.AquamaniaDescription": "Land on 5 wager minigame spaces across all games",
+  "mcp.MagentaAgendaDescription": "Land on 5 magenta spaces across all games",
+  "mcp.GrayDayDescription": "Land on 2 battle minigame spaces across all games",
+  "mcp.ADateWithFateDescription": "Land on 2 chance time spaces across all games",
+  "mcp.Requirement_":"Requirement: %1$s %2$s",
+  "mcp.GhostModeDustyDunesDescription": "Lets ye bypass the Ztar Hawker, makes ye immune to snares, and adds 3 to yer next roll.",
+  "mcp.GhostModeSingleplayerDustyDunesDescription": "Lets ye bypass the Ztar Hawker, adds 3 to yer next roll, and lets ye trigger snares without usin' up their durability (once per Slippin'/Frigid Stone Snare).",
+  "mcp.GhoulModeDustyDunesDescription": "Lets ye bypass the Ztar Hawker, converts any opponents' snares ye cross into yer own, and adds 3 to yer next roll.",
+  "mcp.GhoulModeSingleplayerDustyDunesDescription": "Lets ye bypass the Ztar Hawker, adds 3 to yer next roll, and restores the durability of triggered snares (once per Slippin'/Frigid Stone Snare).",
+  "mcp.Darrin": "Darrin",
+  "mcp.CourtyardApproachSlotMachine": "%1$s> Ahoy, welcome to the secret casino! We be havin' a slot machine. Ye can pay 5 %2$s to play and win more %2$s by matchin' three in a row across the middle. Different trinkets reward different amounts o' %2$s.",
+  "mcp.BewTrap": "Bew Snare",
+  "mcp.StickyGlueTrap": "Green Gooey Snare",
+  "mcp.ZtarTrap": "Dark Spiker Snare",
+  "mcp.ItemTrap": "Trinket Snare",
+  "mcp.BewTrapSubtitle": "-10 %1$s",
+  "mcp.StickyGlueTrapSubtitle": "Lose yer next helm run",
+  "mcp.ZtarTrapSubtitle": "-1 %1$s",
+  "mcp.ItemTrapSubtitle": "Ye be sunk yer %1$s",
+  "mcp.SpiritShieldProtectBewTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.SpiritShieldProtectStickyGlueTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.SpiritShieldProtectZtarTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.SpiritShieldProtectItemTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.ThornedSpiritShieldProtectBewTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.ThornedSpiritShieldProtectStickyGlueTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.ThornedSpiritShieldProtectZtarTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.ThornedSpiritShieldProtectItemTrap": "%1$s's %2$s fended off the %3$s.",
+  "mcp.ThornedSpiritShieldBewTrapReward": "%1$s received 10 %2$s from the %3$s, yarrr.",
+  "mcp.ThornedSpiritShieldStickyGlueTrapReward": "%1$s received an extra helm run from the %2$s.",
+  "mcp.ThornedSpiritShieldZtarTrapReward": "%1$s received a %2$s from the %3$s, matey.",
+  "mcp.ThornedSpiritShieldItemTrapReward": "%1$s made a copy o' their %2$s from the %3$s.",
+  "mcp.lose_random_item.6": "%1$s be sunk their %2$s to the %3$s.", // 1: player, 2: item name, 3: mcp.ItemTrap
+  "mcp.SkipFreeForAllMinigamesUpdate": "All Fer Yeself scallyways preference updated: %1$s",
+  "mcp.PlayFreeForAllMinigames": "Ye will be playin' thar All Fer Yerself scallyways ",
+  "mcp.SkipFreeForAllMinigames": "Ye will be skippin' thar All Fer Yerself scallyways ",
+  "mcp.tips_message_free_for_all_minigames": "%1$s Type %2$s to switch yer preference o' playin' a All Fer Yeself scallyway at the end o' a helm run.",
+  "mcp.ArchipelagoStarGoal": "Goal: %1$s%2$s%3$s", // 1: score, 2: icon, 3: check/empty
+  "mcp.ArchipelagoStarGoalWithBoardNumber": "#%1$s\nGoal: %2$s%3$s%4$s", // 1: score, 2: score, 3: icon, 4: check/empty
+  "mcp2ap.ProgressiveEquipment": "New unlock: %1$s", // 1: mcp.TierNumberEquipment
+  "mcp.TierNumberEquipment": "Tier %1$s Body Shells", // 1: score
+  "mcp2ap.ProgressiveEquipmentSpawn": "New body shell spawn rate: %1$s", // 1: mcp.Extra or mcp.Double
+  "mcp.Extra": "Extra",
+  "mcp.Double": "Double",
+  "mcp.Ghost":"Soul",
+  "mcp.pig_pushers_end_single_player": "%1$s could not get thar bacon barrel int' t' barn.",
+  "mcp.mouse_trap_rules_single_player.1": "Trap the gremlin in a 1x1 space in under %1$s seconds.",
+  "mcp.mouse_trap_rules_single_player.2": "The gremlin will scurry straight ahead 'n' change course each time it hits a wall.",
+  "mcp.mouse_trap_rules_single_player.3": "Toss eggs t' place a block where'er they land.",
+  "mcp.mouse_trap_rules_single_player.4": "Ye'll receive another egg 1.5 seconds after tossin' one.",
+  "mcp2ap.deathlink_message": "A deathlink be upon ye. Yer current voyage be set t' th' final helm run. Failure to conquer yer map's goal will not count fer forgiveness or send a death link.",
+  "mcp2ap.Deathlink": "Deathlink",
+  "mcp2ap.SpiritShieldProtectDeathlink": "%1$s's %2$s blocked th' %3$s.", // 1: player, 2: mcp.SpiritShield, 3: mcp2ap:Deathlink
+  "mcp2ap.ThornedSpiritShieldProtectDeathlink": "%1$s's %2$s blocked th' %3$s.", // 1: player, 2: mcp.ThornedSpiritShield, 3: mcp2ap:Deathlink
+  "mcp2ap.ThornedSpiritShieldDeathLinkReward": "%1$s received an extra helm run from the %2$s.", // 1: player, 2: mcp2ap:Deathlink
+  "mcp2ap.AmnestiesRemaining": "Amnesties remaining: %1$s",
+  "mcp.pac_maze_cutscene_single_player_power_pellet": "%1$sPower Pellets activate a passive ability when ye pick it up. Ye'll pickpocket 8 %2$s from each NPC that ye pass on th' map. After being picked up, a Power Pellet stays active fer th' rest o' ye helm run and three more additional whole helm runs. Once th' ability expires, th' Power Pellet'll respawn allowing ye t' pick it up again.",
+  "mcp.tedious_tasks_single_player_task_8": "%1$sSlay thar beasties.",
+  "mcp2ap.win_streak_description": "Claim victory in 3 scallywags (at end of turn) in a row in a single voyage",
+  "mcp2ap.trophy_bonuses_description": "Scourage 8+ additional doubloons from scallywags using thar Bauble Body Shell in a single voyage",
+  "mcp2ap.teleport_twice_description": "Teleport from thar same teleporter position two times in a single voyage (Pit o' Greenery)",
+  "mcp2ap.speedy_moving_description": "Traverse 5+ additional landmarks using thar Fleety Body Shell in a single voyage",
+  "mcp2ap.soul_cleanse_description": "Sacrifice 5+ foul karma at once in thar soul room in a single visit",
+  "mcp2ap.random_warp_description": "Warp t' a random warp (Pac Back Halls)",
+  "mcp2ap.rainbow_lander_description": "Plant yer feet on every unique single-hued landmark",
+  "mcp2ap.launch_thrice_description": "Launch into the air 3+ times from landing on magenta landmarks in a single voyage (Hornpipe Storage)",
+  "mcp2ap.judged_twice_description": "Get judged by Freyr twice in a single voyage (Suit Stockade)",
+  "mcp2ap.item_shopper_description": "Fork for 5 unique trinkets from thar huts in a single voyage",
+  "mcp2ap.item_discarder_description": "Toss 3 trinkets overboard in a single voyage",
+  "mcp2ap.ignore_bew_description": "Enter n' Exit Bew's portal without forgin' any doubloons or shinin' spikers (Docking Port)",
+  "mcp2ap.fly_away_description": "Sail on thar flyin' devil twice in a single voyage (Hexed Circlet)",
+  "mcp2ap.expedition_description": "Complete every reckonin' in a single voyage (Shroom Cavern o' Warpwind Ravine)",
+  "mcp2ap.double_switch_description": "Switch thar traffic lights twice in one helm run (Scuttle Square)",
+  "mcp2ap.defeat_elder_guardian_description": "Defeat thar Great Sea Lurker (Atlantis)",
+  "mcp2ap.coin_thief_description": "Plunder 15+ doubloons in a single voyage with a Stash Picker or Stash Plunderer",
+  "mcp2ap.challenge_mastery_description": "Complete any reckonin' twice in a single voyage (Whirligig Revelrous)",
+  "mcp2ap.bumblebee_description": "Land on 2 black n' 2 yellow landmarks in a single voyage",
+  "mcp2ap.bling_space_coins_description": "Scourage 9+ additional doubloons from blue/yellow landmarks usin' thar Gleamin' Body Shell",
+  "mcp2ap.bews_guest_description": "Visit Bew twice in a single voyage",
+  "mcp2ap.adventurer_description": "Complete any expedition (Floatin' Archipelago)",
+  "mcp.sheep_scramble_bossbar": "within %1$s sheep",
+  "mcp.tedious_tasks_single_player_task_8": "%1$sSlay thar beasties.",
+  "mcp2ap.ccc_advancement_description": "Complete The Chaotic Cataclysm o' Thar Creeper bloodlust minigame",
+  "mcp2ap.color_chaos_advancement_description": "Complete the Spectacle Craze bloodlust minigame",
+  "mcp2ap.dragon_doom_advancement_description": "Complete the Wyvern Oblivian bloodlust minigame",
+  "mcp2ap.dripstone_dance_advancement_description": "Complete the Pointy Rock Waltz bloodlust minigame",
+  "mcp2ap.hole_in_the_wall_advancement_description": "Complete the Seep Thru Thar Wall bloodlust minigame",
+  "mcp2ap.laser_evaders_advancement_description": "Complete the Heat Seekin' Pointer Avoidin' bloodlust minigame",
+  "mcp2ap.obstacle_field_advancement_description": "Complete the Gauntlet Sward bloodlust minigame",
+  "mcp2ap.dropper_advancement_description": "Complete the Free Fallin' minigame",
+  "mcp2ap.whack_a_mob_advancement_description": "Complete the Slash-Da-Mob minigame",
+  "mcp2ap.monster_shoot_advancement_description": "Complete the Blastin' Beasties minigame",
+  "mcp2ap.cave_parkour_advancement_description": "Complete the Abyss Hoppin' minigame",
+  "mcp2ap.raft_racers_advancement_description": "Complete the Vessel Racin' minigame",
+  "mcp2ap.hoopin_n_swoopin_advancement_description": "Complete the Ringin' Swingin' minigame",
+  "mcp2ap.tedious_tasks_advancement_description": "Complete the Bilge Work minigame",
+  "mcp2ap.rainbow_run_advancement_description": "Complete the Skyline Sidesteppin' minigame",
+  "mcp2ap.runner_advancement_description": "Complete the Crumbl'n Floor Run minigame",
+  "mcp2ap.horse_race_advancement_description": "Complete the Brumby Racin' minigame",
+  "mcp2ap.speed_builders_advancement_description": "Complete the Quick Hammerin' minigame",
+  "mcp2ap.steve_says_advancement_description": "Complete the Aye Aye Steve minigame",
+  "mcp2ap.power_towers_advancement_description": "Complete the Poppin' Skyscrapers minigame",
+  "mcp2ap.farming_frenzy_advancement_description": "Complete the Rapid Gatherin' minigame",
+  "mcp2ap.port_priority_advancement_description": "Complete the Marina Scavenge minigame",
+  "mcp2ap.rocket_launch_advancement_description": "Complete the Launch t' thar Skies minigame",
+  "mcp2ap.red_light_green_light_advancement_description": "Complete the Red Flare, Green Flare minigame",
+  "mcp2ap.memory_lane_advancement_description": "Complete the Wall Recallin' minigame",
+  "mcp2ap.pearl_hurl_advancement_description": "Complete the Clam Gem Chuck minigame",
+  "mcp2ap.take_flight_advancement_description": "Complete the Icarus Wing Speed Glidin' minigame",
+  "mcp2ap.odd_one_out_advancement_description": "Complete the One Be Differ' minigame",
+  "mcp2ap.sheep_scramble_advancement_description": "Complete the Mixin' n' Countin' minigame",
+  "mcp2ap.trident_tumblers_advancement_description": "Complete the Atlantis Spear Ridin' minigame",
+  "mcp2ap.puzzled_advancement_description": "Complete the Portrait Piece Switchin' minigame",
+  "mcp2ap.boss_battle_advancement_description": "Complete the Kraken's Death Dance minigame",
+  "mcp2ap.mpiq_advancement_description": "Complete the Minecraft Party Test o' Wit minigame",
+  "mcp2ap.prison_pals_advancement_description": "Complete the Gulag Mateys minigame",
+  "mcp2ap.maze_navigator_advancement_description": "Complete the Hall Charters minigame",
+  "mcp2ap.labyrinth_advancement_description": "Complete the Twistin' Trickery minigame",
+  "mcp2ap.space_jumpers_advancement_description": "Complete the Cosmo Hoppin' minigame",
+  "mcp2ap.recruitment_royale_advancement_description": "Complete the Rope'n Deploy'm minigame",
+  "mcp2ap.gold_rush_advancement_description": "Complete the Bounty Belts minigame",
+  "mcp2ap.eggcellence_advancement_description": "Complete the Eggs'n Thar Spots minigame",
+  "mcp2ap.mouse_trap_advancement_description": "Complete the Gremlin Gambit minigame",
+  "mcp2ap.pac_cube_advancement_description": "Complete the Pac Block minigame",
+  "mcp2ap.ghost_hunt_advancement_description": "Complete the Soul Stingin' minigame",
+  "mcp2ap.mineshaft_madness_advancement_description": "Complete the Cavelubber Catastrophe doubloon minigame",
+  "mcp2ap.market_mayhem_advancement_description": "Complete the Lootin' n' Tradin' doubloon minigame",
+  "mcp2ap.hungry_hungry_humans_advancement_description": "Complete the Grumblin' Grumblin' Sailors doubloon minigame",
+  "mcp2ap.bat_blast_advancement_description": "Complete the Flyin' Mouse Beatin' doubloon minigame",
+  "mcp2ap.grave_diggers_advancement_description": "Complete the Tomb Diggin' doubloon minigame",
+  "mcp2ap.ring_in_the_ring_advancement_description": "Complete the Ding In Thar Box wager minigame",
+  "mcp2ap.go_fish_advancement_description": "Complete the Fishin' at Sea! wager minigame",
+  "mcp2ap.pig_pushers_advancement_description": "Complete the Bacon Barrel Shovin' wager minigame",
+  "mcp2ap.balance_beam_advancement_description": "Complete the Wobbly Spar wager minigame",
+  "mcp2ap.betris_advancement_description": "Complete the Blocktris wager minigame",
+  "mcp2ap.decryption_advancement_description": "Complete the Code Crackin' wager minigame",
+  "mcp2ap.cannoneers_advancement_description": "Complete the Cannon Mannin' wager minigame",
+  "mcp2ap.szb_advancement_description": "Complete the Slushman, Re-Human, Firegorgan wager minigame",
+  "mcp2ap.just_joust_advancement_description": "Complete the Cutlass Joustin' wager minigame",
+  "mcp2ap.ground_mark_advancement_description": "Complete the X Marks The Spot wager minigame",
+  "mcp2ap.on_the_dot_advancement_description": "Complete the On Thar Tick wager minigame",
+  "mcp2ap.mining_away_advancement_description": "Complete the Rapid Diggin' wager minigame",
+  "mcp2ap.path_finder_advancement_description": "Complete the Find'n a Sail Route wager minigame",
+  "mcp2ap.airborne_isles_advancement_description": "Complete the Floatin' Archipelago objective",
+  "mcp2ap.arcane_atoll_advancement_description": "Complete the Hexed Circlet objective",
+  "mcp2ap.candyland_advancement_description": "Complete the Candytopia objective",
+  "mcp2ap.center_park_advancement_description": "Complete the Scuttle Square objective",
+  "mcp2ap.courtyard_advancement_description": "Complete the Yard o' Keeps objective",
+  "mcp2ap.crazy_carnival_advancement_description": "Complete the Whirligig Revelrous objective",
+  "mcp2ap.dusty_dunes_advancement_description": "Complete the Dreary Desert objective",
+  "mcp2ap.fort_suits_advancement_description": "Complete the Suit Stockade objective",
+  "mcp2ap.lofty_luncheon_advancement_description": "Complete the Colossal Grub Feast objective",
+  "mcp2ap.lost_city_advancement_description": "Complete Atlantis objective",
+  "mcp2ap.lush_crater_advancement_description": "Complete the Pit o' Greenery objective",
+  "mcp2ap.mooshroom_grotto_advancement_description": "Complete the Shroom Cavern objective",
+  "mcp2ap.pac_maze_advancement_description": "Complete the Pac Back Halls objective",
+  "mcp2ap.pipe_canyon_advancement_description": "Complete the Warpwind Ravine objective",
+  "mcp2ap.port_town_advancement_description": "Complete the Docking Port objective",
+  "mcp2ap.present_palace_advancement_description": "Complete the Jolly Polar Fest objective",
+  "mcp2ap.rhythmic_room_advancement_description": "Complete the Hornpipe Storage objective",
+  "mcp2ap.suburbia_scramble_advancement_description": "Complete the Suburban Court objective",
+  "mcp2ap.zen_garden_advancement_description": "Complete the Stillwell Glade objective",
+  "mcp2ap.easy_parkour_advancement_title": "Easy Lobby Parkour Course",
+  "mcp2ap.easy_parkour_advancement_description": "Complete the easy-difficulty parkour course in the lobby",
+  "mcp2ap.medium_parkour_advancement_title": "Medium Lobby Parkour Course",
+  "mcp2ap.medium_parkour_advancement_description": "Complete the medium-difficulty parkour course in the lobby",
+  "mcp2ap.hard_parkour_advancement_title": "Hard Lobby Parkour Course",
+  "mcp2ap.hard_parkour_advancement_description": "Complete the hard-difficulty parkour course in the lobby",
+  "mcp2ap.DeathlinkDescription": "Lose a map with zero forgiveness",
+  "mcp.EnderEquipmentCoinBonus": "%1$s got 5 %2$s fer warpin' using thar %3$s full set ability.",
+  "mcp2ap:ParkourNoCheck": "⚠ Conquerin' this obstacle field won't send a check because o' yer minigame/reckonin' difficulty being beneath thar obstacle course difficulty.",
+  "mcp.suburbia_scramble_archipelago_star_payouts": "Star Payouts:\n1st\n1-34 %1$s : \u272e\n35-69 %1$s : \u272e\u272e\n70+ %1$s : \u272e\u272e\u272e\n 105+ %1$s : \u272e\u272e\u272e\u272e"
 }

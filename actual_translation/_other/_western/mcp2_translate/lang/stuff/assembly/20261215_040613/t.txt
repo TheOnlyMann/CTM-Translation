@@ -1,0 +1,33 @@
+[Bug Report] Inconsistent translation keys and missing arguments in Minecraft Party 2
+
+While working on the Korean translation, I cross-referenced the translation keys in en_us.json with their actual with arguments across the datapack and found 8 potential issues.
+
+1. Duplicate translation keys with outdated placeholders
+
+The following keys are defined twice in en_us.json, with different placeholder counts. The datapack uses the newer definitions.
+- mcp.SuperWarpPipeUse — 3 → 2 arguments
+- mcp.go_fish_single_player_rule — 3 → 1 argument
+- mcp.pig_pushers_single_player_rule — 3 → 1 argument
+Removing the outdated definitions would help prevent confusion for translators.
+
+2. Incorrect translation key
+mcp.chump_charity.4
+- orange_event_ender_trap.mcfunction:7
+This key expects 3 arguments but receives none. Its fallback is simply " has received ", whereas the translation key refers to the entire Chump Charity announcement. This appears to be a copy-paste error.
+
+3. Missing argument
+mcp.pass_colored_spot.21
+- pass_colored_spot.mcfunction:166
+The translation expects 3 arguments but receives only 2. According to the comment in en_us.json, the missing third argument should be mcp._coins.
+
+4. Outdated item description
+mcp.recover_item_attempt.52.2.hover
+- recover_item_attempt.mcfunction:236
+The translation expects 2 arguments but receives only the PocketPlundererDescription selector, which appears to already contain the full item description.
+
+5. Missing arguments in Tic-Tac-Toe tasks
+- mcp.tic_tac_toe_task.23.2.hover (line 66)
+- mcp.tic_tac_toe_task.43.2.hover (line 86)
+Both keys receive no arguments in tic_tac_toe_task.mcfunction, despite receiving dynamic score arguments in tic_tac_toe_task_list.mcfunction. Their fallbacks use hardcoded values instead.
+
+These inconsistencies may cause translation issues across multiple languages. I haven't tested all of them in-game, but I hope this helps!
