@@ -4,34 +4,28 @@ import json
 import datetime
 import importlib.util
 from collections import OrderedDict
+from pathlib import Path
+
+from josa import finalize
 
 
 # ============================================================
 # 1. 경로 설정
 # ============================================================
 
-snippet_dir = [
-    "actual_translation/_other/_western/mcp2_translate/lang/stuff/ko_kr_oth.json",
-    "actual_translation/_other/_western/mcp2_translate/lang/stuff/ko_kr_2part.json"
-]
+HERE = Path(__file__).resolve().parent
+TOOLS = HERE.parents[5] / "translation_tools/python"
 
-mergejson_dir = "translation_tools/python/mergejson.py"
-managemultivalue_dir = "translation_tools/python/managemultivalue.py"
-
-base_dir = (
-    "actual_translation/_other/_western/mcp2_translate/lang/stuff/"
-    "en_us_pr.json"
-)
-
-save_dir_base = (
-    "actual_translation/_other/_western/mcp2_translate/lang/stuff/"
-    "assembly/"
-)
+snippet_dir = [HERE / "ko_kr_oth.json", HERE / "ko_kr_2part.json"]
+mergejson_dir = TOOLS / "mergejson.py"
+managemultivalue_dir = TOOLS / "managemultivalue.py"
+base_dir = HERE / "en_us_pr.json"
+save_dir_base = HERE / "assembly"
 
 # value -> value 형태의 번역 매핑 파일
 # 여러 개 지정할 수 있으며 위에서 아래 순서로 적용
 multivalue_dir = [
-    "actual_translation/_other/_western/mcp2_translate/lang/stuff/ko_kr_key.json",
+    HERE / "ko_kr_key.json",
 ]
 
 # True: 모듈 병합 이후에 일괄 치환
@@ -91,7 +85,7 @@ def apply_multivalue(data, translation_files):
 
     for path in translation_files:
         pairs = managemultivalue.load_pairs(
-            __import__("pathlib").Path(path)
+            path
         )
 
         translations = managemultivalue.as_unique_map(
@@ -163,21 +157,12 @@ def main():
         )
 
     # 타임스탬프 출력 디렉터리
-    ts = datetime.datetime.now().strftime(
-        "%Y%m%d_%H%M%S"
-    )
-
-    out_dir = os.path.join(
-        save_dir_base,
-        ts
-    )
-
-    os.makedirs(out_dir, exist_ok=True)
-
-    out_file = os.path.join(
-        out_dir,
-        "ko_kr.json"
-    )
+    now = datetime.datetime.now()
+    out_dir = save_dir_base / now.strftime("%Y%m%d_%H%M%S")
+    if out_dir.exists():
+        out_dir = save_dir_base / now.strftime("%Y%m%d_%H%M%S_%f")
+    out_dir.mkdir(parents=True)
+    out_file = out_dir / "ko_kr.json"
 
     # 기존 PUA 처리 유지
     json_text = mergejson.encode_real_pua_in_json_text(
@@ -189,6 +174,8 @@ def main():
         out_file
     )
 
+    final = finalize(out_file)
+    print(f"[FINAL] {final}")
     print(f"[DONE] {out_file}")
 
 

@@ -10,9 +10,11 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 
+from josa import PACK
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[5]
-SOURCE = HERE.parents[1] / 'Minecraft Party 2/language files/en_us.json'
+SOURCE = PACK / 'language files/en_us.json'
 sys.path.insert(0, str(ROOT / 'translation_tools/python'))
 from purifyjson import remove_comments, remove_trailing_commas
 from mergejson import encode_real_pua_in_json_text
