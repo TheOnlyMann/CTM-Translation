@@ -1,41 +1,31 @@
 {
     "------- LOBBY -------": "------- LOBBY -------",
     "------- SHOP -------": "------- SHOP -------",
-
       "tuto.start.init":"[INITIALIZATION]",
       "tuto.start.init_text":" Press the button again",
-
     "shop.text.soul.okay.normal": "You extracted a §bSoul Stone§r ",
     "shop.text.soul.okay.special": "You extracted a §6Pépito§r ",
-
     "shop.text.soul.fail": "§4§l!§r §lCritical Failure§r §4§l!§r \n§cYour weapon broke without extracting the soul stone !!§r",
-
     "shop.text.money.get_1": "You received",
     "shop.text.money.get_2": "Ether!",
     "shop.text.money.get_3": "New balance: ",
-
     "shop.text.not.myth": "Unable to destroy a Mythic weapon",
     "shop.text.not.other": "Select a Weapon (to destroy)",
     "shop.text.not.training":"Unable to destroy a training weapon",
-
     "text.lobby.sign.swap_difficulty": "The game difficulty has been changed: ",
-
     "lobby.click_on_chat":"Open chat: ",
     "lobby.shop.info":"\n§aTo interact with the shop§r",
     "lobby.souls.info":"\n§aTo collect soul stones§r",
-
       "text.lobby.room.forge":"FORGE",
       "text.lobby.room.shop":"SHOP",
       "text.lobby.room.soul":"TRANSMUTATION",
       "text.lobby.room.storage":"STORAGE",
       "text.lobby.room.setting":"LIBRARY",
-
       "pingmap.portal": "Portal",
       "pingmap.grotte": "Sandy Cave",
       "pingmap.village": "Village",
       "pingmap.village_mesa": "Village Mesa",
       "pingmap.monumental_sword": "Monumental Sword",
-
       "lobby.room_info1":"Lobby's Room",
       "lobby.room_info2":"Info",
     "lobby.tuto.info.room1": "§a§l > SHOP : §r\n§fFind your weapon chests to buy or retrieve here.",
@@ -45,39 +35,30 @@
     "lobby.tuto.info.room5": "§a§l > LIBRARY : §r\n§fGame configuration, player statistics.",
     "lobby.tuto.info.room6": "§a§l > MUSEUM : §r\n§fLearn everything about the game, join the right wing upstairs. \n(Click on the panels to learn more)",
     "lobby.tuto.info.room7": "§a§l > TRAINING ROOM : §r\n§fTest your weapons! In the left wing upstairs.",
-
     "shop.store.option1": "Purchase",
     "shop.store.option2": "Withdraw",
     "shop.store.back": "Back",
-
     "shop.store.chest": "§6Store§r your §eitems§r",
     "shop.retrait.loot1": "Retrieve a Rustic Chest",
     "shop.retrait.loot2": "Retrieve a Lucky Chest",
     "shop.retrait.loot3": "Retrieve a Shiny Chest",
-
     "shop.quality.1": "Common",
     "shop.quality.2": "Uncommon",
     "shop.quality.3": "Rare",
     "shop.quality.4": "Epic",
     "shop.quality.5": "Legendary",
     "shop.quality.6": "Mythic",
-
     "shop.store_soulstone.menu": "§6Store§r the §bSoul Stones§r",
     "shop.store_soulstone.empty": "No stone ",
-
     "text.money.ether": "Ether",
     "text.money.ether.first": " - You possess ",
-
     "text.name.reforge_icon.wait": "May I assist you",
     "text.lore.reforge_icon.wait.tips1": "Place §ethe item to be modified§r in the §c\"Red\"§r slot",
     "text.lore.reforge_icon.wait.tips2": "§aThe forge§r is reserved for steel weapons",
     "text.lore.reforge_icon.wait.tips3": "§bThe carpenter§r is reserved for wooden weapons",
-
     "text.name.reforge_icon.okay": "Validated",
-
     "text.name.reforge_icon.nope": "Impossible",
     "text.lore.reforge_icon.nope": "Insufficient funds",
-
     "text.lobby.friendly_fire": "Friendly Fire",
     "text.lobby.friendly_fire.enable": " has been enabled!",
     "text.lobby.friendly_fire.disable": " has been disabled ☺",
@@ -90,13 +71,11 @@
     "sign.lobby.speedrun.disable_by_chaos": "Disabled (Chaos)",
     "sign.lobby.speedrun.enable": "Enabled",
     "sign.lobby.speedrun.disable": "Disabled",
-
     "sign.musee.transmute_myth1": "The Mythic Stage",
     "sign.musee.transmutation1": "Transmutation",
     "sign.musee.transmutation2": "Enhancement",
     "sign.musee.reforge1": "The Forge",
     "sign.musee.reforge2": "Weapon Stats",
-
       "sign.chest": "Chests",
       "sign.chest.type.1": "Normal",
       "sign.chest.type.2": "Epic",
@@ -108,20 +87,16 @@
       "sign.healthshop.type.2": "2 charges",
       "sign.healthshop.type.3": "1 charge",
       "sign.healthshop.type.4": "Empty",
-
     "musee.transmutation.main1": "§6§l§nTransmutation§r \n > Transmuting §6a weapon§r will allow you to increase §its quality§r while §akeeping its spells§r, thus increasing its damage. \n Quality progression:\n§7Common§r> §aUncommon§r> §9Rare§r> §5Epic§r> §6Legendary§r> §3Mythic⚠§r",
     "musee.transmutation.main2": " > You will need to place §6the weapon§r §7(or another soul stone)§r in the center of the structure with four §bsoul stones§r of the §esame quality§f around it to start the process.",
     "musee.transmutation.myth": "§3§l§nMythic Weapons§r \n §3The mythic weapon§r is the final stage of the weapon.\nA §3mythic weapon§r cannot be §ereforged§r, §etransmuted§r, or §erecycleded§r.\n §4⚠§r §cEnsure you have §nthe desired statistics§c before reaching this final stage.§r",
     "musee.reforge.main1": "§6§l§nReforge a Weapon§r \n > For a sum of §9Ether§r \uE026, it allows you to §ereset a spell roll§r on the weapon while §akeeping§r its quality this time.",
     "musee.reforge.main2": "Note that §areforging§f a weapon costs more and more §9Ether§r \uE026 but §btransmuting§r the weapon §aresets§r the reforge cost.",
     "musee.reforge.main3": "§4⚠§c A §3mythic weapon§r§c cannot be reforged!",
-
     "sign.musee.sell": "Sell",
     "musee.sell.main1": " > §eSelling§f a weapon will §4destroy§f it and grant you a sum of Ether \uE026",
-
     "sign.musee.destroy": "Recycle",
     "musee.destroy.main1": " > §bRecycling§f a weapon will §4destroy§f it to extract the soul stone §c(There is a chance the process may fail)",
-
     "sign.altar": "Altar",
     "sign.altar.type.nothing": "Disabled",
     "sign.altar.type.defense": "Defense",
@@ -130,30 +105,25 @@
     "sign.altar.type.sacrifice": "Sacrifice",
     "sign.altar.type.luxe": "Fortune",
     "sign.altar.description": "Information",
-
     "info.musee.altar.nothing": "A destroyed altar that cannot be activated.",
     "info.musee.altar.defense": "The defense altar will trigger waves of monsters. Defeat them to retrieve your equipment.",
     "info.musee.altar.attack": "Challenge and defeat the boss of the attack altar to receive your loot. ",
     "info.musee.altar.traque": "When the hunt altar is activated, you must find and kill your target to continue your adventure and enjoy its rewards.",
     "info.musee.altar.sacrifice": "Sacrifice maximum health points to get what you deserve.",
     "info.musee.altar.luxe": "An extremely rare altar that requires nothing but luck.",
-
     "sign.chest.description": "§b- Adventurer's Chests -\n§fThese chests are the best way to equip yourself effectively during your adventure, whether it's with §bgems§r, §econsumables§r, or §aarmor§r. Will you find them?",
     "sign.healthshop.description": "§c- The Dispenser -\n§fThis dispenser will refill §ayour potions \uEbb1 §fin exchange for a bit of gold \uE025. §eThe number of refills depends on the number of players§r in your party.\n - Cost: 50\uE025",
-
     "info.musee.weapons.sword": "\nA basic sword, practical for close combat.",
     "sword.spell.sharpness": "§b§l§nSharpness §7>§f Deals more damage with each attack",
     "sword.spell.shield": "§b§l§nShield §7>§f Allows you to protect yourself a certain number of times before breaking",
     "sword.spell.life_steal": "§b§l§nLife Steal §7>§f Ability to regenerate health upon attack",
     "sword.spell.backdash": "§b§l§nBackdash §7>§f Move backward while facing enemies",
-    
     "info.musee.weapons.silversword": "\nThe famous silver sword. Specialized in eliminating monsters of all kinds.",
     "silversword.spell.raredmg": "§b§l§nSpecialist §7>§f Deals extra damage to crowned monsters",
     "silversword.spell.avarice": "§b§l§nAvarice §7>§f Gives a chance to obtain more §6gold coins§f \uE025 upon monster death",
     "silversword.spell.buveuse": "§b§l§nAmplification §7>§f Consecutive monster kills grant additional damage",
     "silversword.spell.shield": "§b§l§nShield §7>§f Move backward while facing enemies",
     "silversword.spell.backdash": "§b§l§nBackdash §7>§f Allows you to protect yourself a certain number of times before breaking",
-    
     "info.musee.weapons.dagger": "\nSleek and lightweight, the dagger is perfect for executing enemies.",
     "dagger.spell.exec": "§b§l§nExecution §7>§f Increases damage when hitting enemies from behind",
     "dagger.spell.poison": "§b§l§nPoison §7>§f §aPoisons§f the target hit",
@@ -161,19 +131,16 @@
     "dagger.spell.vamp": "§b§l§nVampirism §7>§f Regenerates a small amount of health upon attack",
     "dagger.spell.invisible": "§b§l§nInvisibility §7>§f Renders you invisible and removes the fire effect",
     "dagger.spell.shuriken": "§b§l§nShuriken §7>§f The shuriken is a traditional Japanese throwing weapon used in shurikenjutsu.",
-    
     "info.musee.weapons.longsword": "\nHeavy and long like my...uh, pardon. The longsword is a sure bet. Don't doubt it.",
     "longsword.spell.spin": "§b§l§nSpin §7>§f Deals damage in the surrounding area",
     "longsword.spell.block": "§b§l§nBlock §7>§f §aBlocks§f an attack for a short duration (the more precise you are, the greater the blocking bonuses)",
     "longsword.spell.cleave": "§b§l§nBleeding §7>§f Applies §cbleeding§f to the monster in front of you",
     "longsword.spell.bleed": "§b§l§nWound §7>§f Applies §cbleeding§f if the attack is charged§f\uEbc4§r",
-    
     "info.musee.weapons.axe": "\nThe battle axe will split your enemies without difficulty (and wood if needed).",
     "axe.spell.berzerk": "§b§l§nBerzerk §7>§f After a short channel, consumes health points to increase the player's strength",
     "axe.spell.grab": "§b§l§nHook §7>§f Pulls monsters toward you",
     "axe.spell.charge": "§b§l§nSlashing §7>§f Jumps while inflicting §cbleeding§f damage",
     "axe.spell.rage": "§b§l§nRage §7>§f Gives a chance to increase attack §battack speed§f after killing a monster",
-    
     "info.musee.weapons.masse": "\nNothing like a good club to make progress in hostile terrain.",
     "masse.spell.stun": "§b§l§nStun §7>§f §aStuns§f the target for a certain time",
     "masse.spell.anti_projectile": "§b§l§nAnti Projectile §7>§f Eliminates incoming projectiles in the area",
@@ -182,14 +149,12 @@
     "masse.spell.dmg_stun": "§b§l§nDamage on Stun §7>§f Additional damage on a §astunned§f target",
     "masse.spell.par_stun": "§b§l§nParry Stun §7>§f Stuns the target by parrying with the shield",
     "masse.spell.par_regen": "§b§l§nRegenerating Parry §7>§f Regenerates health by parrying with the shield",
-    
     "info.musee.weapons.hammer": "\nThis heavy hammer is an excellent adventure companion.",
     "hammer.spell.stun": "§b§l§nArmor Breaker §7>§f Increases damage during a §echarged attack§f\uEbc4§r §7(Stackable)§f",
     "hammer.spell.dash": "§b§l§nCharge §7>§f Makes a long forward jump",
     "hammer.spell.armor_breaker": "§b§l§nArea Shock §7>§f Causes a seismic shock that slows enemies inside",
     "hammer.spell.jump": "§b§l§nStunning Jump §7>§f Jumps forward and §aStuns§f enemies",
     "hammer.spell.block": "§b§l§nMagic Shield §7>§f When attacking, disables the shield and pushes back enemies",
-    
     "info.musee.weapons.bow": "\nThis bow is awesome! It will pierce anyone in its sight.",
     "bow.spell.power": "§b§l§nPower §7>§f Increases arrow damage",
     "bow.spell.piercing": "§b§l§nPiercing Shot §7>§f Pierces a number of targets equal to the spell level",
@@ -197,33 +162,28 @@
     "bow.spell.rain": "§b§l§nArrow Rain §7>§f Grants a chance to fire multiple arrows in one shot §7(Consumes quiver faster)§f",
     "bow.spell.flame": "§b§l§nFire Arrow §7>§f Grants a chance to shoot §afire arrows§f",
     "bow.spell.storm": "§b§l§nStorm Arrow §7>§f Summons a lightning bolt when using §athe last arrow§f in the quiver",
-    
     "info.musee.weapons.firehand": "\nThe fire staff will leave nothing but ash and desolation behind you. Nice, isn't it?",
     "firehand.spell.ballz": "§b§l§nMeteor §7>§f Summons a meteorite at the targeted location dealing damage and applying the \"Ignition\" effect",
     "firehand.spell.fireshot": "§b§l§nFire Shot §7>§f Shoots a fireball dealing damage and applying the \"Ignition\" effect",
     "firehand.spell.firecone": "§b§l§nFire Cone §7>§f Projects a cone of fire in front of the player dealing damage and applying the \"Ignition\" effect to enemies hit",
     "firehand.spell.firetouch": "§b§l§nInflammable §7>§f Has a chance to inflict \"Ignition\" when hitting the target with the staff",
     "firehand.spell.sticky": "§b§l§nSticky Bomb §7>§f The fireball adheres to the terrain",
-    
     "info.musee.weapons.icehand": "\nNothing better than an ice staff to keep the distance between you and your enemies.",
     "icehand.spell.iceshard": "§b§l§nIce Shard §7>§f Summons an ice block at the targeted location dealing damage and applying the \"Frost\" effect",
     "icehand.spell.snowball": "§b§l§nSnowball §7>§f Shoots a snowball dealing damage and applying the \"Frost\" effect",
     "icehand.spell.wall": "§b§l§nIce Wall §7>§f Summons a wall of ice that slows enemies passing through it and applies the \"Frost\" effect to them",
     "icehand.spell.ice_trail": "§b§l§nIcy Trail §7>§f To keep the beers cool",
     "icehand.spell.iceblock": "§b§l§nIce Block §7>§f Engulfs the player in an ice block that makes them immune to damage and gradually heals them.",
-    
     "info.musee.weapons.heal_staff": "\nThe healing staff is your guardian angel. Whether for yourself or your teammates.",
     "heal_staff.spell.healshot": "§b§l§nHeal §7>§f Shoots a healing projectile at an ally. Can also be used on yourself",
     "heal_staff.spell.shield": "§b§l§nShield §7>§f Shoots a projectile that pierces allied targets, granting them a shield and dealing damage to the first enemy hit",
     "heal_staff.spell.healpad": "§b§l§nPotion §7>§f Places a potion on the ground that gains bonus effects over time",
-    
     "info.musee.weapons.summon_staff": "\nThe summoning scepter will assist you with versatility in all your battles.",
     "summon_staff.spell.dogs": " §b§l§nSummoning §7>§f Summons a loyal companion to aid you in combat",
     "summon_staff.spell.fang": "§b§l§nFangs §7>§f Summons a wave of sharpened jaws emerging from the ground",
     "summon_staff.spell.totem_shoot": "§b§l§nAggressive Totem §7>§f Summons a totem that shoots targeted arrow salvos",
     "summon_staff.spell.totem_heal": "§b§l§nHealing Totem §7>§f Summons a totem that heals group members within its radius",
     "summon_staff.spell.totem_taunt": "§b§l§nTaunting Totem §7>§f Summons a totem that draws all targets within its radius",
-    
     "info.musee.weapons.katana": "\nThe fine blade of this katana will leave no chance of survival for your opponents.",
     "katana.spell.light_purif": "§b§l§nPurification §7>§f The attack can trigger the §5Shadow Mark§f",
     "katana.spell.light_resi": "§b§l§nResistance §7>§f Increases resistance when switching to Light mode",
@@ -235,22 +195,18 @@
     "katana.spell.dark_atkspeed": "§b§l§nFury §7>§f Increases §aattack speed§f",
     "katana.spell.dark_bomb": "§b§l§nBomb §7>§f Throws a bomb exploding on impact (applies the §5Shadow Mark§f)",
     "katana.spell.dark_dash": "§b§l§nDarkDash §7>§f Jumps forward a long distance but §creduces movement§f",
-    
     "info.musee.armor.dragon": "Draconic armor crafted from fiery scales.",
     "info.musee.armor.berzerk": "Nothing like gladiator armor to win your duels.",
     "info.musee.armor.valkyrie": "May the strength and courage of the valkyries accompany you on your adventures.",
     "info.musee.armor.winter": "Winter outfit is optimal for mastering the cold.",
     "info.musee.armor.mage": "The mage set will enhance your magical abilities. At your own risk.",
     "info.musee.armor.rogue": "Nothing better than the assassin's outfit to sneak effortlessly among your enemies.",
-
     "info.musee.raremobz": "Some creatures may wear a colored crown.\n This gives them special skills and characteristics. Learn to recognize them.",
-
       "lobby.musee.title.rack1": "Consumables",
       "lobby.musee.title.rack2": "Gem Bonuses",
       "lobby.musee.title.rack3": "Gem Penalties",
       "lobby.musee.title.rack4": "Information to Know",
       "lobby.musee.title.rack5": "The Urns",
-
       "boss.info.unfined": " \nYou have not yet managed to defeat this boss.",
       "boss.info.arpine": " \nYour hearts are increased by an additional 20%.",
       "boss.info.gorgone": " \nIncreased melee damage by 10%.",
@@ -259,7 +215,6 @@
       "boss.info.ver": " \nWells are always open.",
       "boss.info.piratlin": " \nYou earn an additional 30% bonus gold \uE025.",
       "boss.info.soulswalker": " \nAbility to start the game with a fourth weapon.",
-
     "sign.conso.description": "Information",
     "text.musee.conso.pouch": "Pouch",
     "text.musee.conso.crimptool": "Decrimper",
@@ -269,7 +224,6 @@
     "text.musee.conso.conso_resi": "Resistance Scroll",
     "text.musee.conso.conso_crit": "Critical Scroll",
     "text.musee.conso.conso_choice": "Tome of Knowledge",
-
     "info.musee.pouch": "\n§fContains a random item, a gem, an armor, a scroll. Open it!",
     "info.musee.crimptool": "\n§fAllows the possibility to unset a gem without breaking it.",
     "info.musee.pots": "\n§fAllows healing the player, can be recharged at the dispenser \uEbc3 or in certain pouches \uEbc2.",
@@ -278,7 +232,6 @@
     "info.musee.conso_resi": "\n§fImproves resistance \uEbb5 by offering 1 point per stack §7(maximum 10)§r.",
     "info.musee.conso_crit": "\n§fImproves critical hit chance \uEbb7 by 1.5% §7(maximum 10)§r.",
     "info.musee.conso_choice": "\n§fAllows you to choose one of the scrolls.",
-
     "sign.gems.description": "Information",
     "text.musee.strenght": "Strength",
     "text.musee.speed": "Swiftness",
@@ -303,7 +256,6 @@
     "text.musee.cleans": "Cleanse",
     "text.musee.bleed":    "Hemorrhage",
     "text.musee.lighting":    "Storm Strike",
-
     "info.musee.strenght": "\n§fIncreases strength by §a10%§r / §915%§r / §520%§r / §630%§r",
     "info.musee.speed": "\n§fIncreases movement speed by §920%§r / §540%§r",
     "info.musee.haste": "\n§fIncreases attack speed by §a10%§r / §525%§r",
@@ -327,7 +279,6 @@
     "info.musee.cleans": "\n§fCleanses ongoing effects §7(poison, wither and slowness)§r",
     "info.musee.bleed": "\n§f§a5%§r / §910%§r / §515%§r / §620%§r chance to add a stack of §cbleeding§r to the target §7(Works exclusively on slashing weapons)§r",
     "info.musee.lighting":  "\n§f-30% de la vie des mobz",
-
     "sign.malus.description": "Information",
     "text.musee.malus.fart": "Unabashed",
     "text.musee.malus.hyperspeed": "Hyperactive",
@@ -337,7 +288,6 @@
     "text.musee.malus.slowness": "Heavyweight",
     "text.musee.malus.rhume": "Sniffly",
     "text.musee.malus.infection": "Hypochondriac",
-
       "info.musee.fart": "\n Releases a poisonous smoke behind the player",
       "info.musee.hyperspeed": "\n Occasionally greatly increases movement speed",
       "info.musee.vomit": "\n Applies the nausea effect",
@@ -346,7 +296,6 @@
       "info.musee.slowness": "\n The player is slowed",
       "info.musee.rhume": "\n Pushes back and jumps a block when the player sneezes",
       "info.musee.infection": "\n Any damage taken causes an additional damage",
-
     "info.musee.gameplay.money.sign": "§f\uE025 §rGold Coin §f\uE025",
     "info.musee.gameplay.money.text": "Gold coins \uE025 are a currency shared with the team in the game (This money is reset at the beginning of each game)",
     "info.musee.gameplay.ether.sign": "§f\uE026 §rEther §f\uE026",
@@ -359,59 +308,47 @@
     "info.musee.gameplay.chaos.text": "Encounter Adventure Mode maps in a chaotic and endless manner. Face a §brandom boss every 3 map changes§r. §6The difficulty increases§f with each §eportal passage§r and each §eboss defeated§r.",
     "info.musee.gameplay.magicalshop.sign": "Mystical Shop",
     "info.musee.gameplay.magicalshop.text": "Access a shop randomly between two map changes. You can buy different items for your game with §6your gold coins§r \uE025. Successfully completing a §c\"Doom Zone\"§r grants you access to this shop.",
-
     "sign.game_mode.title": "MODE",
     "sign.game_mode.adventure": "Adventure",
     "sign.game_mode.chaos": "Chaos",
     "sign.game_mode.cant_swap": "You cannot change the game mode",
-
     "lobby.prelaunch.click.keep_game": "A game is already in progress",
     "lobby.prelaunch.click.you_are_in_game": "You are considered in a game, please §nreconnect§r",
     "lobby.prelaunch.to_much_weapons.without_soul": "-- Unable to start the game with more than 3 weapons",
     "lobby.prelaunch.to_much_weapons.with_soul": "-- Unable to start the game with more than 4 weapons \n§4§o(Party modifier bonus)§r",
     "lobby.prelaunch.chest.stocked": "> Your weapon chests have been stocked",
     "lobby.prelaunch.souls.stocked": "> Your soul stones have been stocked",
-
     "failed.launch_game.render.sub":"set render distance to 10 chunks or more",
     "failed.launch_game.render.title":"Generation Error",
-
     "lobby.spactate.click.in_game": "A game is already in progress",
     "lobby.spactate.click.out_game": "No game is currently in progress",
     "lobby.spactate.click.player_list": "New player selected",
     "lobby.spactate.sign.no_player1": "No game",
     "lobby.spactate.sign.no_player2": "in progress",
       "":"",
-
     "text.dummy.spawn.stop": "Spawn Stop",
     "text.dummy.spawn.1": "Spawn 1",
     "text.dummy.spawn.2": "Spawn 2",
     "text.dummy.spawn.3": "Spawn 3",
-
     "sign.tp.destination1": "To",
     "sign.tp.destination2": "↓↓↓",
     "sign.tp.bookshelf": "Library",
     "sign.tp.start": "Lobby",
-
     "text.lobby.sign.record_title": "🔶 🔷 Leaderboard 🔷 🔶",
     "sign.lobby.record.warning": "Leaderboard is §4§ouniquely §rcounted in mode ",
     "text.lobby.sign.no_record": "No records yet",
-
     "text.lobby.sign.record_min": " minutes,",
     "text.lobby.sign.record_sec": " seconds and ",
     "text.lobby.sign.record_tick": " ticks",
-
     "text.speedrun.boss.new_record": " > New Record!",
     "text.speedrun.boss.first_time": " > First time entry",
-
     "text.button.play": "PLAY",
     "text.button.back": "BACK",
-
     "text.lobby.start.diff": "Difficulty: ",
     "text.lobby.start.modifier": "World Modifier: ",
     "text.lobby.start.gamemode": "Game Mode: ",
     "text.lobby.start.fire": "Friendly Fire is ",
     "text.lobby.start.speedrun": "Timer is ",
-
     "scoreboard.stats.bonus":"Statistics",
     "death.player":"Dead",
     "game.run.no_modifier": "  None",
@@ -424,19 +361,15 @@
     "game.run.more_hp": "Vitality",
     "game.run.mob_in_box": "Confinement",
     "game.run.low_money":"Dépouillé",
-
     "------- NPC -------":"------- NPC -------",
     "name.npc.soulswalker": "Master of Souls",
     "name.npc.tutomaker": "Disciple of Souls",
-
     "------- TEXT -------":"------- TEXT -------",
     "lobby.text.to_player.death": "You died! Back to the Lobby!",
     "lobby.text.to_player.disconected": "You disconnected from the game! Back to the Lobby!",
     "lobby.text.to_player.reset": "You left the game! Back to the Lobby!",
-
     "lobby.inventory.full.tellraw": "-------------------------\n \u0020 \u0020   INVENTORY FULL!!!\n-------------------------",
     "lobby.inventory.full.title": "INVENTORY FULL!!!",
-
     "tuto.text.story.part1": "§fHello, §bwelcome to SoulsWalker§r!",
     "tuto.text.story.part2": "§fI'm going to ask you to go pick up §aa carrot§r and thus §bfeed Ruru§r.",
     "tuto.text.story.part3": "§fI'm opening the door for you, good luck.",
@@ -447,9 +380,7 @@
     "tuto.text.story.part8": "§fYou have 3 items! \n - §bA wooden sword§r \n - §bA parchment§r, just right-click with it in hand \n - And §ba gem§r that can be equipped in one of these 3 slots in the inventory \uEfa1 \uEfa2 \uEfa3, §cBe careful not to remove it or it will break.§r\n\nReturn to the portals",
     "tuto.text.story.part9": "§fWell done, get the rest of the §aequipment§r.",
     "tuto.text.story.part10": "§fGet ready to start §athe Altar§r, as most of these structures are very dangerous! \n And good luck with the rest.",
-
     "tuto.text.altar.click_on_me": "\uEbb2 Right-click on the Altar",
-
     "game.text.plot112.get_antidote": "found the antidote",
     "game.text.altar.sacrifice.okay_player": "The sacrifice has been accepted",
     "game.text.altar.sacrifice.missing_player": "All §6players §rare not gathered around the altar",
@@ -458,18 +389,14 @@
     "info.text.reward.altar3.won": " §7[§6Maximum Reward§r§7]§a You obtained the maximum altar reward §b+15% for the mystical shop",
     "info.text.reward.altar2_chaos.won": " §7[§9Medium Reward§r§7]§a You obtained the altar reward",
     "info.text.reward.altar3_chaos.won": " §7[§6Maximum Reward§r§7]§a You obtained the maximum altar reward",
-
     "info.text.lootbox.altar1.find": "Your reward is a §2Lootbox§o§8(Lobby)§r of §2§llevel 1§r",
     "info.text.lootbox.altar2.find": "Your reward is a §2Lootbox§o§8(Lobby)§r of §2§llevel 1§r and a §9Lootbox§o§8(Lobby)§r of §9§llevel 2§r",
     "info.text.lootbox.altar3.find": "Your reward is two §9Lootbox§o§8(Lobby)§r of §9§llevel 2§r",
     "info.text.lootbox.altar4.find": "Your reward is a §9Lootbox§o§8(Lobby)§r of §9§llevel 2§r and a §6Lootbox§o§8(Lobby)§r of §6§llevel 3§r",
     "info.text.lootbox.altar5.find": "Your reward is two §6Lootbox§o§8(Lobby)§r of §6§llevel 3§r",
-
-
     "bauble.heal.getmore": "\uEbb1 +1",
     "bauble.heal.cantmore": "§m\uEbb1 §r Full vial",
     "heart.icon": "\uE204",
-
     "game.text.healthshop": "Charge count: ",
     "game.text.money": "Available Gold Coins: ",
     "game.text.healthshop.no_money": "Not enough money",
@@ -478,13 +405,10 @@
     "game.text.healthshop.select": "§fNeed a potion in hand §7(§6Cost 50§f\uE025§7)§r",
     "game.short_text.healthshop":"Charge :",
     "game.short_text.money":"\nCost : 50\uE025",
-
     "bauble_heal.deleted": " > One healing charge has been removed! (Consumed before passing through the portal)",
-
     "text.game_money":"Gold \uE025 : ",
     "text.bauble.click_to_sell": "\uEbb6 Attack to sell",
     "text.bauble.money_won": " sold for ",
-
     "text.bonus.damage": " Damage Scroll",
     "text.bonus.health": " Health Scroll",
     "text.bonus.resi": " Resistance Scroll",
@@ -493,50 +417,37 @@
     "statbook.bonus.resi": "\uEbb5 Resistance Gain",
     "statbook.bonus.damage": "\uEbb6 Damage Gain",
     "statbook.bonus.crit": "\uEbb7 Critical Chance Gain",
-
     "display.money.win": "\uE025",
     "display.ether.win": "\uE026",
-
     "info.text.lootbox.level1.find": "You found a §2Lootbox§o§8(Lobby)§r of §2§lLevel 1",
     "info.text.lootbox.level2.find": "You found a §9Lootbox§o§8(Lobby)§r of §9§lLevel 2",
     "info.text.lootbox.level3.find": "You found a §6Lootbox§o§8(Lobby)§r of §6§lLevel 3",
-
     "text.altar.traque.kill_mob": "You must kill the boss before exiting!",
     "text.altar.traque.return_autel": "Return to the altar",
     "text.altar.traque.no_finish": " > The altar is not finished",
       "text.altar.timer.return_autel":"> Return to the altar <",
-
     "info.text.killed.boss": "You killed §4§lthe boss of the well§r",
     "info.text.lootbox.doom1.find": "Your reward is a §2Lootbox§o§8(Lobby)§r of §2§lLevel 1§r",
     "info.text.lootbox.doom2.find": "Your reward is a §9Lootbox§o§8(Lobby)§r of §9§lLevel 2§r",
     "info.text.lootbox.doom3.find": "Your reward is two §9Lootbox§o§8(Lobby)§r of §9§lLevel 2§r",
     "info.text.lootbox.doom4.find": "Your reward is two §6Lootbox§o§8(Lobby)§r of §6§lLevel 3§r",
     "info.text.lootbox.doom5.find": "Your reward is three §6Lootbox§o§8(Lobby)§r of §6§lLevel 3§r",
-
     "info.text.mystic_shop.free": "§eAnd you have free access to the §3Mystic Shop§r §cwhen leaving the area",
-
     "text.game.arena.kill_boss":"Arena Boss",
-
     "waiting.next.new_game": "New Game...",
     "waiting.next.zone": "Loading...",
     "waiting.shop.zone": "Loading shop",
     "waiting.doom.zone": "Loading well",
-
     "waiting.next.chaos_map": "Loading Chaos",
     "waiting.next.chaos_boss": "Loading Boss",
-
     "info.text.run.finish_1": "You finished the run ",
     "info.text.run.finish_2": " in ",
-
     "game.money.win.end_game": " > You have earned ",
-
     "lobby.text.players_stats.title": " Your game statistics",
     "lobby.text.players_stats.player.game.true": " • Game started > ",
     "lobby.text.players_stats.player.game.false": " • No game has been started",
-
     "lobby.text.players_stats.player.end_game.true": " • Game finished > ",
     "lobby.text.players_stats.player.end_game.false": " • No game has been won",
-
     "lobby.text.players_stats.loot_opening": " • Chests Opened > ",
     "lobby.text.players_stats.loot_opening.false": " • No chests opened ",
     "lobby.text.players_stats.player.bauble.opening": " • Baubles Opened > ",
@@ -547,7 +458,6 @@
     "lobby.text.players_stats.player.use.conso.false": " • No scrolls have been used ",
     "lobby.text.players_stats.player.loot.autel": " • Altar Rewards > ",
     "lobby.text.players_stats.player.loot.autel.false": " • No altar rewards ",
-
     "lobby.text.players_stats.player.weapon.sell": " • Weapons sold for Ethers > ",
     "lobby.text.players_stats.player.weapon.sell.false": " • No weapons sold ",
     "lobby.text.players_stats.player.weapon.soul": " • Weapons recycled for soul stone > ",
@@ -567,10 +477,8 @@
     "lobby.text.players_stats.player.kill.mob": " • Mobs killed : ",
     "lobby.text.players_stats.player.kill.mob.false": " • No mobs killed ",
     "lobby.text.players_stats.player.kill.mob_rare": "Including rare mobs: ",
-
     "lobby.select.orb": "Modifier",
     "lobby.no_modifier": "None",
-
     "boss.arpine": "Arpine",
     "boss.arpine.heart": "Heart of the Forest",
     "boss.gorgone": "Zhöla",
@@ -580,7 +488,6 @@
     "boss.piratlin": "Piglin",
     "boss.soulswalker": "SoulsWalker",
     "boss.unknow": "Undiscovered",
-
     "boss.lore.arpine": " | The Titan of the Forest | ",
     "boss.lore.gorgone": " | the Cursed Gorgon | ",
     "boss.lore.bee": " | Hive Queen | ",
@@ -588,7 +495,6 @@
     "boss.lore.ver": " | the Desert Worm | ",
     "boss.lore.piratlin": " | the Lord of the Seas | ",
     "boss.lore.soulswalker": " | the Soul Keeper | ",
-
     "------- InGame -------":"------- InGame -------",
   "game.tips.0": "§a> TIP §f: Exit the ongoing game with the command: §6/trigger reset\n§f     -----------------------",
     "game.tips.1": "§a> TIP §f: Scrolls can stack up to 10 times on each statistic\n§f     -----------------------",
@@ -611,16 +517,13 @@
     "game.tips.18": "§a> TIP §f: Improve your damage by timing your attacks perfectly\n§f     -----------------------",
     "game.tips.19": "§a> TIP §f: Chain mobs, but remember that charged attacks provide a significant advantage\n§f     -----------------------",
     "game.tips.player_in_game": " §eplayers in game §f:\n  >>> ",
-
     "game.text.vote.nextzone": " vote to proceed to the next zone!",
     "game.text.vote.doomzone": " vote to exit the well!",
     "game.text.vote.mysticshop": " vote to exit the shop!",
     "game.text.vote.cancel": " canceled their vote!",
     "game.mode_chaos.unlocked": " §7[§6Game Master§7] §f: §eCongratulations, you have unlocked Chaos Mode, head to the library!",
     "game.text.click_gate.nope": "Waiting for other players",
-
     "avarice.money": " Additional gold coins looted",
-
     "sign.magical_shop.gold1": "Your Fortune",
     "sign.magical_shop.gold2": "Shared",
     "sign.magical_shop.reset": "Reset shop",
@@ -628,9 +531,7 @@
     "sign.magical_shop.true": "Shop reset",
     "sign.magical_shop.false": "Unable to reset the Shop",
   "sign.magical_shop.no_money": "Not enough §6Gold Coins§f\uE025§r",
-
     "sign.shop.buy":"Buy",
-
     "------- Advancement -------":"------- Advancement -------",
     "adv.text.sw_root.title": "Soulswalker",
     "adv.text.sw_root.lore": "RogueLite Map Ver.1204.42",
@@ -640,10 +541,8 @@
     "adv.text.sw_root3.lore": "RogueLite Map Ver.1204.42",
     "adv.text.sw_root4.title": "Boss",
     "adv.text.sw_root4.lore": "RogueLite Map Ver.1204.42",
-
     "adv.text.map.tuto.title": "Those were the days...",
     "adv.text.map.tuto.lore": "You finished the tutorial (and fed Ruru the sheep with carrots, thanks!)",
-    
     "adv.text.mode_adventure.title": "Adventure Mode",
     "adv.text.mode_adventure.lore": "Classic game mode",
     "adv.text.mode_chaos.title": "Chaos Mode",
@@ -726,7 +625,6 @@
     "adv.text.weapon.transmutation_legendary.lore": "Evolve a weapon to legendary stage",
     "adv.text.weapon.transmutation_myth.title": "Boss Infusion",
     "adv.text.weapon.transmutation_myth.lore": "Evolve a weapon to mythical stage",
-
     "adv.text.explo.any_tent.title": "Louveteau",
     "adv.text.explo.any_tent.lore": "Visit your first tent",
     "adv.text.explo.tent.title": "BoyScout",
@@ -855,8 +753,6 @@
     "adv.text.armor.winter.lore": "Have equipped the Winter set in full",
     "adv.text.armor.rogue.title": "Out of sight, out of mind",
     "adv.text.armor.rogue.lore": "Have equipped the Assassin set in full",
-    
-
     "adv.text.boss.difficulty_1.title": "Easy",
     "adv.text.boss.difficulty_1.lore": "Easy",
     "adv.text.boss.difficulty_2.title": "Normal",
@@ -867,7 +763,6 @@
     "adv.text.boss.difficulty_4.lore": "Heroic",
     "adv.text.boss.difficulty_5.title": "Infernal",
     "adv.text.boss.difficulty_5.lore": "Infernal",
-
       "adv.text.boss.arpine_1.title":"Arpine 1/5",
       "adv.text.boss.arpine_1.lore":"",
       "adv.text.boss.arpine_2.title":"Arpine 2/5",
@@ -878,7 +773,6 @@
       "adv.text.boss.arpine_4.lore":"",
       "adv.text.boss.arpine_5.title":"Arpine 5/5",
       "adv.text.boss.arpine_5.lore":"",
-
       "adv.text.boss.bee_1.title":"Beyla 1/5",
       "adv.text.boss.bee_1.lore":"",
       "adv.text.boss.bee_2.title":"Beyla 2/5",
@@ -889,7 +783,6 @@
       "adv.text.boss.bee_4.lore":"",
       "adv.text.boss.bee_5.title":"Beyla 5/5",
       "adv.text.boss.bee_5.lore":"",
-
       "adv.text.boss.gorgone_1.title":"Zhöla 1/5",
       "adv.text.boss.gorgone_1.lore":"",
       "adv.text.boss.gorgone_2.title":"Zhöla 2/5",
@@ -900,7 +793,6 @@
       "adv.text.boss.gorgone_4.lore":"",
       "adv.text.boss.gorgone_5.title":"Zhöla 5/5",
       "adv.text.boss.gorgone_5.lore":"",
-
       "adv.text.boss.rocklem_1.title":"Verroch 1/5",
       "adv.text.boss.rocklem_1.lore":"",
       "adv.text.boss.rocklem_2.title":"Verroch 2/5",
@@ -911,7 +803,6 @@
       "adv.text.boss.rocklem_4.lore":"",
       "adv.text.boss.rocklem_5.title":"Verroch 5/5",
       "adv.text.boss.rocklem_5.lore":"",
-
       "adv.text.boss.ver_1.title":"Amarok 1/5",
       "adv.text.boss.ver_1.lore":"",
       "adv.text.boss.ver_2.title":"Amarok 2/5",
@@ -922,7 +813,6 @@
       "adv.text.boss.ver_4.lore":"",
       "adv.text.boss.ver_5.title":"Amarok 5/5",
       "adv.text.boss.ver_5.lore":"",
-
       "adv.text.boss.soulswalker_1.title":"SoulsWalker 1/5",
       "adv.text.boss.soulswalker_1.lore":"",
       "adv.text.boss.soulswalker_2.title":"SoulsWalker 2/5",
@@ -933,7 +823,6 @@
       "adv.text.boss.soulswalker_4.lore":"",
       "adv.text.boss.soulswalker_5.title":"SoulsWalker 5/5",
       "adv.text.boss.soulswalker_5.lore":"",
-
       "adv.text.boss.piratlin_1.title":"Groinsalé 1/5",
       "adv.text.boss.piratlin_1.lore":"",
       "adv.text.boss.piratlin_2.title":"Groinsalé 2/5",
@@ -944,17 +833,13 @@
       "adv.text.boss.piratlin_4.lore":"",
       "adv.text.boss.piratlin_5.title":"Groinsalé 5/5",
       "adv.text.boss.piratlin_5.lore":"",
-
     "------- LOOTBOX -------":"------- LOOTBOX -------",
     "lootbox.name.level1": "Rustic Weapon Chest",
     "lootbox.name.level2": "Lucky Weapon Chest",
     "lootbox.name.level3": "Shiny Weapon Chest",
-
     "lobby.weapon.looted.text": " • You found: ",
     "lobby.weapon.looted.legendary": " • Legendary item found! : ",
-
     "lootbox.lore.global": "This chest contains a random weapon",
-
     "bauble.name.quality1": "Mystery Pouch",
     "bauble.lore.quality1": "Contains a mystery item",
     "bauble.name.onlygem": "Gem Pouch",
@@ -971,7 +856,6 @@
     "bauble.lore.epic_armor": "Contains a piece of armor from a random set",
     "bauble.name.only_conso": "Enhancement Pouch",
     "bauble.lore.only_conso": "Contains a consumable item such as a Scroll or the Gem Uncrafter",
-
     "name.conso.crimp_tool.1": "Gem Unsetter [\uEba1]",
     "name.conso.crimp_tool.2": "Gem Unsetter [\uEba2]",
     "name.conso.crimp_tool.3": "Gem Unsetter [\uEba3]",
@@ -981,17 +865,14 @@
     "title.bauble.tool.1": "Slot [Loop]",
     "title.bauble.tool.2": "Slot [Amulet]",
     "title.bauble.tool.3": "Slot [Ring]",
-
     "cd.casting":"Spell casting",
     "sign.plot667.tp_top": "Go Up",
-
     "------- SOULSTONE -------":"------- SOULSTONE -------",
     "item.soul_stone.commun": "Soulstone I",
     "item.soul_stone.uncommun": "Soulstone II",
     "item.soul_stone.rare": "Soulstone III",
     "item.soul_stone.epic": "Soulstone IV",
     "item.soul_stone.legend": "Soulstone V",
-
     "------- WEAPON -------":"------- ARME -------",
     "training.sword": "Training Sword",
     "training.sword.lore": "A sharp and balanced weapon",
@@ -1002,7 +883,6 @@
     "training.bow_quiver.lore": "You can reload it by crouching or by having used all the arrows",
     "item.not.place.name": "Do not try to remove",
     "item.not.place.lore": "or replace it",
-
     "sword.spell.myth_bonus": "\uEbc1 \uEbb6 Enhanced Area Damage",
     "silversword.spell.myth_bonus": "\uEbc1 \uEbb6 Deadly Absorption",
     "longsword.spell.myth_bonus": "\uEbc1 \uEbb7§f\uEbc4§r+20% Critical Hit Chance",
@@ -1016,7 +896,6 @@
     "icehand.spell.myth_bonus": "\uEbc1 \uEbb8 Ice Bomb",
     "heal_staff.spell.myth_bonus": "\uEbc1 \uEbb8 Blessing",
     "summon_staff.spell.myth_bonus": "\uEbc1 \uEbb8 Jaw + Knockback",
-
     "weapon.sword": "Iron Sword",
     "sword.spell.sharpness1": "\uEbb6 Sharpness I",
     "sword.spell.sharpness2": "\uEbb6 Sharpness II",
@@ -1035,7 +914,6 @@
     "sword.spell.life_steal3": "\uEbb6 Life Steal III ⭐",
     "sword.spell.backdash1": "\uEbb2 Backdash I",
     "sword.spell.backdash2": "\uEbb2 Backdash II ⭐",
-
     "weapon.silversword": "Silver Sword",
     "silversword.spell.smite1": "\uEbb6 Smite I",
     "silversword.spell.smite2": "\uEbb6 Smite II",
@@ -1078,7 +956,6 @@
     "silversword.spell.shield5": "\uEbb5 Shield V ⭐",
     "silversword.spell.backdash1": "\uEbb2 Backdash I",
     "silversword.spell.backdash2": "\uEbb2 Backdash II ⭐",
-
     "weapon.longsword": "Longsword",
     "longsword.spell.spin1": "\uEbb2 Spin I",
     "longsword.spell.spin2": "\uEbb2 Spin II",
@@ -1100,7 +977,6 @@
     "longsword.spell.bleedhit3":"\uEbb6 §f\uEbc4§rWound III",
     "longsword.spell.bleedhit4":"\uEbb6 §f\uEbc4§rWound IV",
     "longsword.spell.bleedhit5":"\uEbb6 §f\uEbc4§rWound V ⭐",
-
     "weapon.axe": "Battle Axe",
     "axe.spell.berzerk1": "\uEbb9+\uEbb2 Berzerk I",
     "axe.spell.berzerk2": "\uEbb9+\uEbb2 Berzerk II",
@@ -1116,7 +992,6 @@
     "axe.spell.rage1": "\uEbb7 Rage I",
     "axe.spell.rage2": "\uEbb7 Rage II",
     "axe.spell.rage3": "\uEbb7 Rage III ⭐",
-
     "weapon.dagger": "Dagger",
     "dagger.spell.exec1": "\uEbb6 Execution I",
     "dagger.spell.exec2": "\uEbb6 Execution II",
@@ -1136,7 +1011,6 @@
     "dagger.spell.vamp3": "\uEbb6 Vampirism III ⭐",
     "dagger.spell.invisible1": "\uEbb9 Invisibility ⭐",
     "dagger.spell.shuriken1": "\uEbb2 Shuriken ⭐",
-
     "weapon.masse": "Mace",
     "masse.spell.stun1": "\uEbb6 §f\uEbc4§rStun I",
     "masse.spell.stun2": "\uEbb6 §f\uEbc4§rStun II",
@@ -1171,7 +1045,6 @@
     "masse.spell.par_regen1": "\uEbb5 Regenerating Parry I",
     "masse.spell.par_regen2": "\uEbb5 Regenerating Parry II",
     "masse.spell.par_regen3": "\uEbb5 Regenerating Parry III ⭐",
-
     "weapon.hammer": "Hammer",
     "hammer.spell.stun1": "\uEbb6 Area Shock I",
     "hammer.spell.stun2": "\uEbb6 Area Shock II",
@@ -1191,12 +1064,10 @@
     "hammer.spell.block1": "\uEbb5 Magic Shield I",
     "hammer.spell.block2": "\uEbb5 Magic Shield II",
     "hammer.spell.block3": "\uEbb5 Magic Shield III ⭐",
-
     "weapon.katana": "Katana",
     "lore.katana.light": "○ Light Spell ○",
     "lore.katana.dark": "● Dark Spell ●",
     "lore.katana.swapmode.tuto": "[Press \"F\"] Switch Katana mode",
-
     "katana.spell.light_purif1": "\uEbb7 Purification I",
     "katana.spell.light_purif2": "\uEbb7 Purification II",
     "katana.spell.light_purif3": "\uEbb7 Purification III ⭐",
@@ -1227,7 +1098,6 @@
     "katana.spell.dark_dash1": "\uEbb2 Dark Dash I",
     "katana.spell.dark_dash2": "\uEbb2 Dark Dash II",
     "katana.spell.dark_dash3": "\uEbb2 Dark Dash III ⭐",
-
     "weapon.bow": "Bow",
       "lore.bow.quiver.6": "\uEbb3 Quiver [6]",
       "lore.bow.quiver.7": "\uEbb3 Quiver [7]",
@@ -1299,9 +1169,7 @@
       "bow.spell.flame2": "\uEbb4 Flame Arrow II",
       "bow.spell.flame3": "\uEbb4 Flame Arrow III ⭐",
       "bow.spell.storm_arrow1": "\uEbb4 Storm Arrow ⭐",
-
     "weapon.crossbow": "Crossbow",
-
       "weapon.firehand": "Fire Staff",
       "firehand.spell.ballz1": "\uEbb2 Meteor I",
       "firehand.spell.ballz2": "\uEbb2 Meteor II",
@@ -1320,7 +1188,6 @@
       "firehand.spell.firecone5": "\uEbb2 Fire Cone V ⭐",
       "firehand.spell.firetouch1": "\uEbb6 Flammable ⭐",
       "firehand.spell.sticky1": "\uEbb7 Sticky Bomb ⭐",
-
       "weapon.icehand": "Ice Staff",
       "icehand.spell.iceshard1": "\uEbb2 Ice Shard I",
       "icehand.spell.iceshard2": "\uEbb2 Ice Shard II",
@@ -1343,7 +1210,6 @@
       "icehand.spell.iceblock1": "\uEbb9 Ice Block I",
       "icehand.spell.iceblock2": "\uEbb9 Ice Block II",
       "icehand.spell.iceblock3": "\uEbb9 Ice Block III ⭐",
-
       "weapon.heal_staff": "Healing Staff",
       "heal_staff.spell.healshot1": "\uEbb2 Heal I",
       "heal_staff.spell.healshot2": "\uEbb2 Heal II",
@@ -1360,7 +1226,6 @@
       "heal_staff.spell.healpad3": "\uEbb2 Potion III",
       "heal_staff.spell.healpad4": "\uEbb2 Potion IV",
       "heal_staff.spell.healpad5": "\uEbb2 Potion V ⭐",
-
       "weapon.summon_staff": "Summoning Staff",
       "weapon.summon_staff.sign1": "Summoning",
       "weapon.summon_staff.sign2": "Staff",
@@ -1383,10 +1248,8 @@
       "summon_staff.spell.totem_taunt1": "\uEbb2 Taunting Totem I",
       "summon_staff.spell.totem_taunt2": "\uEbb2 Taunting Totem II",
       "summon_staff.spell.totem_taunt3": "\uEbb2 Taunting Totem III ⭐",
-
     "text.weapon.healstaff.overcharge": "OVERCHARGE !!",
     "text.weapon.firestaff.overcharge": "OVERCHARGE !!",
-
   "---------NAME---------":"---------NAME---------",
     "name.conso.potion.health0": "Empty Potion",
     "name.conso.potion.health1": "Charged Potion\uEbb1 (1)",
@@ -1404,7 +1267,8 @@
     "lore.conso.bonus.crit": "Increases critical hit chance",
     "name.conso.bonus.bonus": "Tome of Knowledge",
     "lore.conso.bonus.bonus": "Allows you to choose the stat to increase",
-
+    "name.conso.bonus.choice": "지식의 서",
+    "lore.conso.bonus.choice": "증가시킬 스탯을 선택할 수 있습니다",
     "----BAUBLE----":"----NAME 1----",
     "name.bauble.text1.1": "Shiny ",
     "name.bauble.text1.2": "Fortuneteller's ",
@@ -1426,7 +1290,6 @@
     "name.bauble.text1.18": "Ostentatious ",
     "name.bauble.text1.19": "Unknown ",
     "name.bauble.text1.20": "Rainbow ",
-    
     "----BAUBLE----":"----NAME 2----",
     "name.bauble.text2.1": "of Heart Gem",
     "name.bauble.text2.2": "Protective Gem",
@@ -1448,9 +1311,7 @@
     "name.bauble.text2.18": "Dark Gem",
     "name.bauble.text2.19": "Sparkling Gem",
     "name.bauble.text2.20": "Radiant Gem",
-
   "----BAUBLE----":"----EFFECT----",
-
     "lore.bauble.effect.slot1.strenght1": "§f\uEfa1§r\uEbb6 Strength I",
     "lore.bauble.effect.slot1.strenght2": "§f\uEfa1§r\uEbb6 Strength II",
     "lore.bauble.effect.slot1.strenght3": "§f\uEfa1§r\uEbb6 Strength III",
@@ -1511,7 +1372,6 @@
     "lore.bauble.effect.slot1.bleed3":"§f\uEfa1§r\uEbc8 Hemorrhage III",
     "lore.bauble.effect.slot1.bleed4":"§f\uEfa1§r\uEbc8 Hemorrhage IV",
     "lore.bauble.effect.slot1.lighting4":"§f\uEfa1§r\uEbb6 Storm Strike",
-
     "lore.bauble.effect.slot2.strenght1": "§f\uEfa2§r\uEbb6 Strength I",
     "lore.bauble.effect.slot2.strenght2": "§f\uEfa2§r\uEbb6 Strength II",
     "lore.bauble.effect.slot2.strenght3": "§f\uEfa2§r\uEbb6 Strength III",
@@ -1572,7 +1432,6 @@
     "lore.bauble.effect.slot2.bleed3":"§f\uEfa2§r\uEbc8 Hemorrhage III",
     "lore.bauble.effect.slot2.bleed4":"§f\uEfa2§r\uEbc8 Hemorrhage IV",
     "lore.bauble.effect.slot2.lighting4":"§f\uEfa2§r\uEbb6 Storm Strike",
-
     "lore.bauble.effect.slot3.strenght1": "§f\uEfa3§r\uEbb6 Strength I",
     "lore.bauble.effect.slot3.strenght2": "§f\uEfa3§r\uEbb6 Strength II",
     "lore.bauble.effect.slot3.strenght3": "§f\uEfa3§r\uEbb6 Strength III",
@@ -1633,11 +1492,9 @@
     "lore.bauble.effect.slot3.bleed3":"§f\uEfa3§r\uEbc8 Hemorrhage III",
     "lore.bauble.effect.slot3.bleed4":"§f\uEfa3§r\uEbc8 Hemorrhage IV",
     "lore.bauble.effect.slot3.lighting4":"§f\uEfa3§r\uEbb6 Storm Strike",
-
   "lore.bauble.effect.slot1.nothing": "§f\uEfa1§r\uEbb0 No effect",
   "lore.bauble.effect.slot2.nothing": "§f\uEfa2§r\uEbb0 No effect",
   "lore.bauble.effect.slot3.nothing": "§f\uEfa3§r\uEbb0 No effect",
-
   "lore.bauble.effect.malus.fart": " ⨉ \uE213 Unpleasant",
   "lore.bauble.effect.malus.hyperspeed": " ⨉ \uE212 Hyperactive",
   "lore.bauble.effect.malus.vomit": " ⨉ \uE217 Nauseous",
@@ -1646,14 +1503,11 @@
   "lore.bauble.effect.malus.slowness": " ⨉ \uE214 Heavy",
   "lore.bauble.effect.malus.rhume": " ⨉ \uE211 Sniffling",
   "lore.bauble.effect.malus.infection": " ⨉ \uE215 Hypochondriac",
-
   "---------BAUBLE---------":"---------ARMOR---------",
-
   "armor.name.head.traveler":"Traveler's Helmet",
   "armor.name.chest.traveler":"Traveler's Chestplate",
   "armor.name.legs.traveler":"Traveler's Leggings",
   "armor.name.feet.traveler":"Traveler's Boots",
-
   "armor.set.dragon":"Armor",
   "armor.dragon":"Draconic",
   "armor.set.winter":"Outfit",
@@ -1666,7 +1520,6 @@
   "armor.berzerk":"Gladiator",
   "armor.set.valkyrie":"Armor of the",
   "armor.valkyrie":"Valkyrie",
-
   "armor.name.head.dragon":"Dragon's Helmet",
   "armor.name.chest.dragon":"Dragon's Breastplate",
   "armor.name.legs.dragon":"Dragon's Leggings",
@@ -1691,24 +1544,18 @@
   "armor.name.chest.rogue":"Assassin's Vest",
   "armor.name.legs.rogue":"Assassin's Pants",
   "armor.name.feet.rogue":"Assassin's Boots",
-
   "armor.lore.resi.1":"§f\uE101 >§r ",
   "armor.lore.resi.2":"§f\uE102 >§r ",
   "armor.lore.resi.3":"§f\uE103 >§r ",
   "armor.lore.resi.4":"§f\uE104 >§r ",
   "armor.lore.resi.5":"§f\uE105 >§r ",
   "armor.lore.resi.6":"§f\uE106 >§r ",
-
   "armor.lore.health.1":"§f\uE201 >§r ",
   "armor.lore.health.2":"§f\uE202 >§r ",
   "armor.lore.health.3":"§f\uE203 >§r ",
   "armor.lore.health.4":"§f\uE204 >§r ",
-
   "armor.lore.damage":"§f\uEbb6 >§r ",
-
-
   "armor.lore.space.enchant":" ▷ Enchantment",
-
   "armor.lore.enchant.protection1":"Protection I",
   "armor.lore.enchant.protection2":"Protection II",
   "armor.lore.enchant.protection3":"Protection III",
@@ -1724,18 +1571,14 @@
   "armor.lore.enchant.thorns3":"Thorns III",
   "armor.lore.enchant.thorns4":"Thorns IV",
   "armor.lore.enchant.thorns5":"Thorns V",
-
   "armor.lore.enchant.noenchant":"",
-
   "armor.lore.space.set":" ▷ Set ",
-
   "armor.lore.set.dragon":"Dragon Scale",
   "armor.lore.set.berzerk":"Gladiator's Armor",
   "armor.lore.set.mage":"Mage's Ensemble",
   "armor.lore.set.valkyrie":"Valkyrie's Ensemble",
   "armor.lore.set.winter": "Snowstorm",
   "armor.lore.set.rogue": "Stealthy Blade",
-
   "armor.lore.bonus1.dragon":" [+]\uEbb7 Fire Immunity",
   "armor.lore.bonus2.dragon":" [+]\uEbb6 33% Flaming Touch",
   "armor.lore.bonus1.berzerk":" [+]\uEbb7 Rage ≤3❤",
@@ -1746,16 +1589,13 @@
   "armor.lore.bonus2.winter":" [+]\uEbb7 Resists freezing",
   "armor.lore.bonus1.rogue":" [+]\uEbb7 Increases attack speed and critical chance by 20%",
   "armor.lore.bonus2.rogue":" [+]\uEbb1 Applies a strength effect",
-
   "armor.lore.malus1.dragon":" [-]\uEbb6 Aquatic Ineptitude",
   "armor.lore.malus1.berzerk":" [-]\uEbb7 Weak Arm >3❤",
   "armor.lore.malus1.mage":" [-]\uEbb7 -35% Max HP",
   "armor.lore.malus1.valkyrie":" [-]\uEbb7 No malus",
   "armor.lore.malus1.winter":" [-]\uEbb7 Reduces movement speed by 10%",
   "armor.lore.malus1.rogue":" [-]\uEbb7 Reduces damage by 20%",
-
   "------- RARE LORE -------":"------- RARE LORE -------",
-    
   "lore.space.1":"▁▁▁▁▁▁▁▁▁▁▁▁▁▁",
   "lore.commun":" ▷ Quality - ★☆☆☆☆",
   "lore.uncommun":" ▷ Quality - ★★☆☆☆",
@@ -1763,19 +1603,12 @@
   "lore.epic":" ▷ Quality - ★★★★☆",
   "lore.legend":" ▷ Quality - ★★★★★",
   "lore.myth":" ▷ Quality §b★§3★§b★§3★§b★§3★",
-
   "lore.prov.loot":"Origin: Loot Box",
   "lore.prov.transfo":"Origin: Transmutation",
     "lore.prov.mytique":"Origin: Mythic Creation",
   "lore.prov.reforged1":"Origin: Reforged",
   "lore.prov.reforged2":"Origin: Reforged",
   "lore.prov.reforged3":"Origin: Reforged",
-    
-    
-    
-    
-    
-    
   "sign.difficulty": "Difficulty",
   "sign.leaderboard": "LEADERBOARD",
   "sign.puits.description": "Information",
@@ -1788,9 +1621,7 @@
   "sign.time.enable": "Visible",
   "sign.time.disable": "Hidden",
   "sign.next": "NEXT",
-  "sign.prev": "PREV",
-    
-    
+  "sign.prev": "PREV",    
   "arpine.weapon.en":"Arpine's ",
   "rocklem.weapon.en":"Verroch's ",
   "ver.weapon.en":"Amarok's ",
@@ -1798,7 +1629,6 @@
   "bee.weapon.en":"Beyla's ",
   "soulswalker.weapon.en":"SoulsWalker's ",
   "piratlin.weapon.en":"Groinsalé's ",
-
   "arpine.weapon.fr":"",
   "rocklem.weapon.fr":"",
   "ver.weapon.fr":"",
@@ -1806,23 +1636,14 @@
   "bee.weapon.fr":"",
   "soulswalker.weapon.fr":"",
   "piratlin.weapon.fr":"",
-
   "lobby.reforge.already_skined": " You already own this skin for this weapon",
   "lobby.reforge.not_myth": " The quality of your weapon is not mythical",
   "lobby.reforge.not_weapon": " You do not have a weapon equipped",
   "lobby.reforge.not_money":" You don't have enough Ether §f\uE026§r",
   "lobby.reforge.cost":" Ether Cost \uE026 : 1500 ",
-    
-    
-
-
   "realtime":   "Clock : ",
-
   "container.crafting": "",
   "No Resource Pack":   "",
   "! Warning !":    "",
-
-
   "------- END -------":"------- END -------"
-
 }
