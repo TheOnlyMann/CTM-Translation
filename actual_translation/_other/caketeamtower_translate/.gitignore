@@ -1,0 +1,17 @@
+# Original maps, resource packs, generated reports and local builds
+*.zip
+/work/
+/_old/work/
+/_old/can_it_2/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+
+# Local editor files
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
