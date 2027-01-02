@@ -1,0 +1,2988 @@
+{
+  "datapack": "C:\\Users\\USER\\Documents\\GitHub\\Stranded-1.20.4-Translation\\actual_translation\\_other\\_western\\mcp2_translate\\Minecraft Party 2",
+  "digest": "c2a0b1f14b744abddb5353af62e01a9ac2e5e3a7f4889c7ca1679e97aafabd59",
+  "terms": {
+    "Ztar Seller": "가짜스타 판매원",
+    "Star Seller": "스타 판매원",
+    "Imposter Star Seller": "스타 판매원 사칭꾼"
+  },
+  "summary": {
+    "keys": 11216,
+    "sites": 33291,
+    "arrays": 1835,
+    "input_entries": {
+      "ko_kr_key": 1039,
+      "ko_kr_oth": 5213,
+      "ko_kr_2part": 98,
+      "en_us_2part": 98
+    },
+    "input_changes": {
+      "ko_kr_key": 25,
+      "ko_kr_oth": 77,
+      "ko_kr_2part": 7,
+      "en_us_2part": 7
+    },
+    "keys_changed_before_josa": 237,
+    "josa": 1742,
+    "preserved_2part": 98,
+    "keys_without_direct_calls_among_changes": 24
+  },
+  "checks": [
+    "전체 키 및 기존 한국어 자리표시자별 개수, 서식 코드, 전용 글꼴 문자, 개행 보존. 어순에 따라 번호가 있는 자리표시자는 위치가 달라질 수 있습니다.",
+    "update.build 재계산 결과가 입력 표 및 조립본과 일치합니다.",
+    "pack_qa 검사에서 교정 전후 오류와 검토 대상의 키 및 종류가 같습니다. 기존 형식 차이 477건, 빈값 9건, 검토 337건이 있습니다. 원문 mcp.candy_cannon_description.2의 불완전한 자리표시자는 기존 번역을 유지했습니다."
+  ],
+  "notes": [
+    "with와 인접 구성 요소를 정적으로 대조했습니다. 예시의 #은 동적 값입니다. 게임 내 화면은 확인하지 않았습니다. sites가 빈 항목은 공유 번역이나 원문 용어를 기준으로 수정했습니다.",
+    "원문이 Star Seller인 위장 이름은 스타 판매원입니다. Imposter Star Seller임을 밝히는 설명과 대사에서 사칭꾼으로 구분합니다.",
+    "보스바 및 가격표 정렬 공백과 데이터팩에 직접 적힌 공백은 유지했습니다. mcp.cuckoo_clock_description.3의 콜론 뒤 공백은 원본의 text 인수입니다."
+  ],
+  "samples": {
+    "mcp.dusty_dunes_description.1": {
+      "before": "먼지투성이 모래언덕 보드> 이 보드에는 밤과 낮이라는 두 단계가 있습니다. 플레이어가 자홍색 시계 칸에 도착하거나 보드의 끝에 도달하면 낮/밤이 바뀔 수 있습니다.\n\n스타 획득>  스타 판매원은(는) 낮 동안 20 코인(으)로 스타 을(를) 판매합니다. 하지만 조심하세요! 밤에는 가짜스타 판매원 이(가) 스타 판매원의 자리를 대신하며, 지나칠 때 스타 하나(스타가 없다면 20 코인)를 파괴합니다. 유령 모드를 사용하면 불이익 없이 가짜스타 판매원을 지나칠 수 있습니다.\n\n자홍색 칸>  미니 시계탑 옆 칸에 도착하면 낮/밤 단계가 바뀝니다. TNT 옆 칸에 도착하면 시작 지점으로 날아가게 됩니다.\n\n도전 과제> 보드에는 도전할 수 있는 사원이 두 개 있으며, 완료 시 15 코인, 피해를 전혀 입지 않고 완료 시 20 코인을(를) 보상으로 줍니다. 각 사원에는 무작위로 생성되는 스테이지가 3개씩 있습니다.\n\n보드 전용 스타> 이 보드의 보너스 스타는 툼 레이더 스타입니다. 사원 스테이지를 가장 많이 완료한 플레이어에게 수여됩니다.",
+      "final": "먼지투성이 모래언덕 보드> 이 보드에는 밤과 낮이라는 두 단계가 있습니다. 플레이어가 자홍색 시계 칸에 도착하거나 보드의 끝에 도달하면 낮/밤이 바뀔 수 있습니다.\n\n스타 획득> 스타 판매원은 낮 동안 20 코인으로 스타를 판매합니다. 하지만 조심하세요! 밤에는 가짜스타 판매원이 스타 판매원의 자리를 대신하며, 지나칠 때 스타 하나(스타가 없다면 20 코인)를 파괴합니다. 유령 모드를 사용하면 불이익 없이 가짜스타 판매원을 지나칠 수 있습니다.\n\n자홍색 칸> 미니 시계탑 옆 칸에 도착하면 낮/밤 단계가 바뀝니다. TNT 옆 칸에 도착하면 시작 지점으로 날아가게 됩니다.\n\n도전 과제> 보드에는 도전할 수 있는 사원이 두 개 있으며, 완료 시 15 코인, 피해를 전혀 입지 않고 완료 시 20 코인을 보상으로 줍니다. 각 사원에는 무작위로 생성되는 스테이지가 3개씩 있습니다.\n\n보드 전용 스타> 이 보드의 보너스 스타는 툼 레이더 스타입니다. 사원 스테이지를 가장 많이 완료한 플레이어에게 수여됩니다."
+    },
+    "mcp.aa_magenta_event.17": {
+      "before": "가짜 스타 상인> 진짜 스타 판매원의 위치가 이동하고 가짜 스타 상인이(가) 생성되었습니다! 가짜 스타 상인은(는) 원본과 똑같이 생겼지만 스타을(를) 판매하지 않습니다. 진짜 스타 판매원에서 스타을(를) 구매하면 사라집니다. 참고: '스타에게 워프'는 진짜 여부와 관계없이 가장 가까운 스타 판매원에게 텔레포트합니다.",
+      "final": "스타 판매원 사칭꾼> 진짜 스타 판매원의 위치가 이동하고 스타 판매원 사칭꾼이 생성되었습니다! 스타 판매원 사칭꾼은 원본과 똑같이 생겼지만 스타를 판매하지 않습니다. 진짜 스타 판매원에게서 스타를 구매하면 사라집니다. 참고: '스타에게 워프'는 진짜 여부와 관계없이 가장 가까운 스타 판매원에게 텔레포트합니다."
+    },
+    "mcp.put_on_player_hats.133": {
+      "before": "상대의 스타 결투에서을(를) 얻기 위해 코인 30개 을(를) 걸 수 있습니다",
+      "final": "결투에서 상대의 스타를 얻기 위해 코인 30개를 걸 수 있습니다"
+    },
+    "mcp.port_town_cutscene.5": {
+      "before": "\n등대> 등대를 지나갈 때, 보드 위의 한 지점을 골라 폭발물을 발사할 수 있습니다. 폭발물은 주변의 적으로부터 코인을(를) 훔칩니다. 말이 가까이 있을수록 더 많은  코인 을(를) 훔치게 됩니다.",
+      "final": "\n등대> 등대를 지나갈 때, 보드 위의 한 지점을 골라 폭발물을 발사할 수 있습니다. 폭발물은 주변의 적으로부터 코인을 훔칩니다. 말이 가까이 있을수록 더 많은 코인을 훔치게 됩니다."
+    },
+    "mcp.fort_suits_spirit_room_tick.2": {
+      "before": "#이(가) 소매치기을(를) 위해 2 을(를) 사용했습니다",
+      "final": "#이(가) 소매치기를 획득했습니다 (2 사용)"
+    }
+  },
+  "changes": [
+    {
+      "key": "mcp.10_Coins",
+      "source": "ko_kr_oth.json:870",
+      "en": " 10 Coins",
+      "before": " 10 코인",
+      "after": "10 코인",
+      "final": "10 코인",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/lush_crater_challenge_setup.mcfunction:14",
+        "data/mcp/function/zen_garden_mastermind_rules.mcfunction:1"
+      ]
+    },
+    {
+      "key": "mcp.ArcaneAtollStarSchmooverDescription",
+      "source": "ko_kr_oth.json:388",
+      "en": "Moves both the Star Seller and the Imposter Star Seller to new random locations.",
+      "before": "스타 판매원과 가짜 스타 판매원을 모두 새로운 무작위 위치로 이동시킵니다.",
+      "after": "스타 판매원과 스타 판매원 사칭꾼을 모두 새로운 무작위 위치로 이동시킵니다.",
+      "final": "스타 판매원과 스타 판매원 사칭꾼을 모두 새로운 무작위 위치로 이동시킵니다.",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/give_items.mcfunction:201",
+        "data/mcp/function/give_items.mcfunction:250",
+        "data/mcp/function/give_items.mcfunction:353",
+        "data/mcp/function/give_items.mcfunction:456",
+        "data/mcp/function/give_items.mcfunction:559",
+        "data/mcp/function/turn_player_items_tellraw.mcfunction:268",
+        "data/mcp/function/turn_player_items_tellraw.mcfunction:269",
+        "data/mcp/function/turn_player_items_tellraw.mcfunction:270",
+        "data/mcp/function/turn_player_items_tellraw.mcfunction:271",
+        "data/mcp/function/turn_player_items_tellraw.mcfunction:272"
+      ]
+    },
+    {
+      "key": "mcp.CoinsFrom_",
+      "source": "ko_kr_oth.json:4706",
+      "en": "\n\nCoins From: ",
+      "before": "\n\n획득한 코인: ",
+      "after": "\n\n획득한 코인:",
+      "final": "\n\n획득한 코인:",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/give_game_stats.mcfunction:1520"
+      ]
+    },
+    {
+      "key": "mcp.ImposterStarSeller",
+      "source": "ko_kr_key.json:72",
+      "en": "Imposter Star Seller",
+      "before": "가짜 스타 상인",
+      "after": "스타 판매원 사칭꾼",
+      "final": "스타 판매원 사칭꾼",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/approach_wizard_hut.mcfunction:61"
+      ]
+    },
+    {
+      "key": "mcp.ImposterStarSellerTradeLore",
+      "source": "ko_kr_oth.json:3959",
+      "en": "This is the Imposter Star Seller. It cannot be traded with.",
+      "before": "가짜 스타 판매원입니다. 거래할 수 없습니다.",
+      "after": "스타 판매원 사칭꾼입니다. 거래할 수 없습니다.",
+      "final": "스타 판매원 사칭꾼입니다. 거래할 수 없습니다.",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/update_star_seller_trades.mcfunction:3"
+      ]
+    },
+    {
+      "key": "mcp.ImposterStarSeller_",
+      "source": "ko_kr_key.json:68",
+      "en": "Imposter Star Seller>",
+      "before": "가짜 스타 상인>",
+      "after": "스타 판매원 사칭꾼>",
+      "final": "스타 판매원 사칭꾼>",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/approach_wizard_hut.mcfunction:112",
+        "data/mcp/function/approach_wizard_hut.mcfunction:78",
+        "data/mcp/function/approach_wizard_hut.mcfunction:95"
+      ]
+    },
+    {
+      "key": "mcp.PowerupRespawn",
+      "source": "ko_kr_oth.json:566",
+      "en": "PowerUp Respawn: ",
+      "before": "파워업 리스폰: ",
+      "after": "파워업 리스폰",
+      "final": "파워업 리스폰",
+      "reason": "단독 제목과 콜론을 따로 붙이는 호출 모두에 맞춤",
+      "sites": [
+        "data/mcp/function/pac_cube.mcfunction:55",
+        "data/mcp/function/pac_cube_tick.mcfunction:158"
+      ]
+    },
+    {
+      "key": "mcp.SingleUserZtarSeller",
+      "source": "ko_kr_oth.json:609",
+      "en": "Single Use Ztar Seller",
+      "before": "1회용 가짜스타 판매자",
+      "after": "1회용 가짜스타 판매원",
+      "final": "1회용 가짜스타 판매원",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cutscene.mcfunction:8",
+        "data/mcp/function/dusty_dunes_pass_spot.mcfunction:15",
+        "data/mcp/function/summon_single_use_star_seller.mcfunction:3"
+      ]
+    },
+    {
+      "key": "mcp.StarShards_",
+      "source": "ko_kr_oth.json:759",
+      "en": "Star Shards ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:225",
+        "data/mcp/function/put_on_player_hats.mcfunction:226",
+        "data/mcp/function/put_on_player_hats.mcfunction:227",
+        "data/mcp/function/put_on_player_hats.mcfunction:229",
+        "data/mcp/function/put_on_player_hats.mcfunction:230",
+        "data/mcp/function/put_on_player_hats.mcfunction:231"
+      ]
+    },
+    {
+      "key": "mcp.Star_",
+      "source": "ko_kr_oth.json:466",
+      "en": "Star ",
+      "before": "스타 ",
+      "after": "스타",
+      "final": "스타",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/dusty_dunes_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.Star_Seller",
+      "source": "ko_kr_oth.json:561",
+      "en": "Star     Seller",
+      "before": "스타     판매원",
+      "after": "스타 판매원",
+      "final": "스타 판매원",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/aa_magenta_event.mcfunction:262",
+        "data/mcp/function/summon_board_entities.mcfunction:63"
+      ]
+    },
+    {
+      "key": "mcp.Ztar_Seller",
+      "source": "ko_kr_oth.json:608",
+      "en": "Ztar     Seller",
+      "before": "가짜스타 판매자",
+      "after": "가짜스타 판매원",
+      "final": "가짜스타 판매원",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/summon_dusty_dunes_entities.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp._Drop_",
+      "source": "ko_kr_oth.json:616",
+      "en": " (Drop)",
+      "before": " (버리기)",
+      "after": "(버리기)",
+      "final": "(버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/board_tick.mcfunction:56"
+      ]
+    },
+    {
+      "key": "mcp.aa_brush_tick.1.2",
+      "source": "ko_kr_oth.json:1119",
+      "en": " 1-15 coins ",
+      "before": " 코인 1~15개 ",
+      "after": " 코인 1~15개",
+      "final": " 코인 1~15개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/aa_brush_tick.mcfunction:1"
+      ]
+    },
+    {
+      "key": "mcp.aa_magenta_event.17",
+      "source": "ko_kr_oth.json:1141",
+      "en": "%1$s The main %2$s has moved and an %3$s has spawned! The %4$s looks like the original but doesn't sell a %5$s. It will go away once a %6$s is bought from the main %7$s.%8$s",
+      "before": "%1$s 진짜 %2$s의 위치가 이동하고 %3$s이(가) 생성되었습니다! %4$s은(는) 원본과 똑같이 생겼지만 %5$s을(를) 판매하지 않습니다. 진짜 %7$s에서 %6$s을(를) 구매하면 사라집니다.%8$s",
+      "after": "%1$s 진짜 %2$s의 위치가 이동하고 %3$s이(가) 생성되었습니다! %4$s은(는) 원본과 똑같이 생겼지만 %5$s을(를) 판매하지 않습니다. 진짜 %7$s에게서 %6$s을(를) 구매하면 사라집니다.%8$s",
+      "final": "%1$s 진짜 %2$s의 위치가 이동하고 %3$s이 생성되었습니다! %4$s은 원본과 똑같이 생겼지만 %5$s를 판매하지 않습니다. 진짜 %7$s에게서 %6$s를 구매하면 사라집니다.%8$s",
+      "reason": "스타 판매원과 사칭꾼을 구분하는 안내에서 인물에 맞는 조사 사용",
+      "sites": [
+        "data/mcp/function/aa_magenta_event.mcfunction:258"
+      ]
+    },
+    {
+      "key": "mcp.aa_magenta_event.17.1",
+      "source": "ko_kr_key.json:68",
+      "en": "Imposter Star Seller>",
+      "before": "가짜 스타 상인>",
+      "after": "스타 판매원 사칭꾼>",
+      "final": "스타 판매원 사칭꾼>",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/aa_magenta_event.mcfunction:258"
+      ]
+    },
+    {
+      "key": "mcp.aa_magenta_event.17.3",
+      "source": "ko_kr_key.json:72",
+      "en": "Imposter Star Seller",
+      "before": "가짜 스타 상인",
+      "after": "스타 판매원 사칭꾼",
+      "final": "스타 판매원 사칭꾼",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/aa_magenta_event.mcfunction:258"
+      ]
+    },
+    {
+      "key": "mcp.aa_magenta_event.17.4",
+      "source": "ko_kr_key.json:72",
+      "en": "Imposter Star Seller",
+      "before": "가짜 스타 상인",
+      "after": "스타 판매원 사칭꾼",
+      "final": "스타 판매원 사칭꾼",
+      "reason": "Imposter Star Seller와 Ztar Seller 구분",
+      "sites": [
+        "data/mcp/function/aa_magenta_event.mcfunction:258"
+      ]
+    },
+    {
+      "key": "mcp.aa_map_troll_tick.3",
+      "source": "ko_kr_oth.json:1156",
+      "en": "Right click the troll to continue \nor \nDrop your %1$s to pay the fee",
+      "before": "계속하려면 트롤을 우클릭하세요 \n또는 \n%1$s을(를) 버려 통행료를 내세요",
+      "after": "계속하려면 트롤을 우클릭하세요\n또는\n%1$s을(를) 버려 통행료를 내세요",
+      "final": "계속하려면 트롤을 우클릭하세요\n또는\n%1$s을 버려 통행료를 내세요",
+      "reason": "줄 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/aa_map_troll_tick.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.award_racing_star.generic.solo",
+      "source": "ko_kr_oth.json:603",
+      "en": " is awarded to the first player to complete the most laps on the board. A player is considered to have completed a lap each time they cross the start of the board.",
+      "before": " 은(는) 보드에서 가장 많은 바퀴를 가장 먼저 완주한 플레이어에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "after": "은(는) 보드에서 가장 많은 바퀴를 가장 먼저 완주한 플레이어에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "final": "는 보드에서 가장 많은 바퀴를 가장 먼저 완주한 플레이어에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "reason": "분리된 조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/award_racing_star.mcfunction:10"
+      ]
+    },
+    {
+      "key": "mcp.award_racing_star.generic.team",
+      "source": "ko_kr_oth.json:604",
+      "en": " is awarded to the first team to complete the most laps on the board. A player is considered to have completed a lap each time they cross the start of the board.",
+      "before": " 은(는) 보드에서 가장 많은 바퀴를 가장 먼저 완주한 팀에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "after": "은(는) 보드에서 가장 많은 바퀴를 가장 먼저 완주한 팀에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "final": "는 보드에서 가장 많은 바퀴를 가장 먼저 완주한 팀에게 수여됩니다. 플레이어가 보드의 시작 지점을 통과할 때마다 1바퀴를 완주한 것으로 인정됩니다.",
+      "reason": "분리된 조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/award_racing_star.mcfunction:15"
+      ]
+    },
+    {
+      "key": "mcp.board_explanation.18",
+      "source": "ko_kr_oth.json:1464",
+      "en": "Zen Garden board created by: %1$s%2$s%3$s, %4$s, and%5$s.",
+      "before": "젠 가든 보드 건축: %1$s%2$s%3$s, %4$s 및 %5$s.",
+      "after": "젠 가든 보드 건축: %1$s%2$s%3$s, %4$s 및%5$s.",
+      "final": "젠 가든 보드 건축: %1$s%2$s%3$s, %4$s 및%5$s.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/board_explanation.mcfunction:24"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.3",
+      "source": "ko_kr_key.json:301",
+      "en": "%1$s forged %2$s%3$s using the %4$s equipment!",
+      "before": "%1$s이(가) %4$s 장비를 사용하여 %2$s%3$s을(를) 제작했습니다!",
+      "after": "%1$s이(가) %4$s 장비를 사용하여 %2$s %3$s을(를) 제작했습니다!",
+      "final": "%1$s이(가) %4$s 장비를 사용하여 %2$s %3$s을 제작했습니다!",
+      "reason": "스타 조각 개수 표시에서만 띄어쓰기 유지",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:80"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.3.1",
+      "source": "ko_kr_oth.json:1540",
+      "en": " Star Shard",
+      "before": " 스타 조각",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "풀 세트 효과 제목 다음에 공백이 겹치지 않도록 조정",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:80"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.4",
+      "source": "ko_kr_key.json:301",
+      "en": "%1$s forged %2$s%3$s using the %4$s equipment!",
+      "before": "%1$s이(가) %4$s 장비를 사용하여 %2$s%3$s을(를) 제작했습니다!",
+      "after": "%1$s이(가) %4$s 장비를 사용하여 %2$s %3$s을(를) 제작했습니다!",
+      "final": "%1$s이(가) %4$s 장비를 사용하여 %2$s %3$s을 제작했습니다!",
+      "reason": "스타 조각 개수 표시에서만 띄어쓰기 유지",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:81"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.4.1",
+      "source": "ko_kr_oth.json:1541",
+      "en": " Star Shards",
+      "before": " 스타 조각",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "풀 세트 효과 제목 다음에 공백이 겹치지 않도록 조정",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:81",
+        "data/mcp/function/close_equipment.mcfunction:111",
+        "data/mcp/function/equipment_description.mcfunction:5",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949",
+        "data/mcp/function/new_equipment.mcfunction:123",
+        "data/mcp/function/new_equipment.mcfunction:124",
+        "data/mcp/function/new_equipment.mcfunction:125",
+        "data/mcp/function/put_on_player_hats.mcfunction:221",
+        "data/mcp/function/put_on_player_hats.mcfunction:222",
+        "data/mcp/function/put_on_player_hats.mcfunction:223",
+        "data/mcp/function/put_on_player_hats.mcfunction:225",
+        "data/mcp/function/put_on_player_hats.mcfunction:226",
+        "data/mcp/function/put_on_player_hats.mcfunction:227",
+        "data/mcp/function/put_on_player_hats.mcfunction:229",
+        "data/mcp/function/put_on_player_hats.mcfunction:230",
+        "data/mcp/function/put_on_player_hats.mcfunction:231"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.5.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:84",
+        "data/mcp/function/buy_star.mcfunction:85",
+        "data/mcp/function/buy_star.mcfunction:90",
+        "data/mcp/function/buy_star.mcfunction:95",
+        "data/mcp/function/convert_star_shards.mcfunction:3",
+        "data/mcp/function/lush_crater_end_turn.mcfunction:15"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.6.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:89"
+      ]
+    },
+    {
+      "key": "mcp.buy_star.7.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/buy_star.mcfunction:94"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.10.2.hover.1",
+      "source": "ko_kr_key.json:368",
+      "en": "+10% ",
+      "before": "+10% ",
+      "after": "+10%",
+      "final": "+10%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:74"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.12.2.hover",
+      "source": "ko_kr_key.json:361",
+      "en": "%1$s%2$sper star transaction %3$s%4$s%5$s%6$s%7$s%8$s",
+      "before": "스타 거래당 %1$s%2$s %3$s%4$s%5$s%6$s%7$s%8$s",
+      "after": "스타 거래당 %1$s%2$s%3$s%4$s%5$s%6$s%7$s%8$s",
+      "final": "스타 거래당 %1$s%2$s%3$s%4$s%5$s%6$s%7$s%8$s",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:76"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.12.2.hover.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:76"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.16.2.hover.1",
+      "source": "ko_kr_key.json:372",
+      "en": "+7% ",
+      "before": "+7% ",
+      "after": "+7%",
+      "final": "+7%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:81"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.18.2.hover.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:83"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.22.2.hover.2",
+      "source": "ko_kr_key.json:376",
+      "en": "+20% ",
+      "before": "+20% ",
+      "after": "+20%",
+      "final": "+20%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:109"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.24.2.hover.2",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.close_equipment.25.2.hover",
+      "source": "ko_kr_oth.json:1683",
+      "en": "%1$s Can recall your warp (drop armor again)",
+      "before": "%1$s 워프를 취소할 수 있습니다 (갑옷 다시 버리기)",
+      "after": "%1$s워프를 취소할 수 있습니다 (갑옷 다시 버리기)",
+      "final": "%1$s워프를 취소할 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:112"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.4.2.hover.1",
+      "source": "ko_kr_key.json:357",
+      "en": "+13% ",
+      "before": "+13% ",
+      "after": "+13%",
+      "final": "+13%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:67"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.6.2.hover",
+      "source": "ko_kr_key.json:361",
+      "en": "%1$s%2$sper star transaction %3$s%4$s%5$s%6$s%7$s%8$s",
+      "before": "스타 거래당 %1$s%2$s %3$s%4$s%5$s%6$s%7$s%8$s",
+      "after": "스타 거래당 %1$s%2$s%3$s%4$s%5$s%6$s%7$s%8$s",
+      "final": "스타 거래당 %1$s%2$s%3$s%4$s%5$s%6$s%7$s%8$s",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:69"
+      ]
+    },
+    {
+      "key": "mcp.close_equipment.6.2.hover.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:69"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.10.1",
+      "source": "ko_kr_oth.json:1714",
+      "en": " brown",
+      "before": " 갈색",
+      "after": "갈색",
+      "final": "갈색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:82"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.11.1",
+      "source": "ko_kr_oth.json:1715",
+      "en": " green",
+      "before": " 초록색",
+      "after": "초록색",
+      "final": "초록색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:83"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.12.1",
+      "source": "ko_kr_oth.json:1716",
+      "en": " purple",
+      "before": " 보라색",
+      "after": "보라색",
+      "final": "보라색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:84"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.13.1",
+      "source": "ko_kr_oth.json:1717",
+      "en": " gray",
+      "before": " 회색",
+      "after": "회색",
+      "final": "회색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:85"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.4.1",
+      "source": "ko_kr_oth.json:1708",
+      "en": " blue",
+      "before": " 파란색",
+      "after": "파란색",
+      "final": "파란색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:76"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.5.1",
+      "source": "ko_kr_oth.json:1709",
+      "en": " red",
+      "before": " 빨간색",
+      "after": "빨간색",
+      "final": "빨간색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:77"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.6.1",
+      "source": "ko_kr_oth.json:1710",
+      "en": " lime",
+      "before": " 연두색",
+      "after": "연두색",
+      "final": "연두색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:78"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.7.1",
+      "source": "ko_kr_oth.json:1711",
+      "en": " yellow",
+      "before": " 노란색",
+      "after": "노란색",
+      "final": "노란색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:79"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.8.1",
+      "source": "ko_kr_oth.json:1712",
+      "en": " cyan",
+      "before": " 청록색",
+      "after": "청록색",
+      "final": "청록색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:80"
+      ]
+    },
+    {
+      "key": "mcp.creeper_catchers_rules.9.1",
+      "source": "ko_kr_oth.json:1713",
+      "en": " magenta",
+      "before": " 자홍색",
+      "after": "자홍색",
+      "final": "자홍색",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/creeper_catchers_rules.mcfunction:81"
+      ]
+    },
+    {
+      "key": "mcp.drop_minigame_slimeball.1.1",
+      "source": "ko_kr_key.json:402",
+      "en": "Click here ",
+      "before": "여기를 클릭하세요 ",
+      "after": "여기를 클릭하세요",
+      "final": "여기를 클릭하세요",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/drop_minigame_slimeball.mcfunction:1"
+      ]
+    },
+    {
+      "key": "mcp.drop_minigame_slimeball.2.1",
+      "source": "ko_kr_key.json:402",
+      "en": "Click here ",
+      "before": "여기를 클릭하세요 ",
+      "after": "여기를 클릭하세요",
+      "final": "여기를 클릭하세요",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/drop_minigame_slimeball.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_cactus.16",
+      "source": "ko_kr_oth.json:1798",
+      "en": "%1$sOh, I see that you are poor. Take these%2$s. You'll need them more than I do.",
+      "before": "%1$s아, 가난하구나. 이 %2$s을(를) 받아라. 나보다는 네게 더 필요할 테니.",
+      "after": "%1$s아, 가난하구나. 이%2$s을(를) 받아라. 나보다는 네게 더 필요할 테니.",
+      "final": "%1$s아, 가난하구나. 이%2$s을 받아라. 나보다는 네게 더 필요할 테니.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cactus.mcfunction:70"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_cactus.20",
+      "source": "ko_kr_oth.json:1802",
+      "en": "%1$sI stole one of your%2$s!",
+      "before": "%1$s네 %2$s 중 하나를 훔쳤다!",
+      "after": "%1$s네%2$s 중 하나를 훔쳤다!",
+      "final": "%1$s네%2$s 중 하나를 훔쳤다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cactus.mcfunction:82"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_cactus.21",
+      "source": "ko_kr_oth.json:1803",
+      "en": "%1$sI was going to steal a%2$s, but you don't have any.",
+      "before": "%1$s네 %2$s을(를) 훔치려 했지만, 가진 게 전혀 없더군.",
+      "after": "%1$s네%2$s을(를) 훔치려 했지만, 가진 게 전혀 없더군.",
+      "final": "%1$s네%2$s를 훔치려 했지만, 가진 게 전혀 없더군.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cactus.mcfunction:83"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_cutscene.10.1",
+      "source": "ko_kr_oth.json:1818",
+      "en": "\nSingle Use Ztar Sellers (Night)> ",
+      "before": "\n1회용 가짜스타 판매자 (밤)> ",
+      "after": "\n1회용 가짜스타 판매원 (밤)> ",
+      "final": "\n1회용 가짜스타 판매원 (밤)> ",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cutscene.mcfunction:46"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_cutscene.10.2",
+      "source": "ko_kr_oth.json:1819",
+      "en": "Single Use Star Sellers",
+      "before": "1회용 스타 판매자",
+      "after": "1회용 스타 판매원",
+      "final": "1회용 스타 판매원",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/dusty_dunes_cutscene.mcfunction:46"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_description.1",
+      "source": "ko_kr_oth.json:1834",
+      "en": "%1$sThis board has two phases; night and day. Day/Night can change when the player lands on a magenta clock space or by reaching the end of the board.\n\n%2$s The %3$s sells a %4$sfor 20 %5$s during the day. But beware! Druing the night, the %6$s takes the place of the star seller and will destroy one of your stars (or 20 coins if you do not have a star) when passed. Ghost mode can be used to bypass the Ztar Seller without penalty.\n\n%7$s Spaces next to a mini clock tower will change the day/night phase when landed on. Spaces next to TNT will launch you back to the start when landed on.\n\n%8$sThere are two temples on the board that you can attempt and reward 15 %9$s if completed or 20 %10$s if completed without taking any damage. Each temple has three randomly generated stages.\n\n%11$sThe bonus star for this board is the %12$s. It is awarded to the player that completes the most temple stages.",
+      "before": "%1$s이 보드에는 밤과 낮이라는 두 단계가 있습니다. 플레이어가 자홍색 시계 칸에 도착하거나 보드의 끝에 도달하면 낮/밤이 바뀔 수 있습니다.\n\n%2$s %3$s은(는) 낮 동안 20 %5$s(으)로 %4$s을(를) 판매합니다. 하지만 조심하세요! 밤에는 %6$s이(가) 스타 판매원의 자리를 대신하며, 지나칠 때 스타 하나(스타가 없다면 20 코인)를 파괴합니다. 유령 모드를 사용하면 불이익 없이 가짜스타 판매원을 지나칠 수 있습니다.\n\n%7$s 미니 시계탑 옆 칸에 도착하면 낮/밤 단계가 바뀝니다. TNT 옆 칸에 도착하면 시작 지점으로 날아가게 됩니다.\n\n%8$s보드에는 도전할 수 있는 사원이 두 개 있으며, 완료 시 15 %9$s, 피해를 전혀 입지 않고 완료 시 20 %10$s을(를) 보상으로 줍니다. 각 사원에는 무작위로 생성되는 스테이지가 3개씩 있습니다.\n\n%11$s이 보드의 보너스 스타는 %12$s입니다. 사원 스테이지를 가장 많이 완료한 플레이어에게 수여됩니다.",
+      "after": "%1$s이 보드에는 밤과 낮이라는 두 단계가 있습니다. 플레이어가 자홍색 시계 칸에 도착하거나 보드의 끝에 도달하면 낮/밤이 바뀔 수 있습니다.\n\n%2$s%3$s은(는) 낮 동안 20 %5$s(으)로 %4$s을(를) 판매합니다. 하지만 조심하세요! 밤에는 %6$s이(가) 스타 판매원의 자리를 대신하며, 지나칠 때 스타 하나(스타가 없다면 20 코인)를 파괴합니다. 유령 모드를 사용하면 불이익 없이 가짜스타 판매원을 지나칠 수 있습니다.\n\n%7$s미니 시계탑 옆 칸에 도착하면 낮/밤 단계가 바뀝니다. TNT 옆 칸에 도착하면 시작 지점으로 날아가게 됩니다.\n\n%8$s보드에는 도전할 수 있는 사원이 두 개 있으며, 완료 시 15 %9$s, 피해를 전혀 입지 않고 완료 시 20 %10$s을(를) 보상으로 줍니다. 각 사원에는 무작위로 생성되는 스테이지가 3개씩 있습니다.\n\n%11$s이 보드의 보너스 스타는 %12$s입니다. 사원 스테이지를 가장 많이 완료한 플레이어에게 수여됩니다.",
+      "final": "%1$s이 보드에는 밤과 낮이라는 두 단계가 있습니다. 플레이어가 자홍색 시계 칸에 도착하거나 보드의 끝에 도달하면 낮/밤이 바뀔 수 있습니다.\n\n%2$s%3$s은 낮 동안 20 %5$s으로 %4$s를 판매합니다. 하지만 조심하세요! 밤에는 %6$s이 스타 판매원의 자리를 대신하며, 지나칠 때 스타 하나(스타가 없다면 20 코인)를 파괴합니다. 유령 모드를 사용하면 불이익 없이 가짜스타 판매원을 지나칠 수 있습니다.\n\n%7$s미니 시계탑 옆 칸에 도착하면 낮/밤 단계가 바뀝니다. TNT 옆 칸에 도착하면 시작 지점으로 날아가게 됩니다.\n\n%8$s보드에는 도전할 수 있는 사원이 두 개 있으며, 완료 시 15 %9$s, 피해를 전혀 입지 않고 완료 시 20 %10$s을 보상으로 줍니다. 각 사원에는 무작위로 생성되는 스테이지가 3개씩 있습니다.\n\n%11$s이 보드의 보너스 스타는 %12$s입니다. 사원 스테이지를 가장 많이 완료한 플레이어에게 수여됩니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/dusty_dunes_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.dusty_dunes_description.1.6",
+      "source": "ko_kr_oth.json:1833",
+      "en": "Ztar Seller ",
+      "before": "가짜스타 판매원 ",
+      "after": "가짜스타 판매원",
+      "final": "가짜스타 판매원",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/dusty_dunes_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.equipment_description.5.3",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/equipment_description.mcfunction:5",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949"
+      ]
+    },
+    {
+      "key": "mcp.equipment_description.6",
+      "source": "ko_kr_oth.json:1945",
+      "en": "%1$sChoose to warp (drop equipment) to a random space at the start of your turn.%2$s%3$s%4$s1 Equipment Piece: %5$s%6$s2 Equipment Pieces: %7$s%8$s3 Equipment Pieces: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s Can recall your warp (drop armor again). Earns you 5 coins for teleporting in any way on the board.",
+      "before": "%1$s자신의 턴 시작 시 무작위 칸으로 워프(장비 버리기)할지 선택할 수 있습니다.%2$s%3$s%4$s장비 부위 1개: %5$s%6$s장비 부위 2개: %7$s%8$s장비 부위 3개: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s 워프를 취소할 수 있습니다(갑옷 다시 버리기). 보드에서 어떤 방식으로든 순간이동하면 코인 5개를 획득합니다.",
+      "after": "%1$s자신의 턴 시작 시 무작위 칸으로 워프(장비 버리기)할지 선택할 수 있습니다.%2$s%3$s%4$s장비 부위 1개: %5$s%6$s장비 부위 2개: %7$s%8$s장비 부위 3개: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s워프를 취소할 수 있습니다(갑옷 다시 버리기). 보드에서 어떤 방식으로든 순간이동하면 코인 5개를 획득합니다.",
+      "final": "%1$s자신의 턴 시작 시 무작위 칸으로 워프(장비 버리기)할지 선택할 수 있습니다.%2$s%3$s%4$s장비 부위 1개: %5$s%6$s장비 부위 2개: %7$s%8$s장비 부위 3개: %9$s%10$s%11$s%12$s%13$s%14$s%15$s%16$s워프를 취소할 수 있습니다(갑옷 다시 버리기). 보드에서 어떤 방식으로든 순간이동하면 코인 5개를 획득합니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/equipment_description.mcfunction:6",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949"
+      ]
+    },
+    {
+      "key": "mcp.fi_quest_dialogue.22",
+      "source": "ko_kr_oth.json:2031",
+      "en": "%1$s Hey adventurer. I have a secret. I have this eye of ender. What the other villagers don't know is that if you activate the portal down in the cave, you will get supernatural luck! This means you will be immune to red and black spots and get double coin payouts from blue and yellow spots. %2$s",
+      "before": "%1$s 이봐요, 모험가님. 비밀이 하나 있어요. 저한테 이 엔더의 눈이 있거든요. 다른 주민들은 모르는 사실인데, 동굴 아래에 있는 포털을 활성화하면 초자연적인 행운을 얻게 돼요! 빨간색과 검은색 칸에 면역이 되고 파란색과 노란색 칸에서 코인을 두 배로 받게 된다는 뜻이죠. %2$s",
+      "after": "%1$s 이봐요, 모험가님. 비밀이 하나 있어요. 저한테 이 엔더의 눈이 있거든요. 다른 주민들은 모르는 사실인데, 동굴 아래에 있는 포털을 활성화하면 초자연적인 행운을 얻게 돼요! 빨간색과 검은색 칸에 면역이 되고 파란색과 노란색 칸에서 코인을 두 배로 받게 된다는 뜻이죠.%2$s",
+      "final": "%1$s 이봐요, 모험가님. 비밀이 하나 있어요. 저한테 이 엔더의 눈이 있거든요. 다른 주민들은 모르는 사실인데, 동굴 아래에 있는 포털을 활성화하면 초자연적인 행운을 얻게 돼요! 빨간색과 검은색 칸에 면역이 되고 파란색과 노란색 칸에서 코인을 두 배로 받게 된다는 뜻이죠.%2$s",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fi_quest_dialogue.mcfunction:38"
+      ]
+    },
+    {
+      "key": "mcp.fi_teleport_to_desert.2.1",
+      "source": "ko_kr_oth.json:2061",
+      "en": " desert ",
+      "before": " 사막 ",
+      "after": "사막 ",
+      "final": "사막 ",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fi_teleport_to_desert.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.fi_teleport_to_mesa.2.1",
+      "source": "ko_kr_oth.json:2062",
+      "en": " mesa ",
+      "before": " 메사 ",
+      "after": "메사 ",
+      "final": "메사 ",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fi_teleport_to_mesa.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.fi_teleport_to_savana.2.1",
+      "source": "ko_kr_oth.json:2063",
+      "en": " savanna ",
+      "before": " 사바나 ",
+      "after": "사바나 ",
+      "final": "사바나 ",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fi_teleport_to_savana.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.floating_islands_cutscene.7",
+      "source": "ko_kr_oth.json:2071",
+      "en": "%1$s Located beneath the desert teleporter, the Sacrificial Altar can be used to get big heaps of items. When visiting, drop your %2$s into the altar and then click the button on the wall to confirm your sacrifice.",
+      "before": "%1$s 사막 텔레포터 아래에 위치한 제물의 제단에서 대량의 아이템을 획득할 수 있습니다. 방문 시 제단에 %2$s을(를) 떨어뜨린 후 벽에 있는 버튼을 눌러 제물을 바치세요.",
+      "after": "%1$s사막 텔레포터 아래에 위치한 제물의 제단에서 대량의 아이템을 획득할 수 있습니다. 방문 시 제단에 %2$s을(를) 떨어뜨린 후 벽에 있는 버튼을 눌러 제물을 바치세요.",
+      "final": "%1$s사막 텔레포터 아래에 위치한 제물의 제단에서 대량의 아이템을 획득할 수 있습니다. 방문 시 제단에 %2$s을 떨어뜨린 후 벽에 있는 버튼을 눌러 제물을 바치세요.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/floating_islands_cutscene.mcfunction:27"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_cutscene.2",
+      "source": "ko_kr_key.json:480",
+      "en": "%1$s%2$s%3$s%4$sis a board game themed board. The board is split up into four quadrants, each themed after one of the four card suits.",
+      "before": "%1$s%2$s%3$s%4$s은(는) 보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "after": "%1$s%2$s은(는)%3$s%4$s보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "final": "%1$s%2$s는%3$s%4$s보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "reason": "고정 공백 인수 앞에 조사를 배치",
+      "sites": [
+        "data/mcp/function/fort_suits_cutscene.mcfunction:19"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_description.1",
+      "source": "ko_kr_key.json:480",
+      "en": "%1$s%2$s%3$s%4$sis a board game themed board. The board is split up into four quadrants, each themed after one of the four card suits.",
+      "before": "%1$s%2$s%3$s%4$s은(는) 보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "after": "%1$s%2$s은(는)%3$s%4$s보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "final": "%1$s%2$s는%3$s%4$s보드게임을 테마로 한 보드입니다. 보드는 4개의 사분면으로 나뉘어 있으며, 각 사분면은 4가지 카드 문양 중 하나를 테마로 합니다.",
+      "reason": "고정 공백 인수 앞에 조사를 배치",
+      "sites": [
+        "data/mcp/function/fort_suits_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_description.15",
+      "source": "ko_kr_oth.json:2094",
+      "en": "%1$s Set the lava pump to where the arrows show. If you get the height set within 1 block, the %2$s will give you 10 Coins for helping out.",
+      "before": "%1$s 용암 펌프를 화살표가 가리키는 위치에 맞추세요. 높이를 1블록 이내로 맞추면, 도와준 대가로 %2$s이(가) 10 코인을 지급합니다.",
+      "after": "%1$s용암 펌프를 화살표가 가리키는 위치에 맞추세요. 높이를 1블록 이내로 맞추면, 도와준 대가로 %2$s이(가) 10 코인을 지급합니다.",
+      "final": "%1$s용암 펌프를 화살표가 가리키는 위치에 맞추세요. 높이를 1블록 이내로 맞추면, 도와준 대가로 %2$s이 10 코인을 지급합니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fort_suits_description.mcfunction:17"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_enter_diamonds.2",
+      "source": "ko_kr_oth.json:2096",
+      "en": "%1$s%2$sThank you for paying your dues to the Queen. %3$s%4$s",
+      "before": "%1$s%2$s여왕님께 세금을 납부해 주셔서 감사합니다. %3$s%4$s",
+      "after": "%1$s%2$s여왕님께 세금을 납부해 주셔서 감사합니다.%3$s%4$s",
+      "final": "%1$s%2$s여왕님께 세금을 납부해 주셔서 감사합니다.%3$s%4$s",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fort_suits_enter_diamonds.mcfunction:16"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_judgement.43",
+      "source": "ko_kr_oth.json:2120",
+      "en": "%1$s%2$sI stole one of your%3$s!",
+      "before": "%1$s%2$s네 %3$s 중 하나를 훔쳤다!",
+      "after": "%1$s%2$s네%3$s 중 하나를 훔쳤다!",
+      "final": "%1$s%2$s네%3$s 중 하나를 훔쳤다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fort_suits_judgement.mcfunction:200"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_judgement.44",
+      "source": "ko_kr_oth.json:2121",
+      "en": "%1$s%2$s I set your current roll to 1!",
+      "before": "%1$s%2$s 너의 현재 주사위 굴림을 1로 만들었다!",
+      "after": "%1$s%2$s너의 현재 주사위 굴림을 1로 만들었다!",
+      "final": "%1$s%2$s너의 현재 주사위 굴림을 1로 만들었다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/fort_suits_judgement.mcfunction:206"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.10",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:63"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.11",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:65"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.12",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:67"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.13",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:69"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.14",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:71"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.15",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:73"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.16",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:157",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:167",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:75"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.17",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:155",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:165",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:77"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.18",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:79"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.19",
+      "source": "ko_kr_key.json:514",
+      "en": "%1$s used %2$s%3$sfor an %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:81"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.2",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:47"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.20",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:83"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.21",
+      "source": "ko_kr_key.json:514",
+      "en": "%1$s used %2$s%3$sfor an %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:85"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.22",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:87"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.23",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:89"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.24",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:91"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.25",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:93"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.26",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:95"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.27",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:99"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.28",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:101"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.29",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:103"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.3",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:151",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:161",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:49"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.30",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:105"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.31",
+      "source": "ko_kr_oth.json:2128",
+      "en": "%1$s used %2$s%3$sfor 2%4$s%5$s",
+      "before": "%1$s이(가) 2%4$s%5$s에 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) 2%4$s%5$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) 2%4$s%5$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:107"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.32",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:109"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.33",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:111"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.34",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:113"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.35",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:115"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.36",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:117"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.37",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:119"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.38",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:121"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.39",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:123"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.4",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:51"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.40",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:125"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.41",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:127"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.42",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:129"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.43",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:131"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.44",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:133"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.45",
+      "source": "ko_kr_key.json:514",
+      "en": "%1$s used %2$s%3$sfor an %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:135"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.46",
+      "source": "ko_kr_key.json:514",
+      "en": "%1$s used %2$s%3$sfor an %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:137"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.47",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:139"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.48",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:141"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.49",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:143"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.5",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:153",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:163",
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:53"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.50",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:145"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.51",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:147"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.52",
+      "source": "ko_kr_oth.json:2130",
+      "en": "%1$s used %2$s%3$sfor %4$s%5$s",
+      "before": "%1$s이(가) %4$s%5$s에 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s%5$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s%5$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:171"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.53.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:177"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.6",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s을 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:55"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.7",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:57"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.8",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:59"
+      ]
+    },
+    {
+      "key": "mcp.fort_suits_spirit_room_tick.9",
+      "source": "ko_kr_key.json:513",
+      "en": "%1$s used %2$s%3$sfor a %4$s",
+      "before": "%1$s이(가) %4$s을(를) 위해 %2$s%3$s을(를) 사용했습니다",
+      "after": "%1$s이(가) %4$s을(를) 획득했습니다 (%2$s%3$s사용)",
+      "final": "%1$s이(가) %4$s를 획득했습니다 (%2$s%3$s사용)",
+      "reason": "카르마 아이콘에 포함된 공백을 다음 단어의 띄어쓰기로 사용",
+      "sites": [
+        "data/mcp/function/fort_suits_spirit_room_tick.mcfunction:61"
+      ]
+    },
+    {
+      "key": "mcp.givestar.3",
+      "source": "ko_kr_oth.json:2162",
+      "en": "The %1$s protected one of %2$s's%3$s",
+      "before": "%1$s이(가) %2$s의 %3$s 중 하나를 보호했습니다",
+      "after": "%1$s이(가) %2$s의%3$s 중 하나를 보호했습니다",
+      "final": "%1$s가 %2$s의%3$s 중 하나를 보호했습니다",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/givestar.mcfunction:18"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.star_race_mode.page_16.3",
+      "source": "ko_kr_key.json:985",
+      "en": " All items must be used prior to rolling.",
+      "before": " 모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "after": "모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "final": "모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:949"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.star_race_mode.page_5.1",
+      "source": "ko_kr_key.json:946",
+      "en": "-At the beginning of each turn, you may use an item \n\n-You must use your items BEFORE you roll\n(Drop an item from your hotbar to use it)\n\n-You can toggle board view mode by dropping the lantern from your hotbar.",
+      "before": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다 \n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "after": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다\n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "final": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다\n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "reason": "줄 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:949"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.star_race_mode.page_8.3",
+      "source": "ko_kr_key.json:948",
+      "en": " bonus stars will be distributed before rankings are determined. \n\nBonus star descriptions are as follows:",
+      "before": " 개의 보너스 스타가 순위가 결정되기 전에 지급됩니다. \n\n보너스 스타 설명은 다음과 같습니다:",
+      "after": "개의 보너스 스타가 순위가 결정되기 전에 지급됩니다.\n\n보너스 스타 설명은 다음과 같습니다:",
+      "final": "개의 보너스 스타가 순위가 결정되기 전에 지급됩니다.\n\n보너스 스타 설명은 다음과 같습니다:",
+      "reason": "줄 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:949"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.turn_mode.page_16.3",
+      "source": "ko_kr_key.json:985",
+      "en": " All items must be used prior to rolling.",
+      "before": " 모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "after": "모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "final": "모든 아이템은 주사위를 굴리기 전에 사용해야 합니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.turn_mode.page_5.1",
+      "source": "ko_kr_key.json:946",
+      "en": "-At the beginning of each turn, you may use an item \n\n-You must use your items BEFORE you roll\n(Drop an item from your hotbar to use it)\n\n-You can toggle board view mode by dropping the lantern from your hotbar.",
+      "before": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다 \n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "after": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다\n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "final": "-각 턴이 시작될 때 아이템을 사용할 수 있습니다\n\n-아이템은 주사위를 굴리기 전에 사용해야 합니다\n(단축 바에서 아이템을 버려 사용)\n\n-단축 바에서 랜턴을 버려 보드 보기 모드를 토글할 수 있습니다.",
+      "reason": "줄 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475"
+      ]
+    },
+    {
+      "key": "mcp.guide_book.turn_mode.page_8.4",
+      "source": "ko_kr_key.json:948",
+      "en": " bonus stars will be distributed before rankings are determined. \n\nBonus star descriptions are as follows:",
+      "before": " 개의 보너스 스타가 순위가 결정되기 전에 지급됩니다. \n\n보너스 스타 설명은 다음과 같습니다:",
+      "after": "개의 보너스 스타가 순위가 결정되기 전에 지급됩니다.\n\n보너스 스타 설명은 다음과 같습니다:",
+      "final": "개의 보너스 스타가 순위가 결정되기 전에 지급됩니다.\n\n보너스 스타 설명은 다음과 같습니다:",
+      "reason": "줄 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475"
+      ]
+    },
+    {
+      "key": "mcp.in_a_duel",
+      "source": "ko_kr_oth.json:617",
+      "en": " in a duel",
+      "before": " 결투에서",
+      "after": "결투에서",
+      "final": "결투에서",
+      "reason": "어순을 바꿔 결투에서와 조사가 붙지 않도록 조정",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:106",
+        "data/mcp/function/equipment_description.mcfunction:1",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949",
+        "data/mcp/function/new_equipment.mcfunction:104",
+        "data/mcp/function/new_equipment.mcfunction:106",
+        "data/mcp/function/new_equipment.mcfunction:108",
+        "data/mcp/function/put_on_player_hats.mcfunction:133",
+        "data/mcp/function/put_on_player_hats.mcfunction:135",
+        "data/mcp/function/put_on_player_hats.mcfunction:137",
+        "data/mcp/function/put_on_player_hats.mcfunction:140",
+        "data/mcp/function/put_on_player_hats.mcfunction:142",
+        "data/mcp/function/put_on_player_hats.mcfunction:144",
+        "data/mcp/function/put_on_player_hats.mcfunction:147",
+        "data/mcp/function/put_on_player_hats.mcfunction:149",
+        "data/mcp/function/put_on_player_hats.mcfunction:151"
+      ]
+    },
+    {
+      "key": "mcp.japan_star_shuffle_end.4.2",
+      "source": "ko_kr_oth.json:2372",
+      "en": " stars.",
+      "before": " 개의 스타를 획득했습니다.",
+      "after": "개의 스타",
+      "final": "개의 스타",
+      "reason": "중복 서술어와 수량 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/japan_star_shuffle_end.mcfunction:33"
+      ]
+    },
+    {
+      "key": "mcp.japan_star_shuffle_end.7.1",
+      "source": "ko_kr_oth.json:2373",
+      "en": " coins.",
+      "before": " 개의 코인을 획득했습니다.",
+      "after": "개의 코인",
+      "final": "개의 코인",
+      "reason": "중복 서술어와 수량 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/japan_star_shuffle_end.mcfunction:54"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_description.1",
+      "source": "ko_kr_oth.json:2494",
+      "en": "%1$sThis board takes place on a dining room table with some hungry diners.\n\n%2$s%3$s can be earned by either buying one from the %4$s for 20 %5$s or by bringing food/drinks to any diners requesting them.\n\n%6$s The magenta space on this board replenishes a missing food or drink item on the board.\n\n%7$sThere are two challenges on the board that you can attempt which each reward 15 %8$s%9$s%10$sThe bonus star for this board is the %11$s. It is awarded to the player that activates the most Duels, Micro Duels and Battle Minigames.",
+      "before": "%1$s이 보드는 배고픈 손님들이 있는 식당 탁자 위에서 진행됩니다.\n\n%2$s%3$s은(는) %4$s에서 20개의 %5$s을(를) 주고 구매하거나, 요청하는 손님에게 음식/음료를 가져다주어 획득할 수 있습니다.\n\n%6$s 이 보드의 자홍색 칸은 보드에서 사라진 음식이나 음료 아이템을 다시 채워 줍니다.\n\n%7$s보드에는 시도해 볼 수 있는 두 가지 챌린지가 있으며 각각 15개의 %8$s을(를) 보상으로 제공합니다.%9$s%10$s이 보드의 보너스 스타는 %11$s입니다. 결투, 마이크로 결투, 배틀 미니게임을 가장 많이 발동시킨 플레이어에게 수여됩니다.",
+      "after": "%1$s이 보드는 배고픈 손님들이 있는 식당 탁자 위에서 진행됩니다.\n\n%2$s%3$s은(는) %4$s에서 20개의 %5$s을(를) 주고 구매하거나, 요청하는 손님에게 음식/음료를 가져다주어 획득할 수 있습니다.\n\n%6$s이 보드의 자홍색 칸은 보드에서 사라진 음식이나 음료 아이템을 다시 채워 줍니다.\n\n%7$s보드에는 시도해 볼 수 있는 두 가지 챌린지가 있으며 각각 15개의 %8$s을(를) 보상으로 제공합니다.%9$s%10$s이 보드의 보너스 스타는 %11$s입니다. 결투, 마이크로 결투, 배틀 미니게임을 가장 많이 발동시킨 플레이어에게 수여됩니다.",
+      "final": "%1$s이 보드는 배고픈 손님들이 있는 식당 탁자 위에서 진행됩니다.\n\n%2$s%3$s는 %4$s에서 20개의 %5$s을 주고 구매하거나, 요청하는 손님에게 음식/음료를 가져다주어 획득할 수 있습니다.\n\n%6$s이 보드의 자홍색 칸은 보드에서 사라진 음식이나 음료 아이템을 다시 채워 줍니다.\n\n%7$s보드에는 시도해 볼 수 있는 두 가지 챌린지가 있으며 각각 15개의 %8$s을 보상으로 제공합니다.%9$s%10$s이 보드의 보너스 스타는 %11$s입니다. 결투, 마이크로 결투, 배틀 미니게임을 가장 많이 발동시킨 플레이어에게 수여됩니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_pass_spot.1",
+      "source": "ko_kr_oth.json:2507",
+      "en": "%1$s There are %2$shidden in a sesame seed on the burger. Press the correct one within 15 seconds to win the coins.",
+      "before": "%1$s 버거 위의 참깨 씨앗 속에 %2$s 숨겨져 있습니다. 15초 안에 올바른 것을 눌러 코인을 획득하세요.",
+      "after": "%1$s 버거 위의 참깨 씨앗 속에 %2$s이(가) 숨겨져 있습니다. 15초 안에 올바른 것을 눌러 코인을 획득하세요.",
+      "final": "%1$s 버거 위의 참깨 씨앗 속에 %2$s이 숨겨져 있습니다. 15초 안에 올바른 것을 눌러 코인을 획득하세요.",
+      "reason": "분리된 금액과 서술어 사이에 조사 보완",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_pass_spot.mcfunction:28"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_pass_spot.1.2",
+      "source": "ko_kr_oth.json:2506",
+      "en": "10 coins ",
+      "before": "10 코인 ",
+      "after": "10 코인",
+      "final": "10 코인",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_pass_spot.mcfunction:28"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_pass_spot.10",
+      "source": "ko_kr_oth.json:2508",
+      "en": "%1$s%2$s Hello there %3$s, I see that you have brought me my %4$s. Drop the item on the white square and I will reward you with the %5$s that I promised!",
+      "before": "%1$s%2$s 안녕하세요 %3$s 님, 제 %4$s을(를) 가져다주셨군요. 하얀색 칸 위에 아이템을 떨어뜨려 주시면 약속했던 %5$s을(를) 보상으로 드리겠습니다!",
+      "after": "%1$s%2$s 안녕하세요 %3$s님, 제 %4$s을(를) 가져다주셨군요. 하얀색 칸 위에 아이템을 떨어뜨려 주시면 약속했던 %5$s을(를) 보상으로 드리겠습니다!",
+      "final": "%1$s%2$s 안녕하세요 %3$s님, 제 %4$s을(를) 가져다주셨군요. 하얀색 칸 위에 아이템을 떨어뜨려 주시면 약속했던 %5$s를 보상으로 드리겠습니다!",
+      "reason": "호칭을 이름에 붙임",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_pass_spot.mcfunction:53"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_pass_spot.19",
+      "source": "ko_kr_oth.json:2509",
+      "en": "%1$s%2$s Hi %3$s, I see that you are still making progress towards grabbing my %4$s for me.",
+      "before": "%1$s%2$s 안녕하세요 %3$s 님, 제 %4$s을(를) 가져오기 위해 아직 열심히 노력하고 계시군요.",
+      "after": "%1$s%2$s 안녕하세요 %3$s님, 제 %4$s을(를) 가져오기 위해 아직 열심히 노력하고 계시군요.",
+      "final": "%1$s%2$s 안녕하세요 %3$s님, 제 %4$s을(를) 가져오기 위해 아직 열심히 노력하고 계시군요.",
+      "reason": "호칭을 이름에 붙임",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_pass_spot.mcfunction:64"
+      ]
+    },
+    {
+      "key": "mcp.lofty_luncheon_return_food.2",
+      "source": "ko_kr_oth.json:2512",
+      "en": "%1$s%2$s Yum! Thank you for your efforts %3$s! Here is that %4$s that I promised!",
+      "before": "%1$s%2$s 냠냠! 노력해 주셔서 감사합니다, %3$s 님! 여기 약속했던 %4$s입니다!",
+      "after": "%1$s%2$s 냠냠! 노력해 주셔서 감사합니다, %3$s님! 여기 약속했던 %4$s입니다!",
+      "final": "%1$s%2$s 냠냠! 노력해 주셔서 감사합니다, %3$s님! 여기 약속했던 %4$s입니다!",
+      "reason": "호칭을 이름에 붙임",
+      "sites": [
+        "data/mcp/function/lofty_luncheon_return_food.mcfunction:19"
+      ]
+    },
+    {
+      "key": "mcp.mg_altar_sacrifice.3.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/mg_altar_sacrifice.mcfunction:108"
+      ]
+    },
+    {
+      "key": "mcp.mg_altar_sacrifice.4.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/mg_altar_sacrifice.mcfunction:113"
+      ]
+    },
+    {
+      "key": "mcp.mg_altar_sacrifice.5.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/mg_altar_sacrifice.mcfunction:118"
+      ]
+    },
+    {
+      "key": "mcp.mg_altar_sacrifice.6.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/mg_altar_sacrifice.mcfunction:123"
+      ]
+    },
+    {
+      "key": "mcp.mpiq_new_question.50",
+      "source": "ko_kr_oth.json:2775",
+      "en": "%1$sWhat is the current sum of each player's%2$s?",
+      "before": "%1$s각 플레이어의 %2$s 현재 합계는 얼마인가요?",
+      "after": "%1$s각 플레이어의%2$s 현재 합계는 얼마인가요?",
+      "final": "%1$s각 플레이어의%2$s 현재 합계는 얼마인가요?",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/mpiq_new_question.mcfunction:293"
+      ]
+    },
+    {
+      "key": "mcp.mpiq_new_question.51",
+      "source": "ko_kr_oth.json:2776",
+      "en": "%1$sWhat is the current sum of each team's%2$s?",
+      "before": "%1$s각 팀의 %2$s 현재 합계는 얼마인가요?",
+      "after": "%1$s각 팀의%2$s 현재 합계는 얼마인가요?",
+      "final": "%1$s각 팀의%2$s 현재 합계는 얼마인가요?",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/mpiq_new_question.mcfunction:294"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.19.1",
+      "source": "ko_kr_key.json:357",
+      "en": "+13% ",
+      "before": "+13% ",
+      "after": "+13%",
+      "final": "+13%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:115"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.22.1",
+      "source": "ko_kr_key.json:368",
+      "en": "+10% ",
+      "before": "+10% ",
+      "after": "+10%",
+      "final": "+10%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:116"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.25.1",
+      "source": "ko_kr_key.json:372",
+      "en": "+7% ",
+      "before": "+7% ",
+      "after": "+7%",
+      "final": "+7%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:117"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.28.1",
+      "source": "ko_kr_2part.json:101",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:119"
+      ],
+      "pair": "en_us_2part.json:101"
+    },
+    {
+      "key": "mcp.new_equipment.31.1",
+      "source": "ko_kr_2part.json:102",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:120"
+      ],
+      "pair": "en_us_2part.json:102"
+    },
+    {
+      "key": "mcp.new_equipment.34.1",
+      "source": "ko_kr_2part.json:103",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:121"
+      ],
+      "pair": "en_us_2part.json:103"
+    },
+    {
+      "key": "mcp.new_equipment.37.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:123"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.39",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.39.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.40.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:124"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.42",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.42.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.43.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:125"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.45",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.45.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.new_equipment.52",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:127"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.59",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:128"
+      ]
+    },
+    {
+      "key": "mcp.new_equipment.66",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/new_equipment.mcfunction:129"
+      ]
+    },
+    {
+      "key": "mcp.next_turn.15",
+      "source": "ko_kr_oth.json:2831",
+      "en": "%1$s%2$s%3$s until you can use your %4$s ability",
+      "before": "%4$s 능력을 사용할 수 있을 때까지 %1$s%2$s%3$s",
+      "after": "%4$s%2$s능력을 사용할 수 있을 때까지 %1$s%3$s",
+      "final": "%4$s%2$s능력을 사용할 수 있을 때까지 %1$s%3$s",
+      "reason": "고정 공백 인수를 능력 앞에 배치",
+      "sites": [
+        "data/mcp/function/next_turn.mcfunction:233"
+      ]
+    },
+    {
+      "key": "mcp.next_turn.16.1",
+      "source": "ko_kr_oth.json:2832",
+      "en": " Turns",
+      "before": " 턴",
+      "after": "턴",
+      "final": "턴",
+      "reason": "수량과 단위 결합",
+      "sites": [
+        "data/mcp/function/next_turn.mcfunction:234"
+      ]
+    },
+    {
+      "key": "mcp.orange_event_ice_trap.1",
+      "source": "ko_kr_oth.json:2886",
+      "en": "%1$s has received an%2$s%3$s!",
+      "before": "%1$s이(가) %2$s%3$s을(를) 받았습니다!",
+      "after": "%1$s이(가)%2$s%3$s을(를) 받았습니다!",
+      "final": "%1$s이(가)%2$s%3$s을 받았습니다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/orange_event_ice_trap.mcfunction:3"
+      ]
+    },
+    {
+      "key": "mcp.pac_maze_description.1",
+      "source": "ko_kr_oth.json:2922",
+      "en": "%1$sIn this board, there are two star sellers. The path is marked by arrow blocks. When you approach a warp, you have the option to go to the linked warp (across), choose your warp, or warp randomly. The bonus star can be won by collecting the most pellets across the board. Pellets do not respawn. Power pellets (ender eyes) allow you to steal others' coins and send them back to the start if you pass them for two turns after being activated.",
+      "before": "%1$s이 보드에는 두 명의 스타 판매자가 있습니다. 경로는 화살 블록으로 표시됩니다. 워프에 다가가면 연결된 워프(맞은편)로 이동하거나, 워프를 직접 선택하거나, 무작위로 워프할 수 있습니다. 보드 전체에서 가장 많은 펠릿을 모으면 보너스 스타를 획득할 수 있습니다. 펠릿은 리스폰되지 않습니다. 파워 펠릿(엔더의 눈)은 활성화된 후 2턴 동안 지나치는 상대의 코인을 훔치고 시작 지점으로 돌려보냅니다.",
+      "after": "%1$s이 보드에는 두 명의 스타 판매원이 있습니다. 경로는 화살 블록으로 표시됩니다. 워프에 다가가면 연결된 워프(맞은편)로 이동하거나, 워프를 직접 선택하거나, 무작위로 워프할 수 있습니다. 보드 전체에서 가장 많은 펠릿을 모으면 보너스 스타를 획득할 수 있습니다. 펠릿은 리스폰되지 않습니다. 파워 펠릿(엔더의 눈)은 활성화된 후 2턴 동안 지나치는 상대의 코인을 훔치고 시작 지점으로 돌려보냅니다.",
+      "final": "%1$s이 보드에는 두 명의 스타 판매원이 있습니다. 경로는 화살 블록으로 표시됩니다. 워프에 다가가면 연결된 워프(맞은편)로 이동하거나, 워프를 직접 선택하거나, 무작위로 워프할 수 있습니다. 보드 전체에서 가장 많은 펠릿을 모으면 보너스 스타를 획득할 수 있습니다. 펠릿은 리스폰되지 않습니다. 파워 펠릿(엔더의 눈)은 활성화된 후 2턴 동안 지나치는 상대의 코인을 훔치고 시작 지점으로 돌려보냅니다.",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": []
+    },
+    {
+      "key": "mcp.paint_cube_challenge_description",
+      "source": "ko_kr_oth.json:433",
+      "en": " A design will spawn in the glass when you click the start sign. Copy the design within 40 seconds to beat the challenge and win 15 coins! You will be given leather boots. Step over a wool color to color your boots. Your boots will recolor the blocks in the square that you step over. To change the color of your boots, step on a new wool color.",
+      "before": " 시작 표지판을 클릭하면 유리 안에 도안이 나타납니다. 40초 안에 도안을 따라 그려 챌린지를 완료하고 15 코인을 획득하세요! 가죽 장화가 지급됩니다. 양털 색상 위를 밟으면 장화가 염색됩니다. 장화는 밟고 지나가는 칸의 블록 색상을 변경합니다. 장화 색상을 바꾸려면 새로운 양털 색상 위를 밟으세요.",
+      "after": "시작 표지판을 클릭하면 유리 안에 도안이 나타납니다. 40초 안에 도안을 따라 그려 챌린지를 완료하고 15 코인을 획득하세요! 가죽 장화가 지급됩니다. 양털 색상 위를 밟으면 장화가 염색됩니다. 장화는 밟고 지나가는 칸의 블록 색상을 변경합니다. 장화 색상을 바꾸려면 새로운 양털 색상 위를 밟으세요.",
+      "final": "시작 표지판을 클릭하면 유리 안에 도안이 나타납니다. 40초 안에 도안을 따라 그려 챌린지를 완료하고 15 코인을 획득하세요! 가죽 장화가 지급됩니다. 양털 색상 위를 밟으면 장화가 염색됩니다. 장화는 밟고 지나가는 칸의 블록 색상을 변경합니다. 장화 색상을 바꾸려면 새로운 양털 색상 위를 밟으세요.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/challenge_description.mcfunction:3"
+      ]
+    },
+    {
+      "key": "mcp.pickpocketer_steal.2",
+      "source": "ko_kr_key.json:701",
+      "en": "%1$s's%2$s%3$s blocked %4$s's%5$s%6$s!",
+      "before": "%1$s의 %2$s%3$s이(가) %4$s의 %5$s%6$s을(를) 막아냈습니다!",
+      "after": "%1$s의%2$s%3$s이(가) %4$s의%5$s%6$s을(를) 막아냈습니다!",
+      "final": "%1$s의%2$s%3$s가 %4$s의%5$s%6$s를 막아냈습니다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/pickpocketer_steal.mcfunction:14"
+      ]
+    },
+    {
+      "key": "mcp.pickpocketer_steal.3",
+      "source": "ko_kr_key.json:701",
+      "en": "%1$s's%2$s%3$s blocked %4$s's%5$s%6$s!",
+      "before": "%1$s의 %2$s%3$s이(가) %4$s의 %5$s%6$s을(를) 막아냈습니다!",
+      "after": "%1$s의%2$s%3$s이(가) %4$s의%5$s%6$s을(를) 막아냈습니다!",
+      "final": "%1$s의%2$s%3$s가 %4$s의%5$s%6$s를 막아냈습니다!",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/pickpocketer_steal.mcfunction:15"
+      ]
+    },
+    {
+      "key": "mcp.pickup_star_shard.2.1",
+      "source": "ko_kr_key.json:302",
+      "en": "5 Star Shards ",
+      "before": "스타 조각 5개 ",
+      "after": "스타 조각 5개",
+      "final": "스타 조각 5개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/pickup_star_shard.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.port_town_cutscene.4",
+      "source": "ko_kr_oth.json:3044",
+      "en": "%1$s When visiting Bew's ship, you can steal 10 %2$s from another player of your choice or steal a %3$s for the cost of 40 %4$s. Landing on the magenta space by%5$swill block visitors from his ship for two turns but can be bypassed using %6$s/%7$s.",
+      "before": "%1$s 뷰의 배를 방문할 때, 원하는 다른 플레이어에게서 10개의 %2$s을(를) 훔치거나 40 %4$s의 비용으로 %3$s을(를) 훔칠 수 있습니다. %5$s 옆의 자홍색 칸에 도착하면 두 턴 동안 그의 배에 방문객이 들어가지 못하게 차단되지만 %6$s/%7$s을(를) 사용해 통과할 수 있습니다.",
+      "after": "%1$s뷰의 배를 방문할 때, 원하는 다른 플레이어에게서 10개의 %2$s을(를) 훔치거나 40 %4$s의 비용으로 %3$s을(를) 훔칠 수 있습니다. %5$s 옆의 자홍색 칸에 도착하면 두 턴 동안 그의 배에 방문객이 들어가지 못하게 차단되지만 %6$s/%7$s을(를) 사용해 통과할 수 있습니다.",
+      "final": "%1$s뷰의 배를 방문할 때, 원하는 다른 플레이어에게서 10개의 %2$s을 훔치거나 40 %4$s의 비용으로 %3$s를 훔칠 수 있습니다. %5$s 옆의 자홍색 칸에 도착하면 두 턴 동안 그의 배에 방문객이 들어가지 못하게 차단되지만 %6$s/%7$s를 사용해 통과할 수 있습니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/port_town_board_description.mcfunction:5",
+        "data/mcp/function/port_town_cutscene.mcfunction:24"
+      ]
+    },
+    {
+      "key": "mcp.port_town_cutscene.4.5",
+      "source": "ko_kr_oth.json:3043",
+      "en": " Bew ",
+      "before": " 뷰 ",
+      "after": "뷰",
+      "final": "뷰",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/port_town_board_description.mcfunction:5",
+        "data/mcp/function/port_town_cutscene.mcfunction:24"
+      ]
+    },
+    {
+      "key": "mcp.port_town_cutscene.5.3",
+      "source": "ko_kr_2part.json:100",
+      "en": " Coins ",
+      "before": " 코인 ",
+      "after": "코인",
+      "final": "코인",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/port_town_board_description.mcfunction:7",
+        "data/mcp/function/port_town_cutscene.mcfunction:27"
+      ],
+      "pair": "en_us_2part.json:100"
+    },
+    {
+      "key": "mcp.port_town_cutscene.8.3",
+      "source": "ko_kr_key.json:725",
+      "en": " Star ",
+      "before": " 스타 ",
+      "after": " 스타",
+      "final": " 스타",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/port_town_board_description.mcfunction:10",
+        "data/mcp/function/port_town_cutscene.mcfunction:36"
+      ]
+    },
+    {
+      "key": "mcp.pp_cutscene.11.3",
+      "source": "ko_kr_key.json:725",
+      "en": " Star ",
+      "before": " 스타 ",
+      "after": " 스타",
+      "final": " 스타",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/pp_cutscene.mcfunction:38"
+      ]
+    },
+    {
+      "key": "mcp.present_palace_description.1",
+      "source": "ko_kr_oth.json:3103",
+      "en": "%1$s%2$s%3$s> This holiday themed board has a few special gimmicks.\n\n%4$s: Presents can be picked up across the map and collected from challenges. Presents can be delivered at any of the wooden shacks for 4 coins each.%5$s%6$s can be earned by buying one from the %7$s for 30 %8$s.\n\n%9$s The magenta space on this board spawns 3-5 presents randomly across the map.\n\n%10$sThere are three challenges on this board. The ice plunge and the Grinch's cave challenge awards %11$s and the snow pit challenge awards %12$s%13$s%14$sThe bonus star for this board is the %15$s. It is awarded to the player that delivers the most presents to the wooden shacks.",
+      "before": "%1$s%2$s%3$s> 이 휴일 테마 보드에는 몇 가지 특별한 기믹이 있습니다.\n\n%4$s: 선물은 지도 곳곳에서 줍거나 도전을 통해 획득할 수 있습니다. 선물은 나무 오두막 중 아무 곳에나 개당 4 코인에 전달할 수 있습니다.%5$s%6$s은(는) %7$s에서 30 %8$s에 구매하여 획득할 수 있습니다.\n\n%9$s 이 보드의 자홍색 칸은 지도 곳곳에 3~5개의 선물을 무작위로 생성합니다.\n\n%10$s이 보드에는 세 가지 도전이 있습니다. 얼음 입수와 그린치의 동굴 도전은 %11$s을(를) 보상으로 지급하며, 눈 구덩이 도전은 %12$s을(를) 지급합니다.%13$s%14$s이 보드의 보너스 스타는 %15$s입니다. 나무 오두막에 선물을 가장 많이 전달한 플레이어에게 주어집니다.",
+      "after": "%1$s%2$s%3$s> 이 휴일 테마 보드에는 몇 가지 특별한 기믹이 있습니다.\n\n%4$s: 선물은 지도 곳곳에서 줍거나 도전을 통해 획득할 수 있습니다. 선물은 나무 오두막 중 아무 곳에나 개당 4 코인에 전달할 수 있습니다.%5$s%6$s은(는) %7$s에서 30 %8$s에 구매하여 획득할 수 있습니다.\n\n%9$s이 보드의 자홍색 칸은 지도 곳곳에 3~5개의 선물을 무작위로 생성합니다.\n\n%10$s이 보드에는 세 가지 도전이 있습니다. 얼음 입수와 그린치의 동굴 도전은 %11$s을(를) 보상으로 지급하며, 눈 구덩이 도전은 %12$s을(를) 지급합니다.%13$s%14$s이 보드의 보너스 스타는 %15$s입니다. 나무 오두막에 선물을 가장 많이 전달한 플레이어에게 주어집니다.",
+      "final": "%1$s%2$s%3$s> 이 휴일 테마 보드에는 몇 가지 특별한 기믹이 있습니다.\n\n%4$s: 선물은 지도 곳곳에서 줍거나 도전을 통해 획득할 수 있습니다. 선물은 나무 오두막 중 아무 곳에나 개당 4 코인에 전달할 수 있습니다.%5$s%6$s는 %7$s에서 30 %8$s에 구매하여 획득할 수 있습니다.\n\n%9$s이 보드의 자홍색 칸은 지도 곳곳에 3~5개의 선물을 무작위로 생성합니다.\n\n%10$s이 보드에는 세 가지 도전이 있습니다. 얼음 입수와 그린치의 동굴 도전은 %11$s을 보상으로 지급하며, 눈 구덩이 도전은 %12$s을 지급합니다.%13$s%14$s이 보드의 보너스 스타는 %15$s입니다. 나무 오두막에 선물을 가장 많이 전달한 플레이어에게 주어집니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/present_palace_description.mcfunction:2"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.131.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:221"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.133",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s를 얻기 위해 %1$s를 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:106",
+        "data/mcp/function/equipment_description.mcfunction:1",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949",
+        "data/mcp/function/new_equipment.mcfunction:104",
+        "data/mcp/function/new_equipment.mcfunction:106",
+        "data/mcp/function/new_equipment.mcfunction:108",
+        "data/mcp/function/put_on_player_hats.mcfunction:133",
+        "data/mcp/function/put_on_player_hats.mcfunction:135",
+        "data/mcp/function/put_on_player_hats.mcfunction:137",
+        "data/mcp/function/put_on_player_hats.mcfunction:140",
+        "data/mcp/function/put_on_player_hats.mcfunction:142",
+        "data/mcp/function/put_on_player_hats.mcfunction:144",
+        "data/mcp/function/put_on_player_hats.mcfunction:147",
+        "data/mcp/function/put_on_player_hats.mcfunction:149",
+        "data/mcp/function/put_on_player_hats.mcfunction:151"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.133.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/close_equipment.mcfunction:106",
+        "data/mcp/function/equipment_description.mcfunction:1",
+        "data/mcp/function/giveguidebook.mcfunction:1419",
+        "data/mcp/function/giveguidebook.mcfunction:2",
+        "data/mcp/function/giveguidebook.mcfunction:475",
+        "data/mcp/function/giveguidebook.mcfunction:949",
+        "data/mcp/function/new_equipment.mcfunction:104",
+        "data/mcp/function/new_equipment.mcfunction:106",
+        "data/mcp/function/new_equipment.mcfunction:108",
+        "data/mcp/function/put_on_player_hats.mcfunction:133",
+        "data/mcp/function/put_on_player_hats.mcfunction:135",
+        "data/mcp/function/put_on_player_hats.mcfunction:137",
+        "data/mcp/function/put_on_player_hats.mcfunction:140",
+        "data/mcp/function/put_on_player_hats.mcfunction:142",
+        "data/mcp/function/put_on_player_hats.mcfunction:144",
+        "data/mcp/function/put_on_player_hats.mcfunction:147",
+        "data/mcp/function/put_on_player_hats.mcfunction:149",
+        "data/mcp/function/put_on_player_hats.mcfunction:151"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.134.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:222"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.136",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.136.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.137.2",
+      "source": "ko_kr_key.json:360",
+      "en": "Star Shard ",
+      "before": "스타 조각 ",
+      "after": "스타 조각",
+      "final": "스타 조각",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:223"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.139",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.139.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.142",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.142.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.145",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.145.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.148",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.148.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.151",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.151.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.154",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.154.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.157",
+      "source": "ko_kr_key.json:647",
+      "en": "Can wager %1$sfor an opponent's %2$s%3$s",
+      "before": "상대의 %2$s%3$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "after": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "final": "%3$s 상대의 %2$s을(를) 얻기 위해 %1$s을(를) 걸 수 있습니다",
+      "reason": "결투에서와 조사가 붙지 않도록 어순 조정",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.157.1",
+      "source": "ko_kr_key.json:377",
+      "en": "30 coins ",
+      "before": "코인 30개 ",
+      "after": "코인 30개",
+      "final": "코인 30개",
+      "reason": "조사를 앞말에 붙임",
+      "sites": []
+    },
+    {
+      "key": "mcp.put_on_player_hats.164",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:234"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.171",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:235"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.178",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:236"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.185",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:238"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.192",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:239"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.199",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:240"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.206",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:242"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.213",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:243"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.220",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:244"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.227",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:247"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.234",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:248"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.241",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:249"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.248",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:252"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.255",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:253"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.262",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:254"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.269",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:257"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.276",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:258"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.283",
+      "source": "ko_kr_key.json:652",
+      "en": " Can recall your warp (drop armor again)",
+      "before": " 워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "after": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "final": "워프를 되돌릴 수 있습니다 (갑옷 다시 버리기)",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:259"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.57.1",
+      "source": "ko_kr_key.json:357",
+      "en": "+13% ",
+      "before": "+13% ",
+      "after": "+13%",
+      "final": "+13%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:168"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.60.1",
+      "source": "ko_kr_key.json:368",
+      "en": "+10% ",
+      "before": "+10% ",
+      "after": "+10%",
+      "final": "+10%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:169"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.63.1",
+      "source": "ko_kr_key.json:372",
+      "en": "+7% ",
+      "before": "+7% ",
+      "after": "+7%",
+      "final": "+7%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:170"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.66.1",
+      "source": "ko_kr_oth.json:3125",
+      "en": "+19% ",
+      "before": "+19% ",
+      "after": "+19%",
+      "final": "+19%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:172"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.69.1",
+      "source": "ko_kr_key.json:738",
+      "en": "+15% ",
+      "before": "+15% ",
+      "after": "+15%",
+      "final": "+15%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:173"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.72.1",
+      "source": "ko_kr_oth.json:3126",
+      "en": "+11% ",
+      "before": "+11% ",
+      "after": "+11%",
+      "final": "+11%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:174"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.75.1",
+      "source": "ko_kr_oth.json:3127",
+      "en": "+25% ",
+      "before": "+25% ",
+      "after": "+25%",
+      "final": "+25%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:176"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.78.1",
+      "source": "ko_kr_key.json:376",
+      "en": "+20% ",
+      "before": "+20% ",
+      "after": "+20%",
+      "final": "+20%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:177"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.81.1",
+      "source": "ko_kr_key.json:738",
+      "en": "+15% ",
+      "before": "+15% ",
+      "after": "+15%",
+      "final": "+15%",
+      "reason": "장비의 확률 수치 끝 공백 제거",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:178"
+      ]
+    },
+    {
+      "key": "mcp.put_on_player_hats.84.1",
+      "source": "ko_kr_2part.json:104",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:182"
+      ],
+      "pair": "en_us_2part.json:104"
+    },
+    {
+      "key": "mcp.put_on_player_hats.87.1",
+      "source": "ko_kr_2part.json:105",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:183"
+      ],
+      "pair": "en_us_2part.json:105"
+    },
+    {
+      "key": "mcp.put_on_player_hats.90.1",
+      "source": "ko_kr_2part.json:106",
+      "en": "+1 ",
+      "before": "+1 ",
+      "after": "+1",
+      "final": "+1",
+      "reason": "다른 키에서 쓰이는 공백을 보존하기 위한 2part 예외",
+      "sites": [
+        "data/mcp/function/put_on_player_hats.mcfunction:184"
+      ],
+      "pair": "en_us_2part.json:106"
+    },
+    {
+      "key": "mcp.random_special_event_repeat.4",
+      "source": "ko_kr_oth.json:3152",
+      "en": "Five single-use star sellers",
+      "before": "1회용 스타 판매자 5명",
+      "after": "1회용 스타 판매원 5명",
+      "final": "1회용 스타 판매원 5명",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/random_special_event_repeat.mcfunction:7"
+      ]
+    },
+    {
+      "key": "mcp.spirit_shield_protect.1.1",
+      "source": "ko_kr_key.json:722",
+      "en": " Coins ",
+      "before": " 코인 ",
+      "after": " 코인",
+      "final": " 코인",
+      "reason": "조사를 앞말에 붙임",
+      "sites": [
+        "data/mcp/function/spirit_shield_protect.mcfunction:6"
+      ]
+    },
+    {
+      "key": "mcp.suburbia_scramble_cutscene.4",
+      "source": "ko_kr_oth.json:3514",
+      "en": "%1$s Passing by a plot gives you an opportunity to invest in it. You can invest any amount of %2$s that you have into the plot. Use the \"+1 %3$s\" and \"-1 %4$s\" signs to add and subtract the amount that you would like invested. Click on the confirmation sign in the middle to confirm your investment.",
+      "before": "%1$s 구획을 지나가면 해당 구획에 투자할 기회가 주어집니다. 보유한 %2$s을(를) 원하는 만큼 구획에 투자할 수 있습니다. \"+1 %3$s\" 및 \"-1 %4$s\" 표지판을 사용하여 투자할 금액을 더하거나 뺄 수 있습니다. 투자를 확정하려면 가운데에 있는 확인 표지판을 클릭하세요.",
+      "after": "%1$s구획을 지나가면 해당 구획에 투자할 기회가 주어집니다. 보유한 %2$s을(를) 원하는 만큼 구획에 투자할 수 있습니다. \"+1 %3$s\" 및 \"-1 %4$s\" 표지판을 사용하여 투자할 금액을 더하거나 뺄 수 있습니다. 투자를 확정하려면 가운데에 있는 확인 표지판을 클릭하세요.",
+      "final": "%1$s구획을 지나가면 해당 구획에 투자할 기회가 주어집니다. 보유한 %2$s을 원하는 만큼 구획에 투자할 수 있습니다. \"+1 %3$s\" 및 \"-1 %4$s\" 표지판을 사용하여 투자할 금액을 더하거나 뺄 수 있습니다. 투자를 확정하려면 가운데에 있는 확인 표지판을 클릭하세요.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/suburbia_scramble_cutscene.mcfunction:52"
+      ]
+    },
+    {
+      "key": "mcp.summon_star_sellers.1",
+      "source": "ko_kr_oth.json:3641",
+      "en": "%1$s has chosen to summon Star Sellers!",
+      "before": "%1$s이(가) 스타 판매자 소환을 선택했습니다!",
+      "after": "%1$s이(가) 스타 판매원 소환을 선택했습니다!",
+      "final": "%1$s이(가) 스타 판매원 소환을 선택했습니다!",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/summon_star_sellers.mcfunction:3"
+      ]
+    },
+    {
+      "key": "mcp.summon_star_sellers.2",
+      "source": "ko_kr_oth.json:3642",
+      "en": "Five single use star sellers will now be summoned!",
+      "before": "이제 1회용 스타 판매자 5명이 소환됩니다!",
+      "after": "이제 1회용 스타 판매원 5명이 소환됩니다!",
+      "final": "이제 1회용 스타 판매원 5명이 소환됩니다!",
+      "reason": "스타 판매원·가짜스타 판매원 명칭 통일",
+      "sites": [
+        "data/mcp/function/summon_star_sellers.mcfunction:4"
+      ]
+    },
+    {
+      "key": "mcp.swapstars.2",
+      "source": "ko_kr_key.json:859",
+      "en": "%1$s of %2$s's%3$s were protected using star protectors.",
+      "before": "%2$s의 %3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "after": "%2$s의%3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "final": "%2$s의%3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/swapstars.mcfunction:23"
+      ]
+    },
+    {
+      "key": "mcp.swapstars.3",
+      "source": "ko_kr_key.json:859",
+      "en": "%1$s of %2$s's%3$s were protected using star protectors.",
+      "before": "%2$s의 %3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "after": "%2$s의%3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "final": "%2$s의%3$s 중 %1$s개가 스타 보호기를 사용해 보호되었습니다.",
+      "reason": "인수와 본문 사이의 중복 공백 제거",
+      "sites": [
+        "data/mcp/function/swapstars.mcfunction:24"
+      ]
+    },
+    {
+      "key": "mcp.toggle_spectate.1.1",
+      "source": "ko_kr_oth.json:3843",
+      "en": "\nReturn back to your spot by: ",
+      "before": "\n원래 위치로 돌아가기: ",
+      "after": "\n원래 위치로 돌아가기:",
+      "final": "\n원래 위치로 돌아가기:",
+      "reason": "문장부호·줄바꿈·다음 구성 요소 앞 공백 제거",
+      "sites": [
+        "data/mcp/function/toggle_spectate.mcfunction:17"
+      ]
+    }
+  ]
+}
