@@ -90,5 +90,18 @@
     "mcp.AddCoinsToPlot.3": "random plot",
     "mcp.AddCoinsToPlot2.1": "Add 15-20",
     "mcp.AddCoinsToPlot2.2": "coins to a",
-    "mcp.AddCoinsToPlot2.3": "random plot"
+    "mcp.AddCoinsToPlot2.3": "random plot",
+  "mcp.SignLoominardy2": "",
+  "mcp.SignLoominardy3": "(Developer of the",
+  "mcp.SignLoominardy4": "people)",
+  "mcp.SignClash2": "",
+  "mcp.SignClash3": "(Developer of the",
+  "mcp.SignClash4": "people's clone)",
+    "mcp.port_town_cutscene.5.3": " Coins ",
+    "mcp.new_equipment.28.1": "+1 ",
+    "mcp.new_equipment.31.1": "+1 ",
+    "mcp.new_equipment.34.1": "+1 ",
+    "mcp.put_on_player_hats.84.1": "+1 ",
+    "mcp.put_on_player_hats.87.1": "+1 ",
+    "mcp.put_on_player_hats.90.1": "+1 "
 }
